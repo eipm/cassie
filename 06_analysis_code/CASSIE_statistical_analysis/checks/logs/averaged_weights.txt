@@ -1,0 +1,89 @@
+      weight_scheme            analysis n_cases statistic permutation_p      B
+        original_RJ five_configurations      20  7.624365     0.1037090 100000
+        original_RJ      three_advanced      20  2.303797     0.3531565 100000
+ average_normalized five_configurations      20  6.511392     0.1640784 100000
+ average_normalized      three_advanced      20  1.200000     0.6066039 100000
+        average_raw five_configurations      20  6.511392     0.1640784 100000
+        average_raw      three_advanced      20  1.200000     0.6066039 100000
+     seed  Kendall_W df mc_standard_error
+ 20260901 0.09530457  4      0.0009641235
+ 20260903 0.05759494  2      0.0015114132
+ 20261126 0.08139241  4      0.0011711150
+ 20261127 0.03000000  2      0.0015447862
+ 20261126 0.08139241  4      0.0011711150
+ 20261127 0.03000000  2      0.0015447862
+                                   p_provenance
+    Unchanged archived manuscript permutation p
+    Unchanged archived manuscript permutation p
+ New exploratory within-case label permutations
+ New exploratory within-case label permutations
+ New exploratory within-case label permutations
+ New exploratory within-case label permutations
+      weight_scheme                                       direction
+        original_RJ        Advanced System Prompt minus No Scaffold
+        original_RJ  Advanced System Prompt + MCP minus No Scaffold
+        original_RJ  Advanced System Prompt + RAG minus No Scaffold
+        original_RJ       Advanced System Prompt minus Basic Prompt
+        original_RJ Advanced System Prompt + MCP minus Basic Prompt
+        original_RJ Advanced System Prompt + RAG minus Basic Prompt
+ average_normalized        Advanced System Prompt minus No Scaffold
+ average_normalized  Advanced System Prompt + MCP minus No Scaffold
+ average_normalized  Advanced System Prompt + RAG minus No Scaffold
+ average_normalized       Advanced System Prompt minus Basic Prompt
+ average_normalized Advanced System Prompt + MCP minus Basic Prompt
+ average_normalized Advanced System Prompt + RAG minus Basic Prompt
+        average_raw        Advanced System Prompt minus No Scaffold
+        average_raw  Advanced System Prompt + MCP minus No Scaffold
+        average_raw  Advanced System Prompt + RAG minus No Scaffold
+        average_raw       Advanced System Prompt minus Basic Prompt
+        average_raw Advanced System Prompt + MCP minus Basic Prompt
+        average_raw Advanced System Prompt + RAG minus Basic Prompt
+ mean_difference       raw_p holm_advanced_control6
+        3.368794 0.156118393             0.31223679
+        4.663121 0.013158798             0.06579399
+        4.237589 0.005954742             0.03572845
+        2.216312 0.248996735             0.31223679
+        3.510638 0.058631897             0.20057678
+        3.085106 0.050144196             0.20057678
+        2.941473 0.185939789             0.37187958
+        4.054584 0.024534225             0.12267113
+        4.225426 0.004577637             0.02746582
+        1.975596 0.325185776             0.37187958
+        3.088707 0.101833344             0.30550003
+        3.259550 0.048145294             0.19258118
+        2.921811 0.185939789             0.37187958
+        4.020062 0.027280807             0.13640404
+        4.233539 0.004577637             0.02746582
+        1.965021 0.325185776             0.37187958
+        3.063272 0.120620728             0.36186218
+        3.276749 0.045665741             0.18266296
+      weight_scheme                comparison n_transcripts n_case_clusters
+        original_RJ    Rater_A_vs_LLM_judge            10               2
+        original_RJ Rater_B_vs_LLM_judge            10               2
+        original_RJ Rater_A_vs_Rater_B            10               2
+ average_normalized    Rater_A_vs_LLM_judge            10               2
+ average_normalized Rater_B_vs_LLM_judge            10               2
+ average_normalized Rater_A_vs_Rater_B            10               2
+        average_raw    Rater_A_vs_LLM_judge            10               2
+        average_raw Rater_B_vs_LLM_judge            10               2
+        average_raw Rater_A_vs_Rater_B            10               2
+ first_mean reference_mean       bias mean_absolute_difference        icc
+   79.82270       87.23404  -7.411348                 7.695035 -0.1800927
+   88.51064       87.23404   1.276596                 2.907801  0.6244094
+   79.82270       88.51064  -8.687943                 8.900709 -0.2474466
+   78.03980       86.43546  -8.395660                 8.442864 -0.1728875
+   88.52349       86.43546   2.088035                 2.895311  0.6227114
+   78.03980       88.52349 -10.483695                10.483695 -0.1734721
+   77.93724       86.38889  -8.451646                 8.482510 -0.1725701
+   88.52881       86.38889   2.139918                 2.890947  0.6215347
+   77.93724       88.52881 -10.591564                10.591564 -0.1697197
+ nominal_ci_low
+    -0.50577337
+     0.07512592
+    -0.50541422
+    -0.47720935
+     0.07954958
+    -0.40040687
+    -0.47596707
+     0.07478409
+    -0.39499533

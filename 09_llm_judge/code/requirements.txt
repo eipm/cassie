@@ -1,0 +1,3 @@
+anthropic>=0.40.0
+# Everything else (urllib, json, re, argparse) is Python standard library.
+# The PubMed citation check uses NCBI E-utilities over HTTPS — no package needed.

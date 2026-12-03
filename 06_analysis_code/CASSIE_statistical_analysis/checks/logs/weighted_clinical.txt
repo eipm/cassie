@@ -1,0 +1,11 @@
+Weighted analysis completed successfully.
+Primary result: Friedman chi-square(4) = 7.62, permutation p = 0.104, Kendall W = 0.095.
+Holm-significant advanced-versus-control contrasts: 1 of 6.
+Advanced-only weighted result: Friedman chi-square(2) = 2.30, permutation p = 0.353, Kendall W = 0.058.
+Holm-significant contrasts across all 10 pairs: 0 of 10.
+Holm-significant advanced-versus-control rank-point contrasts: 0 of 6.
+Holm-significant rank-point contrasts across all 10 pairs: 0 of 10.
+Exploratory first-place test: Pearson chi-square(4) = 7.50, exact multinomial p = 0.119.
+Report: ./01_clinical/outputs/WEIGHTED_ANALYSIS_REPORT.md
+Tables: ./01_clinical/outputs/weighted_analysis/WEIGHTED_MANUSCRIPT_TABLES.md
+Figures: ./01_clinical/outputs/weighted_analysis/figures

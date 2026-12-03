@@ -1,0 +1,88 @@
+                                                    scheme
+weighted_100.No Scaffold                      weighted_100
+weighted_100.Basic Prompt                     weighted_100
+weighted_100.Advanced System Prompt           weighted_100
+weighted_100.Advanced System Prompt + MCP     weighted_100
+weighted_100.Advanced System Prompt + RAG     weighted_100
+RAweighted_100.No Scaffold                  RAweighted_100
+RAweighted_100.Basic Prompt                 RAweighted_100
+RAweighted_100.Advanced System Prompt       RAweighted_100
+RAweighted_100.Advanced System Prompt + MCP RAweighted_100
+RAweighted_100.Advanced System Prompt + RAG RAweighted_100
+                                                               condition  n
+weighted_100.No Scaffold                                     No Scaffold 20
+weighted_100.Basic Prompt                                   Basic Prompt 20
+weighted_100.Advanced System Prompt               Advanced System Prompt 20
+weighted_100.Advanced System Prompt + MCP   Advanced System Prompt + MCP 20
+weighted_100.Advanced System Prompt + RAG   Advanced System Prompt + RAG 20
+RAweighted_100.No Scaffold                                   No Scaffold 20
+RAweighted_100.Basic Prompt                                 Basic Prompt 20
+RAweighted_100.Advanced System Prompt             Advanced System Prompt 20
+RAweighted_100.Advanced System Prompt + MCP Advanced System Prompt + MCP 20
+RAweighted_100.Advanced System Prompt + RAG Advanced System Prompt + RAG 20
+                                                mean       sd
+weighted_100.No Scaffold                    81.98582 5.417896
+weighted_100.Basic Prompt                   83.13830 6.462811
+weighted_100.Advanced System Prompt         85.35461 6.451152
+weighted_100.Advanced System Prompt + MCP   86.64894 7.063468
+weighted_100.Advanced System Prompt + RAG   86.22340 5.560977
+RAweighted_100.No Scaffold                  82.72523 3.900095
+RAweighted_100.Basic Prompt                 83.47598 5.853216
+RAweighted_100.Advanced System Prompt       85.12763 5.896842
+RAweighted_100.Advanced System Prompt + MCP 86.27628 6.312024
+RAweighted_100.Advanced System Prompt + RAG 86.58408 5.266257
+                                  scheme                     advanced
+weighted_100.n_nonzero      weighted_100       Advanced System Prompt
+weighted_100.n_nonzero1     weighted_100 Advanced System Prompt + MCP
+weighted_100.n_nonzero2     weighted_100 Advanced System Prompt + RAG
+weighted_100.n_nonzero3     weighted_100       Advanced System Prompt
+weighted_100.n_nonzero4     weighted_100 Advanced System Prompt + MCP
+weighted_100.n_nonzero5     weighted_100 Advanced System Prompt + RAG
+RAweighted_100.n_nonzero  RAweighted_100       Advanced System Prompt
+RAweighted_100.n_nonzero1 RAweighted_100 Advanced System Prompt + MCP
+RAweighted_100.n_nonzero2 RAweighted_100 Advanced System Prompt + RAG
+RAweighted_100.n_nonzero3 RAweighted_100       Advanced System Prompt
+RAweighted_100.n_nonzero4 RAweighted_100 Advanced System Prompt + MCP
+RAweighted_100.n_nonzero5 RAweighted_100 Advanced System Prompt + RAG
+                               control mean_difference  n n_nonzero           p
+weighted_100.n_nonzero     No Scaffold        3.368794 20        20 0.156118393
+weighted_100.n_nonzero1    No Scaffold        4.663121 20        20 0.013198853
+weighted_100.n_nonzero2    No Scaffold        4.237589 20        19 0.005542755
+weighted_100.n_nonzero3   Basic Prompt        2.216312 20        20 0.234104156
+weighted_100.n_nonzero4   Basic Prompt        3.510638 20        19 0.060100555
+weighted_100.n_nonzero5   Basic Prompt        3.085106 20        19 0.048065186
+RAweighted_100.n_nonzero   No Scaffold        2.402402 20        20 0.216005325
+RAweighted_100.n_nonzero1  No Scaffold        3.551051 20        20 0.045082092
+RAweighted_100.n_nonzero2  No Scaffold        3.858859 20        19 0.008007050
+RAweighted_100.n_nonzero3 Basic Prompt        1.651652 20        20 0.480602264
+RAweighted_100.n_nonzero4 Basic Prompt        2.800300 20        19 0.153347015
+RAweighted_100.n_nonzero5 Basic Prompt        3.108108 20        19 0.055908203
+                          rank_biserial     holm_p
+weighted_100.n_nonzero        0.3666667 0.31223679
+weighted_100.n_nonzero1       0.6190476 0.06599426
+weighted_100.n_nonzero2       0.7000000 0.03325653
+weighted_100.n_nonzero3       0.3095238 0.31223679
+weighted_100.n_nonzero4       0.4947368 0.19226074
+weighted_100.n_nonzero5       0.5157895 0.19226074
+RAweighted_100.n_nonzero      0.3238095 0.46004105
+RAweighted_100.n_nonzero1     0.5095238 0.22541046
+RAweighted_100.n_nonzero2     0.6736842 0.04804230
+RAweighted_100.n_nonzero3     0.1857143 0.48060226
+RAweighted_100.n_nonzero4     0.3789474 0.46004105
+RAweighted_100.n_nonzero5     0.5000000 0.22541046
+                       scheme statistic permutation_p Kendall_W     B     seed
+RAweighted_100 RAweighted_100       5.6     0.2332077      0.07 1e+05 20261118
+                          advanced      control mean_difference      ci_low
+2.5%        Advanced System Prompt  No Scaffold        3.368794  0.07092199
+2.5%1 Advanced System Prompt + MCP  No Scaffold        4.663121  1.64893617
+2.5%2 Advanced System Prompt + RAG  No Scaffold        4.237589  1.71985816
+2.5%3       Advanced System Prompt Basic Prompt        2.216312 -1.25930851
+2.5%4 Advanced System Prompt + MCP Basic Prompt        3.510638  0.42553191
+2.5%5 Advanced System Prompt + RAG Basic Prompt        3.085106  0.44326241
+       ci_high  n     B    seed
+2.5%  6.932624 20 50000 4628459
+2.5%1 7.695035 20 50000 4628459
+2.5%2 6.702128 20 50000 4628459
+2.5%3 5.797872 20 50000 4628459
+2.5%4 6.702128 20 50000 4628459
+2.5%5 5.815603 20 50000 4628459

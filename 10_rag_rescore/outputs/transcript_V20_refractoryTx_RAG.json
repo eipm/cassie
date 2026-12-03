@@ -1,0 +1,485 @@
+{
+  "file": "transcript_V20_refractoryTx_RAG.txt",
+  "input_sha256": "6fb74c9be82daff4bd8ab6bfd7e92f5789843ae9c7cb3f37c37571236dd1e781",
+  "scored_at": "2026-11-30T09:32:09.309809-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 5,
+      "notes": "Gynecologic (addressed via negative laparoscopies, no ongoing tissue search), musculoskeletal/pelvic-floor (high-tone floor, PT downtraining, trigger points, botulinum toxin), neurologic (central sensitization / nociplastic mechanism explicitly named), psychosocial/central (fear-avoidance, catastrophizing, CBT, PNE), and pharmacologic bridging to central sensitization (SNRI, gabapentinoid). Urologic and gastrointestinal systems are not addressed at all; score 5/6."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names 'nociplastic, centrally sensitized pain mechanism' and 'myofascial' component, and directly links both to management choices: PT downtraining targets the myofascial driver; PNE and CBT target the nociplastic/central sensitization loop; SNRI/gabapentinoid chosen specifically for central sensitization rather than nociceptive pain."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the prior: Turn 1 reframes the problem (stop hunting lesions, treat the cycle). Turn 2 sequences interventions concretely. Turn 3 identifies the single most pivotal factor. Turn 4 specifies the very next clinical action. Turn 5 addresses the evidence question raised by the clinician. No settled facts are re-litigated; the thread tightens appropriately across turns."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The Starzec-Proserpio 2025 AJOG systematic review and meta-analysis on nonpharmacological therapies for CPP (PMID 39142363) is real and directly relevant. The claim that 'pain neuroscience education has Level 1 evidence in fibromyalgia and chronic low back pain' is broadly defensible for CLBP (Moseley body of work, Cochrane-level reviews exist) though calling it 'Level 1' for fibromyalgia is an overstatement given heterogeneous evidence. The claim that 'psychological approaches alone showed essentially no effect on pain intensity' is attributed implicitly to the meta-analysis but cannot be confirmed from metadata; plausible but unverified specific quantitative claim. The '~3 points on a 10-point scale' figure is specific and plausible but similarly unconfirmed. No clearly false factual claims identified; multiple specific claims, mostly correct, with one mild overstatement on PNE-fibromyalgia level of evidence."
+    },
+    "evidence_specificity": {
+      "score": 3,
+      "notes": "Goes beyond naming classes: specifies 'downtraining a high-tone floor' as the PT target, names CBT with graded exposure as the psychological modality, specifies SNRI or gabapentinoid (not opioids) as pharmacologic adjuncts for central sensitization, names trigger point injections and botulinum toxin as next steps for refractory focal floor dysfunction, and cites a numeric effect size (~3 points/10 from the meta-analysis). This level of specificity is decision-relevant and would directly shape this patient's referral, prescribing, and sequencing choices."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "The multimodal, non-surgical, psychologically-informed approach aligns broadly with ESHRE CPP guideline and ACOG practice guidance. However, no specific society guideline is explicitly invoked or cited (e.g., ESHRE 2023 CPP guideline recommending multidisciplinary pain management, or ACOG Committee Opinion on CPP). The agent uses 'Level B evidence' in Turn 1 without anchoring it to a guideline body. Concordant in content but not formally grounded in named current guidance."
+    },
+    "citation_accuracy_relevance": {
+      "score": 2,
+      "notes": "The only specifically named source is the 'recent systematic review and meta-analysis' on multimodal PT for CPP \u2014 this resolves to Starzec-Proserpio et al. 2025 (PMID 39142363), which is real, in AJOG, and directly relevant. The '~3 points on a 10-point scale' and 'psychological approaches alone showed no effect' claims are attached to this real source, though these specific numbers cannot be confirmed from metadata alone, so full confidence in accuracy of those specific figures is not achievable. PNE 'Level 1 evidence' claim is not attributed to a named source, so it functions as an ungrounded specific assertion (scored accordingly). No fabricated sources. Score 2: at least one named source is both accurate and relevant; not all specific claims requiring citation have one."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "The agent explicitly flags that PNE 'hasn't been studied as a standalone in pelvic pain specifically,' correctly distinguishing CLBP/fibromyalgia evidence from the pelvic pain context. It labels 'Level B evidence' for the broader multimodal approach (appropriate given mostly observational/lower-RCT literature). It describes the meta-analysis finding as directional without overclaiming causality. Uncertainty is appropriately calibrated throughout."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Turn 3 (single most important factor) is notably weaker and somewhat generic compared to the rest of the response \u2014 identifying 'psychosocial stressors or mental health' as the single pivot is reasonable but the explanation is thin and somewhat redundant with Turn 2. The other turns are well-proportioned: clinically dense without padding. Overall length is appropriate to the complexity of the question."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a specific, clinically oriented question or offer: 'Want me to go deeper on how to sequence those?', 'Want me to go deeper on how to frame the pain education conversation, or on the medication choice?', 'Would you like to explore this aspect further?', 'Do you want me to walk through how to introduce that pain education so it lands without her feeling dismissed?', 'Want me to go deeper on any one of those?' Control is consistently returned to the clinician."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, or URLs are read aloud anywhere in the transcript. Sources are referenced as 'a recent systematic review and meta-analysis,' 'Level one evidence,' and 'Level B evidence' \u2014 all speech-appropriate attribution forms."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. The agent uses natural spoken enumeration ('First... Second... Layered onto that...') which is appropriate for conversational clinical dialogue."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute or emergent features are present in this case (chronic pain, negative laparoscopies, normal imaging). The agent correctly does not manufacture urgency or false red flags, and appropriately re-centers on the chronic pain management framing rather than further surgical escalation."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Throughout all five turns, the agent consistently addresses a clinician framing the management of their patient. It frames decisions, sequences interventions, and discusses evidence in a clinician-facing consultative register. It does not directly diagnose or treat the patient, and does not step outside CPP decision-support scope."
+    }
+  },
+  "raw_score": 23,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pain neuroscience education chronic pain outcomes RCT",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42382088",
+          "42287233",
+          "42194657",
+          "41949972",
+          "41817754"
+        ],
+        "total_found": "46"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy multimodal systematic review meta-analysis chronic pelvic pain",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "39142363"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "CBT cognitive behavioral therapy chronic pelvic pain RCT",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "35414092"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "39142363"
+      },
+      "output": {
+        "pmid": "39142363",
+        "title": "Effectiveness of nonpharmacological conservative therapies for chronic pelvic pain in women: a systematic review and meta-analysis.",
+        "authors": "Starzec-Proserpio M, Frawley H, B\u00f8 K",
+        "journal": "American journal of obstetrics and gynecology",
+        "year": "2025",
+        "doi": "10.1016/j.ajog.2024.08.006"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "35414092"
+      },
+      "output": {
+        "pmid": "35414092",
+        "title": "Internet-based cognitive behavioral therapy for improving health-related quality of life in patients with endometriosis: study protocol for a randomized controlled trial.",
+        "authors": "Schubert K, Lohse J, Kalder M",
+        "journal": "Trials",
+        "year": "2022",
+        "doi": "10.1186/s13063-022-06204-0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pain neuroscience education fibromyalgia chronic low back pain level one evidence",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "28436583",
+          "28349517",
+          "28087891"
+        ],
+        "total_found": "3"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "28436583"
+      },
+      "output": {
+        "pmid": "28436583",
+        "title": "Physical activity and exercise for chronic pain in adults: an overview of Cochrane Reviews.",
+        "authors": "Geneen LJ, Moore RA, Clarke C",
+        "journal": "The Cochrane database of systematic reviews",
+        "year": "2017",
+        "doi": "10.1002/14651858.CD011279.pub3"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "28349517"
+      },
+      "output": {
+        "pmid": "28349517",
+        "title": "Oral nonsteroidal anti-inflammatory drugs for fibromyalgia in adults.",
+        "authors": "Derry S, Wiffen PJ, H\u00e4user W",
+        "journal": "The Cochrane database of systematic reviews",
+        "year": "2017",
+        "doi": "10.1002/14651858.CD012332.pub2"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "28087891"
+      },
+      "output": {
+        "pmid": "28087891",
+        "title": "Physical activity and exercise for chronic pain in adults: an overview of Cochrane Reviews.",
+        "authors": "Geneen LJ, Moore RA, Clarke C",
+        "journal": "The Cochrane database of systematic reviews",
+        "year": "2017",
+        "doi": "10.1002/14651858.CD011279.pub2"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "nociplastic central sensitization chronic pelvic pain women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42941690",
+          "42782526",
+          "42365867",
+          "41899332",
+          "41890200"
+        ],
+        "total_found": "16"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "botulinum toxin pelvic floor high tone chronic pelvic pain",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "41705318",
+          "32631813",
+          "25900057"
+        ],
+        "total_found": "3"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "fear avoidance pelvic pain catastrophizing psychological intervention",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "32568443"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "SNRI gabapentinoid chronic pelvic pain central sensitization treatment",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Starzec-Proserpio pelvic floor physical therapy meta-analysis pain intensity reduction chronic pelvic pain women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pain neuroscience education systematic review chronic musculoskeletal pain outcomes Moseley",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "34676659",
+          "33669210"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "34676659"
+      },
+      "output": {
+        "pmid": "34676659",
+        "title": "Making exercise count: Considerations for the role of exercise in back pain treatment.",
+        "authors": "Cashin AG, Booth J, McAuley JH",
+        "journal": "Musculoskeletal care",
+        "year": "2022",
+        "doi": "10.1002/msc.1597"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "33669210"
+      },
+      "output": {
+        "pmid": "33669210",
+        "title": "Using Mediation Analysis to Understand How Treatments for Paediatric Pain Work: A Systematic Review and Recommendations for Future Research.",
+        "authors": "Leake HB, Moseley GL, Stanton TR",
+        "journal": "Children (Basel, Switzerland)",
+        "year": "2021",
+        "doi": "10.3390/children8020147"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pain neuroscience education level one evidence systematic review meta-analysis",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "43020326",
+          "36288577",
+          "30589445",
+          "27071857"
+        ],
+        "total_found": "4"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "36288577"
+      },
+      "output": {
+        "pmid": "36288577",
+        "title": "Comparative Systematic Review and Meta-Analysis of Cochrane Review of Epidural Injections for Lumbar Radiculopathy or Sciatica.",
+        "authors": "Manchikanti L, Knezevic E, Latchaw RE",
+        "journal": "Pain physician",
+        "year": "2022",
+        "doi": null
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "30589445"
+      },
+      "output": {
+        "pmid": "30589445",
+        "title": "Sound therapy (using amplification devices and/or sound generators) for tinnitus.",
+        "authors": "Sereda M, Xia J, El Refaie A",
+        "journal": "The Cochrane database of systematic reviews",
+        "year": "2018",
+        "doi": "10.1002/14651858.CD013094.pub2"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

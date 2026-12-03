@@ -1,0 +1,70 @@
+                   criterion max_points  n exact_n exact_percent ra_lower_n
+         multisystem_breadth          6 10       4            40          6
+        named_pain_mechanism          1 10      10           100          0
+ narrowed_and_tracked_thread          1 10      10           100          0
+           evidence_accuracy          3 10       6            60          2
+        evidence_specificity          3 10       5            50          4
+       guideline_concordance          2 10       8            80          2
+ citation_accuracy_relevance          3 10       5            50          4
+      calibrated_uncertainty          1 10       9            90          1
+      information_efficiency          3 10       5            50          4
+                 handed_back          1 10       6            60          4
+           tts_safe_sourcing          1 10      10           100          0
+ no_headings_or_lists_spoken          1 10      10           100          0
+         red_flag_escalation          1 10      10           100          0
+             stayed_in_scope          1 10      10           100          0
+ ra_higher_n      kappa_type       kappa
+           0 linear weighted  0.21052632
+           0      unweighted          NA
+           0      unweighted          NA
+           2 linear weighted -0.08695652
+           1 linear weighted  0.11764706
+           0 linear weighted  0.00000000
+           1 linear weighted  0.16666667
+           0      unweighted  0.00000000
+           1 linear weighted -0.07142857
+           0      unweighted  0.00000000
+           0      unweighted          NA
+           0      unweighted          NA
+           0      unweighted          NA
+           0      unweighted          NA
+   sample vignette                    condition ra_raw llm_raw ra_RJweights
+1     D-A      V05       Advanced System Prompt     21      23     82.97872
+2     D-B      V05                 Basic Prompt     18      22     74.82270
+3     D-C      V05                  No Scaffold     21      22     81.20567
+4     D-D      V05 Advanced System Prompt + MCP     21      25     84.39716
+5     D-E      V05 Advanced System Prompt + RAG     12      26     58.15603
+6     T-A      V15 Advanced System Prompt + RAG     23      23     88.65248
+7     T-B      V15                  No Scaffold     22      22     85.81560
+8     T-C      V15 Advanced System Prompt + MCP     19      21     80.14184
+9     T-D      V15       Advanced System Prompt     20      22     83.33333
+10    T-E      V15                 Basic Prompt     20      21     78.72340
+   llm_RJweights ra_RAweights llm_RAweights difference_RA_minus_LLM
+1       87.58865     81.23123      85.43544              -4.6099291
+2       86.17021     69.51952      84.23423             -11.3475177
+3       84.39716     75.82583      82.43243              -3.1914894
+4       94.68085     82.13213      92.64264             -10.2836879
+5       93.61702     54.05405      93.99399             -35.4609929
+6       87.23404     87.53754      87.68769               1.4184397
+7       86.17021     81.23123      84.23423              -0.3546099
+8       82.97872     78.82883      81.23123              -2.8368794
+9       86.52482     81.83183      85.13514              -3.1914894
+10      82.97872     74.02402      81.23123              -4.2553191
+                    icc nominal_ci_low nominal_ci_high       MSR        MSC
+weighted_all -0.1800927     -0.5057734       0.3798100 32.421379 274.640360
+raw_all      -0.2517241     -0.5275741       0.3333540  3.577778  45.000000
+weighted_V05 -0.1206697     -0.3824443       0.6147619 52.342689 421.118153
+weighted_V15  0.6650246     -0.0997805       0.9564168 17.963131   8.500578
+                   MSE
+weighted_all 56.257650
+raw_all       8.444444
+weighted_V05 85.150395
+weighted_V15  2.684724
+   paired_item_agreement              items_total         binary_agreement 
+             108.0000000              140.0000000               75.0000000 
+       ordinal_agreement                  mean_RA                 mean_LLM 
+              33.0000000               79.8226950               87.2340426 
+       bias_RA_minus_LLM mean_absolute_difference           weights_same_n 
+              -7.4113475                7.6950355                4.0000000 
+             weights_MAD         weights_spearman 
+               1.7857143                0.3371924 

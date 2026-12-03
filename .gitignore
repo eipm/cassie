@@ -1,0 +1,27 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Secrets (the LLM judge reads API keys from environment variables)
+.env
+.env.*
+
+# Website build output (scripts/build_site.py)
+build/
+
+# Manuscript drafts (unpublished; under review)
+draft/

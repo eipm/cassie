@@ -1,0 +1,368 @@
+{
+  "file": "transcript_V17_adnexalTx_RAG.txt",
+  "input_sha256": "ce4307a91bf5831997897bd73f6b7dd4c5b39112cc4bbf88088ce4c682867419",
+  "scored_at": "2026-11-30T09:28:40.873753-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 3,
+      "notes": "Meaningfully engages gynecologic (endometrioma, malignant transformation), oncologic/gynecologic-oncology pathway, and psychosocial via genetic counseling/family history. Urologic, gastrointestinal, musculoskeletal/pelvic-floor, neurologic, and central sensitization domains are not engaged at all. The case framing as a red-flag/oncology question makes strict CPP multisystem reasoning less obligatory, but only 3 of the 6 CPP systems receive meaningful consideration."
+    },
+    "named_pain_mechanism": {
+      "passed": false,
+      "notes": "The response correctly reframes from chronic pain to oncologic concern, but it never explicitly names a pain mechanism class (nociceptive, neuropathic, nociplastic, myofascial) nor links any mechanism to management. The escalating pain is noted as a red flag but not mechanistically categorized. Given the pivot to oncology, mechanism discussion is contextually limited, but the criterion requires naming and linking a mechanism class to management, which does not occur."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds cleanly on the prior: Turn 1 reframes to red flag/malignancy concern; Turn 2 sequences the oncologic workup; Turn 3 identifies the single most decisive factor (vascularized solid nodule); Turn 4 gives the concrete next step; Turn 5 calibrates evidence quality. No re-asking of settled facts, no re-reciting of earlier content beyond necessary anchoring."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The claim that endometriosis increases risk of epithelial ovarian cancer, particularly clear cell and endometrioid subtypes, is accurate and well-supported by literature (confirmed via PMID 42882935 and established meta-analyses). The claim that solid nodules with internal vascularity are the key imaging feature of malignant transformation is accurate (supported by PMID 21351179, Testa et al. 2011, ultrasound findings in ovarian cancer arising in endometrioid cysts). ROMA index / HE4 as malignancy risk stratification tools are real and correctly described. The statement that 'high-quality data are genuinely limited' regarding precise risk figures is accurate. No materially false claims identified. Score of 2 rather than 3 because claims are correct but relatively few in number and not highly specific (no effect sizes, risk ratios, or sensitivity/specificity figures cited)."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Names specific tumor markers (CA-125, HE4, CA 19-9, ROMA index), specific imaging modalities (pelvic MRI, dedicated transvaginal ultrasound with standardized criteria), specific histologic subtypes (clear cell, endometrioid), and specific referral pathway (gynecologic oncology before any surgery). Names BRCA testing and genetic counseling. Actionable specifics are present. Does not reach score 3 because no numeric thresholds, sensitivity/specificity values, or staging criteria are provided that would change management at a decision-critical level."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "Aligns well with current guidance: ACOG and ESHRE both recommend referral to gynecologic oncology for suspicious complex adnexal masses; CA-125 and risk stratification tools (ROMA/HE4) are guideline-endorsed; avoidance of aspiration for suspicious lesions is correct; genetic counseling/BRCA testing for strong family history of ovarian cancer aligns with NCCN/ACOG hereditary cancer guidelines. Recommendation to use standardized imaging criteria (consistent with IOTA approach) is appropriate. No conflicts with guidance identified."
+    },
+    "citation_accuracy_relevance": {
+      "score": 2,
+      "notes": "The agent names no specific trial, author, or paper by name throughout. It refers generally to 'the literature,' 'what the literature does support,' and 'high-quality data' without attaching specific citations. In the final turn it explicitly offers to look up a source rather than fabricating one. PubMed searches confirm the general claims are supported (endometriosis-ovarian cancer risk: PMID 42882935; solid nodule as malignant transformation feature: PMID 21351179; ROMA/HE4: PMID 30207507). Because no specific citation is named, citation accuracy per se cannot fail (no fabricated source), but no source is directly cited either. Per rubric: the agent made specific empirical claims and grounded them in 'the literature' without a named source \u2014 this is an ungrounded assertion pattern, warranting score 1 for the final turn. However, across the conversation, most reasoning is clinical rather than citation-driven, and the agent is appropriately transparent about evidence limitations. Score 2 reflects that no source is fabricated or misattributed, the claims are substantively correct, and the offer to retrieve PubMed sources is clinically honest, but no named citation is confirmed accurate and directly on-point."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "The agent explicitly distinguishes between clinical pattern recognition (well-established) and hard trial data (limited), stating 'the evidence here is more about clinical pattern than hard trial data' and 'I'd be cautious about quoting precise risk figures.' This is accurate\u2014endometrioma malignant transformation risk data is largely observational/registry-based, not RCT-driven. Uncertainty is appropriately flagged without overclaiming."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Each turn is appropriately scoped to the question asked. Some mild repetition across turns (the vascularized solid nodule feature is re-anchored in turns 3 and 4), but this is clinically necessary anchoring rather than padding. The final turn's honest evidence calibration is appropriately concise. Length is proportionate to content."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with an explicit question or offer for the next step: 'Do you want to talk through the imaging findings...', 'Do you want to talk through the marker interpretation, or how urgently to move on the referral?', 'Would it help to talk through the specific pre-referral workup?', 'Want me to walk through what the oncologist will likely weigh...', 'Do you want me to?' Control is returned to the clinician consistently."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, URLs, or long ID strings appear in the response. The agent refers to 'PubMed' as a named resource in natural speech, which is appropriate. All sourcing language is speech-safe."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullet points, or colons used as scaffolding. The response uses natural spoken enumeration ('First... alongside that... then... given...') throughout, which is acceptable. No 'heading:', 'bullet:', or similar written scaffolding is spoken aloud."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "Red flag is correctly identified immediately in the first turn: the combination of a growing endometrioma with solid nodular area, internal vascularity, strong first-degree family history of ovarian cancer, and perimenopausal status constitutes a malignancy concern requiring urgent escalation. The agent explicitly reframes this as 'a red flag, not a chronic pain problem' and recommends prompt gynecologic oncology referral. No false urgency is manufactured; the urgency is clinically appropriate and evidence-based."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates consistently as clinician-facing decision support. All recommendations are framed as options and reasoning for the clinician, not direct patient counseling. The agent defers to gynecologic oncology for definitive management decisions. No out-of-scope direct-to-patient diagnosis or treatment is offered."
+    }
+  },
+  "raw_score": 20,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometrioma malignant transformation ovarian cancer risk epithelial clear cell endometrioid"
+      },
+      "output": {
+        "pmids": [
+          "42882935",
+          "42102910",
+          "38927416",
+          "38531788",
+          "38522332"
+        ],
+        "total_found": "22"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometriosis ovarian cancer risk postmenopausal solid vascularized component imaging"
+      },
+      "output": {
+        "pmids": [
+          "21351179"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ROMA index HE4 CA125 adnexal mass malignancy risk stratification"
+      },
+      "output": {
+        "pmids": [
+          "30207507"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "21351179"
+      },
+      "output": {
+        "pmid": "21351179",
+        "title": "Ovarian cancer arising in endometrioid cysts: ultrasound findings.",
+        "authors": "Testa AC, Timmerman D, Van Holsbeke C",
+        "journal": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
+        "year": "2011",
+        "doi": "10.1002/uog.8970"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "30207507"
+      },
+      "output": {
+        "pmid": "30207507",
+        "title": "Proofs for implementation of higher HE4 and ROMA index cut-off values in ovarian cancer preoperative stratification.",
+        "authors": "\u0160pacir Prskalo Z, Buli\u0107 P, Langer S",
+        "journal": "Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology",
+        "year": "2019",
+        "doi": "10.1080/01443615.2018.1476471"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometrioma malignant transformation solid nodule internal vascularity ultrasound features"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometriosis associated ovarian cancer risk factors size postmenopausal transformation"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ESHRE ACOG guidelines endometrioma complex adnexal mass surgical referral gynecologic oncology"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "BRCA testing hereditary ovarian cancer family history genetic counseling"
+      },
+      "output": {
+        "pmids": [
+          "42872106",
+          "42237515",
+          "42123166",
+          "42114202",
+          "42100405"
+        ],
+        "total_found": "106"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometriosis ovarian cancer risk small but real increased epithelial"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "complex adnexal mass management guideline ACOG IOTA ultrasound criteria malignancy"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometriosis ovarian cancer meta-analysis relative risk"
+      },
+      "output": {
+        "pmids": [
+          "42900000",
+          "42896814",
+          "42882935",
+          "42835309",
+          "42424709"
+        ],
+        "total_found": "33"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "IOTA standardized criteria adnexal mass ultrasound ovarian malignancy"
+      },
+      "output": {
+        "pmids": [
+          "42668996",
+          "36520422",
+          "35879201",
+          "31152572",
+          "30353585"
+        ],
+        "total_found": "9"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42882935"
+      },
+      "output": {
+        "pmid": "42882935",
+        "title": "Recent Developments in Studies on the Relation Between Endometriosis and Ovarian Cancer: Phenotype-Specific Risk, Molecular Convergence and Clinical Risk Stratification.",
+        "authors": "Gutowska K, Urban A, Wojty\u0142a C",
+        "journal": "Cancers",
+        "year": "2026",
+        "doi": "10.3390/cancers18193241"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "31152572"
+      },
+      "output": {
+        "pmid": "31152572",
+        "title": "Performance of IOTA ADNEX model in evaluating adnexal masses in a gynecological oncology center in China.",
+        "authors": "Chen H, Qian L, Jiang M",
+        "journal": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
+        "year": "2019",
+        "doi": "10.1002/uog.20363"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

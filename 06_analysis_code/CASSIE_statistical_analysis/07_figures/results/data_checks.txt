@@ -1,0 +1,5 @@
+PASS: Figure 2 uses the existing 25 rank-frequency records, 20 vignettes per configuration.
+PASS: first-place frequencies remain 1, 2, 4, 8, 5 in manuscript configuration order.
+PASS: Figure 3 uses all 100 original records for each of five metrics.
+PASS: Figure 3 annotations use the corrected five-outcome Holm family; word count p = 0.007.
+PASS: multiline axis labels contain each complete manuscript configuration name.

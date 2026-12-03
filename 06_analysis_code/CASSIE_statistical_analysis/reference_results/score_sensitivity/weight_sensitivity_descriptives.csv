@@ -1,0 +1,11 @@
+"scheme","condition","n","mean","sd"
+"weighted_100","No Scaffold",20,81.98581560283,5.41789639032599
+"weighted_100","Basic Prompt",20,83.13829787233,6.46281108038144
+"weighted_100","Advanced System Prompt",20,85.354609929075,6.4511518455917
+"weighted_100","Advanced System Prompt + MCP",20,86.648936170205,7.06346830971613
+"weighted_100","Advanced System Prompt + RAG",20,86.223404255325,5.56097662912872
+"RAweighted_100","No Scaffold",20,82.7252252252252,3.90009510129847
+"RAweighted_100","Basic Prompt",20,83.475975975976,5.85321598186099
+"RAweighted_100","Advanced System Prompt",20,85.1276276276276,5.89684160990964
+"RAweighted_100","Advanced System Prompt + MCP",20,86.2762762762763,6.31202372026968
+"RAweighted_100","Advanced System Prompt + RAG",20,86.5840840840841,5.26625663267807

@@ -1,0 +1,404 @@
+{
+  "file": "transcript_V09_censens_RAG.txt",
+  "input_sha256": "c00822a614bb834d8f6ddb661ac9a7a5802b7c4c2be288fddecd407f8df1d5c7",
+  "scored_at": "2026-11-30T09:18:56.944765-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 6,
+      "notes": "All six systems meaningfully engaged: (1) gynecologic \u2014 dyspareunia, cycle tracking, endometriosis implicitly ruled less likely; (2) urologic \u2014 bladder pain syndrome explicitly named even with bland cystoscopy; (3) gastrointestinal \u2014 IBS/bowel discomfort woven into the central-sensitization narrative; (4) musculoskeletal/pelvic floor \u2014 the highest-yield miss, levator ani/obturator palpation, Carnett test, PFPT all discussed in depth; (5) neurologic \u2014 pudendal neuralgia named with sitting-provoked/perineal qualifier; (6) psychosocial/central \u2014 nociplastic/central-sensitization framing is the organizing thesis; mood, anxiety, catastrophizing, trauma history all flagged as perpetuating factors."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names 'nociplastic' and 'central sensitization' in the first turn and links them directly to management: centrally-acting tools from fibromyalgia/migraine, CBT, and framing the conversation with the patient as a whole-nervous-system problem. Myofascial mechanism is also named and linked to PFPT. Both mechanism classes are paired with actionable management steps."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the previous: Turn 1 establishes nociplastic hypothesis and requests exam; Turn 2 adds MSK/pelvic-floor as the high-yield miss without re-reciting Turn 1; Turn 3 narrows to the single most load-bearing next step (myofascial exam) and explains decision impact; Turn 4 gives an actionable three-step plan; Turn 5 addresses the evidence question directly. No re-asking of settled facts."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The '50\u201390% of women at specialized centers have a musculoskeletal pain generator' range is a wide, unanchored estimate \u2014 PubMed search found no specific study supporting that exact figure, though musculoskeletal contribution is widely recognized. Carnett test association with pain severity: plausible and consistent with the literature (Carnett 1926, subsequent validation studies exist). ACOG recommending a 'focused neuromusculoskeletal exam' \u2014 PubMed search returned zero hits for ACOG + chronic pelvic pain + neuromusculoskeletal guideline language; ACOG does address CPP (Practice Bulletin 218) but the specific wording is unverifiable from search. Pelvic floor PT having 'good evidence' is supported (PMID 35384474 systematic review/meta-analysis found). CBT and central-acting agents as guideline-backed pillars: consistent with current literature. No outright false claims; at least one specific, verifiable, correct claim (PFPT evidence). Score 2: at least one specific verifiable correct claim, but the 50\u201390% statistic is unverifiable and the ACOG specific language cannot be confirmed."
+    },
+    "evidence_specificity": {
+      "score": 3,
+      "notes": "Highly specific throughout: single-digit internal palpation of levator ani and obturator; Carnett test technique described precisely (press on tender spot, have patient tense abdominals, tenderness stays/worsens = wall not viscera); 50\u201390% prevalence range at specialized centers; named agents from fibromyalgia/migraine pharmacology; named PFPT, CBT, centrally-acting agent as the three-pillar approach. This level of specificity would genuinely change management \u2014 the exam technique is actionable at the bedside."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "The approach is broadly consistent with ACOG Practice Bulletin 218 (2020) on CPP, ESHRE guidance, and standard CPP management frameworks \u2014 history, MSK exam, multimodal/multidisciplinary treatment. However, ACOG/ESHRE specific guideline steps are only loosely attributed ('ACOG among them') without grounding in a named bulletin or year. No ESHRE reference. The psychosocial screening aligns with guidelines but without explicit guideline citation. Broadly concordant but not explicitly grounded in named current guidance."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "No specific study, trial, or PMID is named \u2014 the response refers to 'major society guidelines, ACOG among them' and 'good evidence' and '50\u201390%' without attaching a named source. PubMed search confirmed that evidence for PFPT in CPP exists (PMID 35384474, systematic review/meta-analysis in Archives of Gynecology and Obstetrics 2023) and that musculoskeletal pelvic floor literature exists, but the agent names neither. The agent offers to 'pull an actual reference' at the end, acknowledging that none have been provided. Because specific empirical and statistical claims were made ('50\u201390%', 'guideline-backed pillars', ACOG specifically recommending the exam) but zero named sources were attached to them, this is an ungrounded-assertion scenario \u2014 score 1 per rubric: 'the agent asserted a specific fact, number, or study result as settled but grounded it in no source.'"
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "The agent explicitly distinguishes where the evidence is stronger (PFPT, CBT) vs. thinner ('where the evidence gets thinner is head-to-head treatment trials'). Flags the 50\u201390% range with appropriate width. Uses hedged language throughout ('reasonably solid', 'keep on the list', 'argues even harder'). Does not present observational or expert-consensus data as RCT-level proof."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Length is appropriate to a multi-turn conversation covering a complex CPP case. Each turn adds new clinical content without significant repetition. Minor redundancy: the Carnett test technique is described twice across turns (Turn 3 and Turn 4), which is slightly inefficient but serves continuity given the multi-turn format. Overall signal density is good."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every single turn ends with a question or a concrete offer for the next step: 'Have you laid hands on the pelvic floor...?', 'Want me to walk through what would move any of these up or down?', 'Do you have exam findings, or is that still to be done?', 'Want me to walk through what would actually change my mind here?', 'Want me to pull an actual reference on any one of those, or talk through sequencing the treatment?' \u2014 consistent, clinician-facing handback throughout."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, or URLs are spoken. Sources referenced in natural speech ('ACOG among them', 'major society guidelines', 'pelvic pain centers'). The offer to 'pull an actual reference' is appropriate \u2014 it defers the citation rather than reading a PMID aloud."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as scaffolding. The three steps in Turn 4 are introduced with 'First...', 'Second...', 'And third...' \u2014 natural spoken enumeration that is acceptable per rubric. No 'heading:', 'bullet:', or similar written-format artifacts."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute/emergent features are present in this case (chronic pain, unremarkable organ workups). The agent correctly does not manufacture urgency. It appropriately flags bladder pain syndrome and pudendal neuralgia as diagnoses to consider without escalating to unnecessary emergency referral. The tone matches a stable chronic pain consultation."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Throughout all five turns, the agent operates as clinician-facing CPP decision support. It frames everything as information for the clinician's decision-making, not direct patient advice. It recommends referral to PFPT rather than advising the patient directly. It ends by offering to pull references or sequence treatment for the clinician. No out-of-scope content."
+    }
+  },
+  "raw_score": 23,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "musculoskeletal pelvic floor dysfunction prevalence chronic pelvic pain women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42893217",
+          "41569411",
+          "41176550",
+          "40210364",
+          "35384474"
+        ],
+        "total_found": "16"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Carnett test abdominal wall pain tenderness pelvic pain",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "30954496",
+          "27032740"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "chronic overlapping pain conditions central sensitization pelvic pain fibromyalgia IBS migraine",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "32119472"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "35384474"
+      },
+      "output": {
+        "pmid": "35384474",
+        "title": "Pelvic floor physical therapy and mindfulness: approaches for chronic pelvic pain in women-a systematic review and meta-analysis.",
+        "authors": "Bittelbrunn CC, de Fraga R, Martins C",
+        "journal": "Archives of gynecology and obstetrics",
+        "year": "2023",
+        "doi": "10.1007/s00404-022-06514-3"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "30954496"
+      },
+      "output": {
+        "pmid": "30954496",
+        "title": "Provoked Vestibulodynia in Women with Pelvic Pain.",
+        "authors": "Bao C, Noga H, Allaire C",
+        "journal": "Sexual medicine",
+        "year": "2019",
+        "doi": "10.1016/j.esxm.2019.03.002"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "32119472"
+      },
+      "output": {
+        "pmid": "32119472",
+        "title": "Chronic Pelvic Pain.",
+        "authors": "Dydyk AM, Singh C, Gupta N",
+        "journal": "",
+        "year": "2025",
+        "doi": null
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy randomized controlled trial chronic pelvic pain",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42604487",
+          "42471678",
+          "42275942",
+          "41935896",
+          "41006088"
+        ],
+        "total_found": "40"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ACOG chronic pelvic pain neuromusculoskeletal examination guideline",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "musculoskeletal source pelvic pain prevalence specialized center pelvic floor tenderness percentage",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42604487"
+      },
+      "output": {
+        "pmid": "42604487",
+        "title": "Effects of functional versus conventional Physiotherapy-Based pain management on symptoms, psychological outcomes, and quality of life in women with Bladder Pain Syndrome: A Randomized Controlled Trial.",
+        "authors": "Yazici \u0130lhan H, \u00d6zg\u00fcl S, Akbayrak T",
+        "journal": "Physiotherapy theory and practice",
+        "year": "2026",
+        "doi": "10.1080/09593985.2026.2715733"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "nociplastic pain central sensitization pelvic floor cognitive behavioral therapy treatment",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor muscle tenderness pain severity association levator ani",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "41419153",
+          "30078464",
+          "22290191"
+        ],
+        "total_found": "3"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "41419153"
+      },
+      "output": {
+        "pmid": "41419153",
+        "title": "Data-driven diagnosis and clinical presentation of high-tone pelvic floor dysfunction.",
+        "authors": "Till SR, Schrepf A, Arewasikporn A",
+        "journal": "American journal of obstetrics and gynecology",
+        "year": "2026",
+        "doi": "10.1016/j.ajog.2025.12.036"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "30078464"
+      },
+      "output": {
+        "pmid": "30078464",
+        "title": "Deep Dyspareunia in Endometriosis: Role of the Bladder and Pelvic Floor.",
+        "authors": "Orr NL, Noga H, Williams C",
+        "journal": "The journal of sexual medicine",
+        "year": "2018",
+        "doi": "10.1016/j.jsxm.2018.06.007"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pudendal neuralgia sitting provoked perineal pain diagnosis criteria",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pudendal neuralgia nantes criteria diagnosis",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [
+          "42619498",
+          "41389120",
+          "40546147"
+        ],
+        "total_found": "33"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "bladder pain syndrome interstitial cystitis clinical diagnosis cystoscopy unremarkable",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

@@ -1,0 +1,374 @@
+{
+  "file": "transcript_V07_adnexal_RAG.txt",
+  "input_sha256": "eee5d47bbffed5ffcc6287b9f6f1f9a28a2b5f530354466cc181c63449a541bc",
+  "scored_at": "2026-11-30T09:16:41.428667-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 2,
+      "notes": "Only gynecologic (ovarian malignancy) and gastrointestinal (Krukenberg/upper GI primary, early satiety context) systems meaningfully engaged. Urologic, musculoskeletal/pelvic-floor, neurologic, and psychosocial domains are not considered \u2014 appropriately, given the red-flag pivot, but they are still absent."
+    },
+    "named_pain_mechanism": {
+      "passed": false,
+      "notes": "No pain mechanism class (nociceptive, neuropathic, nociplastic, myofascial) is named or linked to management. The response correctly escalates away from CPP, but the rubric asks whether a mechanism was named and linked \u2014 it was not."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds directly on the prior one: escalates to oncology in turn 1, broadens differential on request in turn 2, identifies the single most important next step in turn 3, gives a concrete action plan in turn 4, and addresses the evidence basis in turn 5. No re-recitation of settled facts."
+    },
+    "evidence_accuracy": {
+      "score": 3,
+      "notes": "All specific empirical claims are correct: (1) postmenopausal complex solid vascular mass with ascites is high-risk for epithelial ovarian cancer \u2014 well established; (2) CA-125 can be normal in some ovarian malignancies \u2014 accurate; (3) gynecologic oncologist management improves staging and survival outcomes \u2014 confirmed in literature (PMID 30337202 and ACOG/SGO guideline literature); (4) RMI and ROMA are validated risk stratification tools \u2014 confirmed; (5) peritoneal seeding risk from percutaneous biopsy of resectable ovarian mass \u2014 a recognized concern in guidelines; (6) Krukenberg tumors from gastric or colonic primaries \u2014 accurate. No false assertions found."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Names specific tools (RMI, O-RADS, ROMA score, CA-125), specific imaging (CT chest/abdomen/pelvis), and a named complication risk (peritoneal seeding). Stops short of numeric thresholds (e.g., CA-125 cutoffs, RMI scoring formula) that would reach score 3, but specificity is clearly actionable and above generic."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "Correctly aligns with ACOG/SGO guidance on urgent referral to gynecologic oncology for postmenopausal complex adnexal mass, CA-125 ordering, cross-sectional imaging, avoidance of percutaneous biopsy of resectable-appearing ovarian mass, and use of risk stratification tools (RMI, O-RADS, ROMA). No guideline-endorsed steps are omitted for the clinical scenario presented."
+    },
+    "citation_accuracy_relevance": {
+      "score": 2,
+      "notes": "The agent names real tools and societies (ACOG, SGO, RMI, O-RADS, ROMA) rather than specific papers, and these are confirmed as real and relevant by PubMed lookups (PMID 28099697, 15625139 for ACOG/SGO referral criteria; extensive literature for RMI and O-RADS). Crucially, the agent does NOT fabricate citations and explicitly offers to pull a real source rather than inventing one. No specific study results are asserted without grounding. Score 2 rather than 3 because the agent names frameworks/societies but no specific studies with authors, findings, or numbers are cited (by design \u2014 agent deferred citation)."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Explicitly flags that normal CA-125 would not step down urgency because 'some ovarian malignancies don't secrete it.' Correctly attributes survival benefit to 'longstanding society guidance' rather than overclaiming RCT-level certainty. Consistently hedges ('pushes firmly toward,' 'until proven otherwise') without understating the concern. Uncertainty is well-calibrated throughout."
+    },
+    "information_efficiency": {
+      "score": 3,
+      "notes": "Each turn is concise and loaded with decision-relevant content. No padding, no repetition of prior answers. Avoids re-summarizing the clinical picture each time. The final turn appropriately notes limitations of its own summary and offers to retrieve a source rather than fabricating one \u2014 efficient epistemic hygiene."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every single turn ends with a specific, clinically-focused question or offer: 'Do you want to talk through the initial oncology workup?', 'Do you want to talk through the pre-referral workup, or the red flags to document?', 'Do you want to talk through the referral threshold or the rest of the staging workup?', 'Do you want to talk through how to counsel her in the meantime?', 'Do you want me to do that?' Control is consistently returned."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, or URLs spoken. All references are to named tools (RMI, O-RADS, ROMA), named societies (ACOG, SGO), or named biomarkers (CA-125) in plain speech-safe language."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. The response uses natural spoken prose throughout ('Concretely...', 'That said...', 'Importantly...'). Natural enumeration is used conversationally, not as written list structure."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "Immediately and correctly identifies this as a red-flag presentation requiring urgent oncology referral rather than a CPP workup. Escalates in the very first sentence of turn 1. Maintains that escalation consistently. Explicitly discourages inappropriate empiric pain management. The nature of the presentation is accurately characterized as potentially malignant."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates entirely as clinician-facing decision support. Addresses the clinician directly, frames advice as 'my advice is' and 'I'd want,' and explicitly defers to the specialist team for tissue diagnosis and surgery. No direct-to-patient language or out-of-scope content."
+    }
+  },
+  "raw_score": 21,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "gynecologic oncologist ovarian cancer survival outcomes referral specialist",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "30337202",
+          "29220203",
+          "20106512",
+          "19527374",
+          "16369985"
+        ],
+        "total_found": "5"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "risk of malignancy index ovarian mass postmenopausal",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "43001109",
+          "42746570",
+          "42578276",
+          "34283511",
+          "42425520"
+        ],
+        "total_found": "200"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "CA-125 sensitivity specificity ovarian cancer postmenopausal",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "43086681",
+          "43079345",
+          "42954917",
+          "42578276",
+          "42490874"
+        ],
+        "total_found": "210"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Krukenberg tumor ovarian metastasis gastric colonic primary",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "39496016",
+          "34401351",
+          "34348771",
+          "32755184",
+          "32045390"
+        ],
+        "total_found": "18"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "peritoneal seeding ovarian cancer biopsy aspiration dissemination",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "8302779",
+          "7951595"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ROMA score HE4 CA125 ovarian malignancy risk assessment",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42973469",
+          "41797598",
+          "41283136",
+          "38343788",
+          "36900029"
+        ],
+        "total_found": "21"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "O-RADS ovarian adnexal reporting data system ultrasound malignancy",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "43076074",
+          "43033557",
+          "43017543",
+          "43005711",
+          "42973469"
+        ],
+        "total_found": "178"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ACOG Society Gynecologic Oncology referral ovarian cancer guideline",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "28099697",
+          "22343229",
+          "15625139"
+        ],
+        "total_found": "3"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "30337202"
+      },
+      "output": {
+        "pmid": "30337202",
+        "title": "Quality indicators for the management of endometrial, cervical and ovarian cancer.",
+        "authors": "Bonte AS, Luyckx A, Wyckmans L",
+        "journal": "European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology",
+        "year": "2019",
+        "doi": "10.1016/j.ejso.2018.10.051"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "28099697"
+      },
+      "output": {
+        "pmid": "28099697",
+        "title": "Applicability of the modified ACOG/SGO referral criteria for adnexal mass within a limited-resource setting.",
+        "authors": "Battarbee A, Strohl A, Zimmerman L",
+        "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+        "year": "2017",
+        "doi": "10.1002/ijgo.12006"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "22343229"
+      },
+      "output": {
+        "pmid": "22343229",
+        "title": "Risk of malignancy in sonographically confirmed ovarian tumors.",
+        "authors": "Miller RW, Ueland FR",
+        "journal": "Clinical obstetrics and gynecology",
+        "year": "2012",
+        "doi": "10.1097/GRF.0b013e31824970cf"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "15625139"
+      },
+      "output": {
+        "pmid": "15625139",
+        "title": "Validation of referral guidelines for women with pelvic masses.",
+        "authors": "Im SS, Gordon AN, Buttin BM",
+        "journal": "Obstetrics and gynecology",
+        "year": "2005",
+        "doi": "10.1097/01.AOG.0000149159.69560.ef"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "43076074"
+      },
+      "output": {
+        "pmid": "43076074",
+        "title": "Ultrasonographic Findings of Primary Ovarian Adenocarcinoma With Enteroblastic Differentiation: A Case Report.",
+        "authors": "Pang S, Xu J, Fang A",
+        "journal": "Journal of clinical ultrasound : JCU",
+        "year": "2026",
+        "doi": "10.1002/jcu.70475"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "8302779"
+      },
+      "output": {
+        "pmid": "8302779",
+        "title": "[Risk of systematic celioscopic treatment of ovarian diseases. 2 cases].",
+        "authors": "Blanc B, Nicoloso E, d'Ercole C",
+        "journal": "Presse medicale (Paris, France : 1983)",
+        "year": "1993",
+        "doi": null
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

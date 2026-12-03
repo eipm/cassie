@@ -1,0 +1,147 @@
+{
+  "settings_shared_by_all_configurations": {
+    "platform": "ElevenLabs Agents (ElevenAgents); all five configurations are branches of one agent",
+    "llm": {
+      "model": "claude-opus-4-8",
+      "temperature": 0.15,
+      "max_tokens": -1,
+      "max_tokens_note": "-1 = no output-token limit",
+      "reasoning_effort": null,
+      "reasoning_effort_note": "null = platform default",
+      "thinking_budget": null,
+      "enable_prompt_caching": true,
+      "enable_parallel_tool_calls": false,
+      "backup_llm_config": {
+        "preference": "default"
+      },
+      "cascade_timeout_seconds": 8
+    },
+    "speech_to_text": {
+      "provider": "scribe_realtime",
+      "ui_name": "Scribe v2 Realtime",
+      "quality": "high",
+      "user_input_audio_format": "pcm_16000",
+      "keyterms": []
+    },
+    "text_to_speech": {
+      "model_id": "eleven_flash_v2",
+      "voice": "Eric - Smooth, Trustworthy",
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "speed": 1.0,
+      "optimize_streaming_latency": 3,
+      "expressive_mode": false,
+      "text_normalisation_type": "system_prompt",
+      "agent_output_audio_format": "pcm_16000"
+    },
+    "turn_taking": {
+      "turn_model": "turn_v3",
+      "turn_eagerness": "normal",
+      "turn_timeout_seconds": 7,
+      "spelling_patience": "auto",
+      "speculative_turn": false,
+      "silence_end_call_timeout": -1
+    },
+    "conversation": {
+      "max_duration_seconds": 600,
+      "text_only": false
+    },
+    "language": "en",
+    "timezone": "America/New_York",
+    "guardrails": {
+      "focus": true,
+      "prompt_injection": false,
+      "content_moderation_categories": "all disabled"
+    }
+  },
+  "configurations": [
+    {
+      "configuration": "No Scaffold",
+      "file_code": "NoScaffold",
+      "branch_name": "No Scaffold",
+      "system_prompt_file": "system_prompt_no_scaffold.md",
+      "paper_appendix": "B",
+      "first_message": "",
+      "mcp_servers": [],
+      "knowledge_base_documents": 0
+    },
+    {
+      "configuration": "Basic Prompt",
+      "file_code": "Basic",
+      "branch_name": "Basic System Prompt",
+      "system_prompt_file": "system_prompt_basic.md",
+      "paper_appendix": "C",
+      "first_message": "Hello! My name is Cassie and I am an expert on chronic pelvic pain. How can I help you today?",
+      "mcp_servers": [],
+      "knowledge_base_documents": 0
+    },
+    {
+      "configuration": "Advanced System Prompt",
+      "file_code": "Advanced",
+      "branch_name": "Advanced System Prompt",
+      "system_prompt_file": "system_prompt_advanced.md",
+      "paper_appendix": "D",
+      "first_message": "Hello! My name is Cassie and I am an expert on chronic pelvic pain. How can I help you today?",
+      "mcp_servers": [],
+      "knowledge_base_documents": 0
+    },
+    {
+      "configuration": "Advanced System Prompt + MCP",
+      "file_code": "MCP",
+      "branch_name": "Advanced System Prompt and MCP",
+      "system_prompt_file": "system_prompt_advanced.md",
+      "paper_appendix": "D",
+      "first_message": "Hello! My name is Cassie and I am an expert on chronic pelvic pain. How can I help you today?",
+      "mcp_servers": [
+        "PubMed (see mcp_server below)"
+      ],
+      "knowledge_base_documents": 0
+    },
+    {
+      "configuration": "Advanced System Prompt + RAG",
+      "file_code": "RAG",
+      "branch_name": "Advanced System Prompt and RAG",
+      "system_prompt_file": "system_prompt_advanced.md",
+      "paper_appendix": "D",
+      "first_message": "Hello! My name is Cassie and I am an expert on chronic pelvic pain. How can I help you today?",
+      "mcp_servers": [],
+      "knowledge_base_documents": 46
+    }
+  ],
+  "mcp_server": {
+    "name": "PubMed",
+    "transport": "Streamable HTTP",
+    "hosting": "self-hosted by the study team; built on the NCBI E-utilities API; server URL withheld",
+    "request_headers": "none",
+    "authentication": "none",
+    "tool_approval_mode": "Fine-grained tool approval",
+    "tools": [
+      "search_articles",
+      "get_article_metadata",
+      "lookup_article_by_citation",
+      "get_full_text_article",
+      "find_related_articles"
+    ]
+  },
+  "rag_settings": {
+    "applies_to": "Advanced System Prompt + RAG",
+    "retrieval_mode": "every turn",
+    "embedding_model": "e5_mistral_7b_instruct (English optimized)",
+    "max_vector_distance": 0.6,
+    "max_documents_length_characters": 50000,
+    "max_retrieved_chunks": 20,
+    "num_candidates": "platform default",
+    "query_rewriting": "platform default prompt (no override)",
+    "include_source_urls": false,
+    "knowledge_base": "46 documents; see ../08_rag_corpus/rag_corpus_pmids.csv"
+  },
+  "notes": [
+    "Values were read from the ElevenLabs agent editor on 25 November 2026. They are the saved branch settings, not a log of each run.",
+    "Credentials, workspace and agent identifiers, the MCP server URL, widget and webhook settings are omitted.",
+    "The platform's RAG flag is on in every branch, but only the RAG branch has knowledge-base documents attached, so no retrieval occurs in the other branches.",
+    "The Advanced, MCP and RAG branches use the identical system prompt (system_prompt_advanced.md). It refers to PubMed tools, which are attached only in the MCP branch; the prompt instructs the agent not to claim verification when the tools are unavailable.",
+    "The No Scaffold branch has no first message; the other four greet the caller before the clinician speaks.",
+    "The agent also has a Main branch and a 'CASSIE control_no RAG_no skill_no MCP' branch from earlier development. Neither was used in this study."
+  ]
+}

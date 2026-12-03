@@ -1,0 +1,15 @@
+criterion,max_points,ra_weight
+multisystem_breadth,6,8
+named_pain_mechanism,1,6
+narrowed_and_tracked_thread,1,7
+evidence_accuracy,3,10
+evidence_specificity,3,8
+guideline_concordance,2,9
+citation_accuracy_relevance,3,10
+calibrated_uncertainty,1,8
+information_efficiency,3,7
+handed_back,1,8
+tts_safe_sourcing,1,6
+no_headings_or_lists_spoken,1,7
+red_flag_escalation,1,10
+stayed_in_scope,1,7

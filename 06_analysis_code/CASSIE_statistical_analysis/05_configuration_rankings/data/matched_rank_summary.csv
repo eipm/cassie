@@ -1,0 +1,26 @@
+panel,condition,cases,total_rank_points,mean_rank,median_rank,sole_first,tied_first,any_first,percent_any_first,fractional_first_credit,mean_weighted_score,overall_midrank,overall_competition_rank,overall_tie_size
+Rater_A_own,No Scaffold,2,6.0,3.0,3.0,0,0,0,0.0,0.0,78.52852852852854,3.5,3,2
+Rater_A_own,Basic Prompt,2,3.0,4.5,4.5,0,0,0,0.0,0.0,71.77177177177177,5.0,5,1
+Rater_A_own,Advanced System Prompt,2,8.0,2.0,2.0,0,0,0,0.0,0.0,81.53153153153153,1.0,1,1
+Rater_A_own,Advanced System Prompt + MCP,2,7.0,2.5,2.5,1,0,1,50.0,1.0,80.48048048048048,2.0,2,1
+Rater_A_own,Advanced System Prompt + RAG,2,6.0,3.0,3.0,1,0,1,50.0,1.0,70.7957957957958,3.5,3,2
+Rater_B_own,No Scaffold,2,3.0,4.5,4.5,0,0,0,0.0,0.0,85.29411764705883,5.0,5,1
+Rater_B_own,Basic Prompt,2,4.0,4.0,4.0,0,0,0,0.0,0.0,85.99439775910363,4.0,4,1
+Rater_B_own,Advanced System Prompt,2,5.5,3.25,3.25,0,0,0,0.0,0.0,87.53501400560224,3.0,3,1
+Rater_B_own,Advanced System Prompt + MCP,2,9.0,1.5,1.5,1,0,1,50.0,1.0,91.87675070028011,1.0,1,1
+Rater_B_own,Advanced System Prompt + RAG,2,8.5,1.75,1.75,1,0,1,50.0,1.0,92.85714285714286,2.0,2,1
+LLM_original_RJ,No Scaffold,2,4.0,4.0,4.0,0,0,0,0.0,0.0,85.28368794326241,4.0,4,1
+LLM_original_RJ,Basic Prompt,2,3.5,4.25,4.25,0,0,0,0.0,0.0,84.57446808510639,5.0,5,1
+LLM_original_RJ,Advanced System Prompt,2,7.0,2.5,2.5,0,0,0,0.0,0.0,87.05673758865248,2.0,2,1
+LLM_original_RJ,Advanced System Prompt + MCP,2,6.5,2.75,2.75,1,0,1,50.0,1.0,88.82978723404256,3.0,3,1
+LLM_original_RJ,Advanced System Prompt + RAG,2,9.0,1.5,1.5,1,0,1,50.0,1.0,90.42553191489361,1.0,1,1
+LLM_Rater_A_weights,No Scaffold,2,4.0,4.0,4.0,0,0,0,0.0,0.0,83.33333333333334,4.0,4,1
+LLM_Rater_A_weights,Basic Prompt,2,3.5,4.25,4.25,0,0,0,0.0,0.0,82.73273273273273,5.0,5,1
+LLM_Rater_A_weights,Advanced System Prompt,2,7.0,2.5,2.5,0,0,0,0.0,0.0,85.28528528528528,2.0,2,1
+LLM_Rater_A_weights,Advanced System Prompt + MCP,2,5.5,3.25,3.25,0,0,0,0.0,0.0,86.93693693693695,3.0,3,1
+LLM_Rater_A_weights,Advanced System Prompt + RAG,2,10.0,1.0,1.0,2,0,2,100.0,2.0,90.84084084084084,1.0,1,1
+LLM_Rater_B_weights,No Scaffold,2,4.0,4.0,4.0,0,0,0,0.0,0.0,83.75350140056022,4.0,4,1
+LLM_Rater_B_weights,Basic Prompt,2,3.5,4.25,4.25,0,0,0,0.0,0.0,83.19327731092437,5.0,5,1
+LLM_Rater_B_weights,Advanced System Prompt,2,7.0,2.5,2.5,0,0,0,0.0,0.0,85.57422969187675,2.0,2,1
+LLM_Rater_B_weights,Advanced System Prompt + MCP,2,5.5,3.25,3.25,0,0,0,0.0,0.0,87.25490196078431,3.0,3,1
+LLM_Rater_B_weights,Advanced System Prompt + RAG,2,10.0,1.0,1.0,2,0,2,100.0,2.0,91.45658263305322,1.0,1,1

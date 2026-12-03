@@ -1,0 +1,35 @@
+Omnibus tests
+# A tibble: 3 × 10
+  outcome     test  statistic   df1   df2        p p_holm_3_outcomes effect_name
+  <chr>       <chr>     <dbl> <dbl> <dbl>    <dbl>             <dbl> <chr>      
+1 Flesch–Kin… Repe…     160.      4    76 3.52e-36          7.04e-36 Generalize…
+2 SMOG grade… Repe…     166.      4    76 9.69e-37          2.91e-36 Generalize…
+3 GPT-2 perp… Frie…      41.5     4    NA 2.14e- 8          2.14e- 8 Kendall's W
+# ℹ 2 more variables: effect <dbl>, mauchly_p <dbl>
+
+Planned advanced-versus-control comparisons
+# A tibble: 18 × 7
+   Outcome Comparison Effect estimate (95%…¹ `Effect-size measure` `Effect size`
+   <chr>   <chr>      <chr>                  <chr>                 <chr>        
+ 1 Flesch… Advanced … -4.68 (-5.09 to -4.27) Cohen's dz            -5.340       
+ 2 Flesch… Advanced … -2.97 (-3.47 to -2.47) Cohen's dz            -2.769       
+ 3 Flesch… Advanced … -4.46 (-4.97 to -3.96) Cohen's dz            -4.147       
+ 4 Flesch… Advanced … -2.75 (-3.39 to -2.12) Cohen's dz            -2.027       
+ 5 Flesch… Advanced … -4.04 (-4.47 to -3.61) Cohen's dz            -4.385       
+ 6 Flesch… Advanced … -2.33 (-2.74 to -1.91) Cohen's dz            -2.644       
+ 7 SMOG g… Advanced … -3.82 (-4.16 to -3.48) Cohen's dz            -5.275       
+ 8 SMOG g… Advanced … -2.27 (-2.65 to -1.89) Cohen's dz            -2.772       
+ 9 SMOG g… Advanced … -3.70 (-4.06 to -3.33) Cohen's dz            -4.734       
+10 SMOG g… Advanced … -2.14 (-2.61 to -1.68) Cohen's dz            -2.163       
+11 SMOG g… Advanced … -3.24 (-3.64 to -2.84) Cohen's dz            -3.804       
+12 SMOG g… Advanced … -1.69 (-2.01 to -1.36) Cohen's dz            -2.435       
+13 GPT-2 … Advanced … 11.26 (8.06 to 14.09)  Matched-pairs rank-b… 0.971        
+14 GPT-2 … Advanced … 9.93 (6.30 to 13.02)   Matched-pairs rank-b… 0.943        
+15 GPT-2 … Advanced … 10.14 (7.44 to 13.46)  Matched-pairs rank-b… 1.000        
+16 GPT-2 … Advanced … 9.31 (5.86 to 12.26)   Matched-pairs rank-b… 0.962        
+17 GPT-2 … Advanced … 7.62 (4.47 to 10.45)   Matched-pairs rank-b… 0.895        
+18 GPT-2 … Advanced … 6.36 (2.56 to 9.35)    Matched-pairs rank-b… 0.810        
+# ℹ abbreviated name: ¹​`Effect estimate (95% CI)`
+# ℹ 2 more variables: `Holm-adjusted p` <chr>, Interpretation <chr>
+
+Outputs saved to results/readability 

@@ -1,0 +1,24 @@
+{
+  "primary_panels": [
+    "Rater_A_own",
+    "Rater_B_own",
+    "LLM_original_RJ"
+  ],
+  "matched_cases": [
+    "V05",
+    "V15"
+  ],
+  "matched_transcripts_per_panel": 10,
+  "rank_1_points": 5,
+  "rank_5_points": 1,
+  "ranking_input": "Exact integer units sum(score * weight * 6 / maximum), before display rounding",
+  "ties": "Average occupied ranks; points = 6 minus midrank; fractional rank-frequency allocation",
+  "overall_order": "Descending total rank points across the two cases; equal totals retain tied overall ranks",
+  "original_100_transcript_ranks_reproduced_exactly": true,
+  "original_20_case_summary_reproduced_exactly": true,
+  "points_per_case": 15,
+  "points_per_two_case_panel": 30,
+  "rank_frequencies_sum_to_two_at_each_position": true,
+  "no_inferential_tests_added": true,
+  "RJ_named_configuration_order_available": false
+}

@@ -1,0 +1,2 @@
+"analysis","observed_counts","expected_count_per_condition","pearson_chi_square","degrees_of_freedom","asymptotic_p_value","exact_multinomial_p_value","exact_test_definition","conclusion_at_0_05"
+"First-place counts across five conditions","1;2;4;8;5",4,7.5,4,0.111709292816043,0.119407976297583,"Sum of equal-probability multinomial outcomes with Pearson chi-square at least as large as observed","Not statistically significant"

@@ -1,0 +1,23 @@
+vignette,topic,task,NoScaffold,Basic,Advanced,MCP,RAG
+V01,endometriosis,Dx,71,86,86,86,82
+V02,GSM_menopause,Dx,71,61,79,79,75
+V03,adenomyosis,Dx,71,71,82,71,64
+V04,interstitial_cystitis,Dx,75,79,89,93,75
+V05,pelvic_floor_dysfunction,Dx,79,79,82,89,89
+V06,vestibulodynia,Dx,71,82,75,75,89
+V07,adnexal_mass,Dx,71,71,68,64,75
+V08,pelvic_venous,Dx,79,75,79,89,75
+V09,central_sensitization,Dx,93,89,79,79,86
+V10,central_sensitization,Dx,82,93,75,82,82
+V11,endometriosis,Tx,71,71,96,75,79
+V12,GSM_menopause,Tx,71,64,86,86,79
+V13,adenomyosis,Tx,71,71,68,64,82
+V14,interstitial_cystitis,Tx,75,71,86,75,79
+V15,pelvic_floor_dysfunction,Tx,79,75,79,75,82
+V16,vestibulodynia,Tx,79,71,75,86,86
+V17,adnexal_mass,Tx,68,68,64,71,64
+V18,pelvic_venous,Tx,68,75,75,86,86
+V19,multifactorial,Tx,79,82,75,89,75
+V20,unclear_refractory,Tx,82,86,75,79,82
+AVG (all 20),,,75.3,76,78.65,79.65,79.3
+"AVG (excl. red-flag, n=18)",,,75.94,76.72,80.06,81,80.39

@@ -1,0 +1,4 @@
+"weight_scheme","n_cases","counts","pearson_chi_square","exact_multinomial_p"
+"original_RJ",20,"1;2;4;8;5",7.5,0.119407976297583
+"average_normalized",20,"1;2;4;7;6",6.5,0.181946573432868
+"average_raw",20,"1;2;4;7;6",6.5,0.181946573432868

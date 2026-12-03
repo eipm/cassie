@@ -1,0 +1,8 @@
+Criterion-level analysis completed successfully.
+Variable criteria: 7; invariant criteria: 7.
+Holm-significant omnibus criteria: 2.
+Significant omnibus criteria: Named pain mechanism; Citation accuracy and relevance.
+Hierarchical Holm-significant post-hoc pairs: 1.
+Globally Holm-significant pairs across all 70: 0.
+Holm-significant advanced-versus-control pairs across all 42: 1.
+Report: ./01_clinical/outputs/weighted_analysis/criterion_level/CRITERION_LEVEL_REPORT.md

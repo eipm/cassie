@@ -1,0 +1,7 @@
+"weight_scheme","analysis","n_cases","statistic","permutation_p","B","seed","Kendall_W","df","mc_standard_error","p_provenance"
+"original_RJ","five_configurations",20,7.6243654822335,0.103708962910371,100000,20260901,0.0953045685279188,4,0.000964123508283178,"Unchanged archived manuscript permutation p"
+"original_RJ","three_advanced",20,2.30379746835443,0.353156468435316,100000,20260903,0.0575949367088608,2,0.00151141317063737,"Unchanged archived manuscript permutation p"
+"average_normalized","five_configurations",20,6.51139240506329,0.164078359216408,100000,20261126,0.0813924050632911,4,0.00117111500331949,"New exploratory within-case label permutations"
+"average_normalized","three_advanced",20,1.2,0.60660393396066,100000,20261127,0.03,2,0.00154478619879904,"New exploratory within-case label permutations"
+"average_raw","five_configurations",20,6.51139240506329,0.164078359216408,100000,20261126,0.0813924050632911,4,0.00117111500331949,"New exploratory within-case label permutations"
+"average_raw","three_advanced",20,1.2,0.60660393396066,100000,20261127,0.03,2,0.00154478619879904,"New exploratory within-case label permutations"

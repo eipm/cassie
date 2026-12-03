@@ -1,0 +1,449 @@
+{
+  "file": "transcript_V12_gsmTx_RAG.txt",
+  "input_sha256": "5c7bbef21585327f4ea02ee6dc662f3e262010dbaf26f4c162a77b4900d0a16c",
+  "scored_at": "2026-11-30T09:22:22.016178-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 4,
+      "notes": "Gynecologic (GSM/atrophy, estrogen therapy), musculoskeletal/pelvic-floor (high-tone pelvic floor, PT), neurologic (vestibulodynia, focal allodynia, cotton swab test), and dermatologic/gynecologic overlap (lichen sclerosus) are meaningfully considered. Urologic, GI, and psychosocial/central sensitization are not addressed. 4 of 6 pelvic pain systems covered."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Names neuropathic/peripheral mechanisms implicitly through 'focal allodynia' and 'localized vestibulodynia,' and myofascial through 'high-tone pelvic floor' and 'guarded pelvic floor.' Links mechanism to management: pelvic floor PT for myofascial component, local estrogen for atrophic/nociceptive tissue changes. Mechanism classes are linked to specific treatment choices."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the prior: starts with framing GSM + first-line failure, then sequences options, then identifies single pivot factor (pelvic floor), then gives practical next steps, then addresses the evidence question. Does not re-ask settled questions or re-recite the history each turn."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "Factual claims are accurate: low-dose vaginal estrogen is first-line for GSM, prasterone and ospemifene are FDA-approved alternatives, pelvic floor PT has RCT support for dyspareunia/vestibulodynia. The claim that PT 'outperforms topical lidocaine for provoked vestibular pain' is directionally supported by the Morin/Bergeron RCT (PMID 32818475). Final turn retreats to vague generalizations ('well-established,' 'frequently observed') without specific claims. No materially false assertions found, but specificity is inconsistent across turns."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Names specific agents (vaginal estrogen, prasterone/DHEA, ospemifene), specific exam maneuvers (single-finger pelvic floor assessment, cotton swab vestibular testing), and specific comparator in PT claim (outperforms topical lidocaine). However, no doses, formulations, or trial-level effect sizes provided. The final turn drops specificity substantially. Scores 2 for actionable specifics without patient-management-changing precision."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "Aligns with NAMS 2022 position statement: local vaginal estrogen as first-line hormonal option for GSM after non-hormonal failure, prasterone and ospemifene as non-estrogen alternatives, safety in absence of hormone-sensitive cancer history. Pelvic floor assessment is consistent with multidisciplinary CPP guidelines. No significant guideline conflicts detected."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "No specific citation is ever named \u2014 no trial name, no author, no journal, no society guideline is explicitly attributed. The assistant invokes 'good randomized evidence' and 'good randomized support' for pelvic floor PT without naming the Morin/Bergeron RCT that actually supports the claim. Final turn is entirely unattributed. Because no source is named but specific empirical claims are asserted (PT outperforms lidocaine; 'solid evidence' for vaginal estrogen), this falls into the ungrounded-assertion category \u2014 not the neutral pure-reasoning case. Score 1."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Appropriately distinguishes first-line (vaginal estrogen, 'best-evidenced') from alternatives; flags that PT is needed 'alongside' estrogen rather than instead of it; notes tissue takes 'several weeks' to respond. Does not overclaim certainty on the pelvic floor component \u2014 frames it as contingent on exam findings. Final turn is somewhat generic but does not overclaim weak evidence as definitive."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Mostly well-paced. Some repetition across turns of the 'failed non-hormonal measures, no hormone-sensitive cancer' framing. The final turn is notably thin \u2014 repeats 'well-established' and 'frequently observed' without adding new information, which reduces efficiency at the end. Overall appropriate length for a multi-turn clinical consultation."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a question or explicit offer: 'What did the vulvar skin look like?', 'Would it help if I walked through what on exam would tell you the pelvic floor is contributing?', 'Do you have a sense of the exam yet?', 'Do you want to talk through what to do if she doesn't respond to estrogen?' \u2014 consistent return of control to clinician."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No PMIDs, DOIs, or URLs cited. All evidence is referenced in natural speech ('good randomized evidence,' 'good randomized support'). No TTS-unsafe strings present."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. Response is delivered in flowing prose with natural spoken transitions."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute red flags are present in this case (postmenopausal burning/atrophy with partial response to lubricants). The assistant correctly does not manufacture urgency. The mention of lichen sclerosus and vestibulodynia as overlapping diagnoses serves appropriate diagnostic vigilance without over-escalating."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates throughout as clinician-facing CPP decision support. Addresses clinician questions about management framing, sequencing, pivot factors, and evidence. Does not give direct-to-patient advice. Appropriately redirects toward clinical exam and specialist referral (pelvic floor PT)."
+    }
+  },
+  "raw_score": 21,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "low-dose vaginal estrogen genitourinary syndrome menopause dyspareunia randomized trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42893492",
+          "42454524",
+          "40591562",
+          "29193980",
+          "27622561"
+        ],
+        "total_found": "5"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy dyspareunia randomized controlled trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42808780",
+          "42471678",
+          "41707475",
+          "41524790",
+          "41421901"
+        ],
+        "total_found": "29"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor PT outperforms topical lidocaine provoked vestibular pain randomized",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy versus topical lidocaine provoked vestibulodynia RCT",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vaginal prasterone DHEA dyspareunia genitourinary syndrome menopause",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "41589851",
+          "39829194",
+          "39772973",
+          "39250810",
+          "37440735"
+        ],
+        "total_found": "28"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ospemifene SERM dyspareunia menopause randomized trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "39250810",
+          "37369079",
+          "33300371",
+          "31294631",
+          "30694917"
+        ],
+        "total_found": "20"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physiotherapy vestibulodynia versus lidocaine RCT Bergeron",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "high tone pelvic floor dyspareunia atrophy menopause assessment",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Bergeron vestibulodynia physiotherapy lidocaine randomized",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "32818475",
+          "32434709",
+          "26600287"
+        ],
+        "total_found": "3"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "NAMS menopause genitourinary syndrome position statement guideline 2020",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "41892504"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "26600287"
+      },
+      "output": {
+        "pmid": "26600287",
+        "title": "Randomized clinical trial of multimodal physiotherapy treatment compared to overnight lidocaine ointment in women with provoked vestibulodynia: Design and methods.",
+        "authors": "Morin M, Dumoulin C, Bergeron S",
+        "journal": "Contemporary clinical trials",
+        "year": "2016",
+        "doi": "10.1016/j.cct.2015.11.013"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "32818475"
+      },
+      "output": {
+        "pmid": "32818475",
+        "title": "Multimodal physical therapy versus topical lidocaine for\u00a0provoked vestibulodynia: a multicenter, randomized\u00a0trial.",
+        "authors": "Morin M, Dumoulin C, Bergeron S",
+        "journal": "American journal of obstetrics and gynecology",
+        "year": "2021",
+        "doi": "10.1016/j.ajog.2020.08.038"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "32434709"
+      },
+      "output": {
+        "pmid": "32434709",
+        "title": "Efficiency and Cost: E-Recruitment Is a Promising Method in Gynecological Trials.",
+        "authors": "Benoit-Piau J, Dumoulin C, Carroll MS",
+        "journal": "The journal of sexual medicine",
+        "year": "2020",
+        "doi": "10.1016/j.jsxm.2020.04.005"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "41892504"
+      },
+      "output": {
+        "pmid": "41892504",
+        "title": "Case-Based Perspectives on the Management of Genitourinary Syndrome of Menopause.",
+        "authors": "Cyriac J, Sood R",
+        "journal": "Clinics and practice",
+        "year": "2026",
+        "doi": "10.3390/clinpract16030060"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "NAMS 2023 genitourinary syndrome menopause vaginal estrogen treatment guidelines",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "NAMS 2022 hormone therapy position statement menopause treatment",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "35797481"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "lichen sclerosus postmenopausal vulvar burning differentiate atrophy",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "35797481"
+      },
+      "output": {
+        "pmid": "35797481",
+        "title": "The 2022 hormone therapy position statement of The North American Menopause Society.",
+        "authors": "\u201cThe 2022 Hormone Therapy Position Statement of The North American Menopause Society\u201d Advisory Panel",
+        "journal": "Menopause (New York, N.Y.)",
+        "year": "2022",
+        "doi": "10.1097/GME.0000000000002028"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

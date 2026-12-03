@@ -1,0 +1,10 @@
+{
+  "started": "2026-11-30T09:10:16.811893-08:00",
+  "judge_model": "claude-sonnet-4-6",
+  "anthropic_sdk": "1.0.0",
+  "judge_py_sha256": "c583c363d6734085bad0a3983359d7d4e1a465376b9cabe2fa1f5f458ae042c6",
+  "eval_transcripts_py_sha256": "d416947e254cba6eb22cba0d05d1ecab59de1394eddcb797364d720d2ebf275f",
+  "corpus": null,
+  "verify": true,
+  "ncbi_api_key_set": false
+}

@@ -1,0 +1,47 @@
+script,purpose,status
+01_clinical/run_weighted_analysis.R,Original weighted clinical analysis entry point,Original analysis
+01_clinical/run_criterion_level_analysis.R,Criterion analysis entry point,Original analysis
+01_clinical/R/weighted_analysis.R,Weighted composites Friedman contrasts rankings and mixed model sensitivity,Original decimal score contrasts superseded by 04_score_sensitivity
+01_clinical/R/criterion_level_analysis.R,Criterion specific paired comparisons,Original analysis
+02_language/R/readability_inference.R,Readability and GPT2 perplexity inference,Earlier three outcome analysis
+02_language/R/integrated_nlp_inference.R,Integrated language metric inference and exploratory correlations,Six outcome analysis with terminology exploratory
+03_clinician_agreement/R/common_weight_agreement.R,Item kappa and composite agreement under common weights,Current matched assessment
+03_clinician_agreement/R/clinician_specific_agreement.R,Clinician specific weights and mixed weight sensitivity,Current matched assessment
+04_score_sensitivity/R/01_packet_agreement.R,Earlier single clinician packet agreement and archived item reconstruction,Earlier single clinician assessment and shared functions
+04_score_sensitivity/R/02_score_sensitivity.R,Weight invariant item bootstrap and language multiplicity sensitivity,Decimal clinical contrasts superseded by exact tie results
+04_score_sensitivity/R/03_exact_tie_contrasts.R,Exact integer unit Wilcoxon contrasts and effect intervals,Corrected clinical composite contrasts
+04_score_sensitivity/R/04_verify_results.R,Independent agreement and archived result checks,Verification
+05_configuration_rankings/R/original_rank_method.R,Excerpt documenting original within case rank allocation,Reference excerpt requiring original analysis objects
+05_configuration_rankings/R/verify_rankings.R,Independent check of clinician and LLM rank tables,Verification
+06_averaged_weights/R/averaged_weight_statistics.R,Three clinician averaged weight sensitivity and matched agreement,Post hoc exploratory analysis
+07_figures/R/reexport_figures.R,Figures 2 and 3 with full configuration labels at 300 dpi,Figure export
+07_figures/R/linguistic_figure.R,Earlier five outcome language figure,Earlier figure export
+08_earlier_analyses/R/00_statistical_data_audit.R,Earlier unweighted analysis 00 statistical data audit,Historical analysis
+08_earlier_analyses/R/01_import_and_inspect.R,Earlier unweighted analysis 01 import and inspect,Historical analysis
+08_earlier_analyses/R/01_primary_descriptives.R,Earlier unweighted analysis 01 primary descriptives,Historical analysis
+08_earlier_analyses/R/02_clean_data.R,Earlier unweighted analysis 02 clean data,Historical analysis
+08_earlier_analyses/R/02_primary_friedman.R,Earlier unweighted analysis 02 primary friedman,Historical analysis
+08_earlier_analyses/R/03_descriptive_analysis.R,Earlier unweighted analysis 03 descriptive analysis,Historical analysis
+08_earlier_analyses/R/03_planned_contrasts.R,Earlier unweighted analysis 03 planned contrasts,Historical analysis
+08_earlier_analyses/R/04_primary_models.R,Earlier unweighted analysis 04 primary models,Historical analysis
+08_earlier_analyses/R/04_rank_descriptives.R,Earlier unweighted analysis 04 rank descriptives,Historical analysis
+08_earlier_analyses/R/05_contrasts_effect_sizes.R,Earlier unweighted analysis 05 contrasts effect sizes,Historical analysis
+08_earlier_analyses/R/05_mixed_model_sensitivity.R,Earlier unweighted analysis 05 mixed model sensitivity,Historical analysis
+08_earlier_analyses/R/06_red_flag_sensitivity.R,Earlier unweighted analysis 06 red flag sensitivity,Historical analysis
+08_earlier_analyses/R/06_sensitivity_analysis.R,Earlier unweighted analysis 06 sensitivity analysis,Historical analysis
+08_earlier_analyses/R/07_exploratory_criteria.R,Earlier unweighted analysis 07 exploratory criteria,Historical analysis
+08_earlier_analyses/R/07_figures.R,Earlier unweighted analysis 07 figures,Historical analysis
+08_earlier_analyses/R/08_figures.R,Earlier unweighted analysis 08 figures,Historical analysis
+08_earlier_analyses/R/08_tables.R,Earlier unweighted analysis 08 tables,Historical analysis
+08_earlier_analyses/R/09_results_summary.R,Earlier unweighted analysis 09 results summary,Historical analysis
+08_earlier_analyses/R/09_tables.R,Earlier unweighted analysis 09 tables,Historical analysis
+08_earlier_analyses/R/10_remove_invariant_columns_sensitivity.R,Earlier unweighted analysis 10 remove invariant columns sensitivity,Historical analysis
+08_earlier_analyses/R/11_compare_raw_and_100_scale.R,Earlier unweighted analysis 11 compare raw and 100 scale,Historical analysis
+08_earlier_analyses/R/12_criterion_specific_pairwise_analysis.R,Earlier unweighted analysis 12 criterion specific pairwise analysis,Historical analysis
+08_earlier_analyses/R/13_ranking_inference.R,Earlier unweighted analysis 13 ranking inference,Historical analysis
+08_earlier_analyses/R/14_normality_overall_score.R,Earlier unweighted analysis 14 normality overall score,Historical analysis
+08_earlier_analyses/R/15_advanced_family_ranking_contrast.R,Earlier unweighted analysis 15 advanced family ranking contrast,Historical analysis
+08_earlier_analyses/run_analysis.R,Earlier unweighted analysis run analysis,Historical analysis
+08_earlier_analyses/run_statistical_analysis.R,Earlier unweighted analysis run statistical analysis,Historical analysis
+run_analysis.R,Main branch runner with execution logs,Collection support
+checks/verify_reproduction.R,Numerical comparison against frozen reference results,Collection support

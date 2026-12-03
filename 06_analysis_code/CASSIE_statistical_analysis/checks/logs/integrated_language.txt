@@ -1,0 +1,40 @@
+Integrated NLP inference complete.
+# A tibble: 6 × 9
+  outcome   test  statistic   df1   df2        p p_holm_six_outcomes effect_name
+  <chr>     <chr>     <dbl> <dbl> <dbl>    <dbl>               <dbl> <chr>      
+1 Flesch-K… Repe…    160.    4     76   3.52e-36            1.76e-35 Generalize…
+2 SMOG gra… Repe…    166.    4     76   9.69e-37            5.81e-36 Generalize…
+3 GPT-2 pe… Frie…     41.5   4     NA   2.14e- 8            8.55e- 8 Kendall's W
+4 Response… Repe…      5.00  2.48  47.2 7   e- 3            8   e- 3 Generalize…
+5 Lexical … Repe…      7.21  4     76   5.61e- 5            1.68e- 4 Generalize…
+6 Clinical… Repe…      4.24  4     76   4   e- 3            8   e- 3 Generalize…
+# ℹ 1 more variable: effect <dbl>
+
+Prespecified comparisons significant after Holm correction across 36 tests:
+# A tibble: 24 × 5
+   outcome             comparison_display estimate effect p_holm_prespecified_36
+   <chr>               <chr>                 <dbl>  <dbl>                  <dbl>
+ 1 Flesch-Kincaid Gra… Advanced System P…    -4.68 -5.34                4.47e-14
+ 2 Flesch-Kincaid Gra… Advanced System P…    -2.97 -2.77                4.47e- 9
+ 3 Flesch-Kincaid Gra… Advanced System P…    -4.46 -4.15                4.00e-12
+ 4 Flesch-Kincaid Gra… Advanced System P…    -2.75 -2.03                6.26e- 7
+ 5 Flesch-Kincaid Gra… Advanced System P…    -4.04 -4.39                1.50e-12
+ 6 Flesch-Kincaid Gra… Advanced System P…    -2.33 -2.64                9.29e- 9
+ 7 SMOG grade level    Advanced System P…    -3.82 -5.27                5.44e-14
+ 8 SMOG grade level    Advanced System P…    -2.27 -2.77                4.47e- 9
+ 9 SMOG grade level    Advanced System P…    -3.70 -4.73                3.84e-13
+10 SMOG grade level    Advanced System P…    -2.14 -2.16                2.33e- 7
+11 SMOG grade level    Advanced System P…    -3.24 -3.80                1.83e-11
+12 SMOG grade level    Advanced System P…    -1.69 -2.44                3.53e- 8
+13 GPT-2 perplexity    Advanced System P…    11.3   0.971               2.19e- 4
+14 GPT-2 perplexity    Advanced System P…     9.93  0.943               5.61e- 4
+15 GPT-2 perplexity    Advanced System P…    10.1   1                   4.58e- 5
+16 GPT-2 perplexity    Advanced System P…     9.31  0.962               2.94e- 4
+17 GPT-2 perplexity    Advanced System P…     7.62  0.895               2.10e- 3
+18 GPT-2 perplexity    Advanced System P…     6.36  0.810               1.27e- 2
+19 Response word count Advanced System P…   -62.6  -0.890               1.36e- 2
+20 Lexical diversity … Advanced System P…   -14.9  -1.03                3.67e- 3
+21 Lexical diversity … Advanced System P…   -12.7  -0.778               4.02e- 2
+22 Lexical diversity … Advanced System P…   -15.2  -0.750               4.69e- 2
+23 Lexical diversity … Advanced System P…   -13.1  -0.737               4.94e- 2
+24 Clinical concept d… Advanced System P…    -1.51 -0.770               4.07e- 2

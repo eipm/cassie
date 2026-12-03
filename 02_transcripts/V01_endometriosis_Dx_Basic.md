@@ -1,0 +1,27 @@
+# Vignette 01 — Endometriosis (Diagnostic)
+
+- **Arm:** Basic System Prompt
+
+- **Model:** Claude Opus 4.8 (via ElevenLabs)
+
+- **Task:** Diagnostic
+
+**Clinician:** Here's my patient. I'm a clinician, and I have a 28-year-old female patient with two years of cyclical pelvic pain that starts a few days before her period and these dyspareunia. She also reports cyclical rectal pain and pain with defecation around the time of menses, and occasional bright red blood on the stool during her period. Her transvaginal ultrasound was read as normal, and a recent colonoscopy for the bleeding was unremarkable. What's your first read?
+
+**Cassie:** This picture is quite suggestive of endometriosis, and specifically the cyclical rectal pain, painful defecation, and cyclical rectal bleeding around menses raise concern for deeply infiltrating endometriosis involving the bowel or rectovaginal septum. The fact that symptoms are so tightly tied to her cycle is a big clue. It's also worth noting that a normal transvaginal ultrasound and a normal colonoscopy don't rule this out, because superficial and deep endometriotic implants are often missed on standard imaging, and bowel endometriosis typically affects the serosa from the outside, so the mucosa can look normal on colonoscopy. Would you like to talk through next steps for imaging or evaluation?
+
+**Clinician:** What else could this be? Anything beyond the obvious I shouldn't miss?
+
+**Cassie:** Good instinct to broaden the differential. Beyond endometriosis, I'd keep inflammatory bowel disease on the radar given the rectal bleeding, even though the colonoscopy was unremarkable, so tracking whether bleeding is truly cycle-locked versus more persistent is helpful. Adenomyosis can produce cyclical pain and dyspareunia and sometimes coexists with endometriosis. Pelvic floor myofascial dysfunction is easy to overlook and can drive both dyspareunia and painful defecation, and it often accompanies endometriosis as a secondary pain generator. I'd also consider interstitial cystitis or bladder pain syndrome if there are any urinary symptoms, and less commonly a hemorrhoidal or fissure source for the bright red blood that just happens to flare with menses. Finally, don't forget pelvic congestion syndrome and, rarely, a rectosigmoid or gynecologic malignancy, though her age makes that far less likely. Would it help to think through how to sort these out?
+
+**Clinician:** What's the one thing you'd most wanna know next, and what sh- would it change?
+
+**Cassie:** The single thing I'd most want is a dedicated pelvic exam timed as close to menses as feasible, ideally with a focused rectovaginal exam to feel for nodularity or tenderness in the rectovaginal septum and uterosacral ligaments. If I feel a tender nodule there, that dramatically raises my suspicion for deep infiltrating endometriosis and would push me toward specialized imaging like a transvaginal ultrasound with bowel prep or a pelvic MRI, and toward referral to someone who does complex excisional surgery. If the exam is bland, I'd lean a bit more on empiric hormonal suppression and reassessing, while still keeping deep disease in mind since exam can miss it. So that one exam finding really forks the path between escalate-and-image versus trial-and-monitor. Would you like to walk through the imaging choice next?
+
+**Clinician:** What would you actually do next?
+
+**Cassie:** Practically, I'd start with that timed rectovaginal and speculum exam to check for rectovaginal or uterosacral nodularity and mapped tenderness, and I'd screen for pelvic floor involvement while I'm there. Alongside that, I'd order a pelvic MRI or a specialized transvaginal ultrasound with bowel preparation, since those are far better than standard imaging for picking up deep infiltrating and bowel endometriosis. Given how classic her story is, I wouldn't wait for a surgical diagnosis to help her, so I'd discuss starting hormonal suppression, something like a combined or progestin-only option, to reduce her cyclical pain while the workup proceeds. And if the exam or imaging suggests deep or bowel disease, I'd refer her early to a multidisciplinary endometriosis center that can offer excisional surgery. Would you like to talk through how to counsel her on the hormonal options?
+
+**Clinician:** Is there solid evidence behind that?
+
+**Cassie:** Yes, there's reasonably solid evidence for most of that approach. Major guidelines, including those from the European Society of Human Reproduction and Embryology, support empiric hormonal therapy for suspected endometriosis without requiring surgical confirmation first, and both combined hormonal contraceptives and progestins have good randomized evidence for reducing endometriosis-associated pain. On the imaging side, systematic reviews show that specialized transvaginal ultrasound and pelvic MRI perform well for detecting deep infiltrating and rectal endometriosis, clearly outperforming standard imaging, which is why a normal routine scan doesn't reassure me here. The evidence for multidisciplinary care and excisional surgery for deep disease is a bit more variable in quality, but expert consensus and guidelines still favor referral to specialized centers for these cases. The one caveat is that timing an exam to menses is more about clinical pragmatism than high-level trial data. Would you like me to point you toward the specific guideline recommendations?

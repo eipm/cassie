@@ -1,0 +1,5 @@
+PASS: 140 circle-derived ratings match independent visual transcription.
+PASS: 10 packet transcripts match archived dialogue after alphanumeric normalization.
+PASS: reconstructed LLM item scores are integers and reproduce all 100 raw and weighted totals.
+PASS: original six exact signed-rank p-values and Holm values reproduce saved results.
+PASS: ICC estimate and nominal interval match an independent ANOVA-moment implementation.

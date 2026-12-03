@@ -1,0 +1,2 @@
+"analysis","outcome","blocks","statistic","degrees_of_freedom","conventional_p_value","permutation_p_value","permutation_resamples","permutation_seed","kendalls_w","magnitude"
+"Primary weighted composite analysis","weighted_100",20,7.6243654822335,4,0.106348699319396,0.103708962910371,100000,20260901,0.0953045685279188,"very small"

@@ -1,0 +1,1 @@
+Figures 2 and 3 exported as PNG and TIFF at 300 dpi, plus vector PDF.

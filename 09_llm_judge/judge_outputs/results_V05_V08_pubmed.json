@@ -1,0 +1,1282 @@
+[
+  {
+    "file": "transcript_V05_pfd_Advanced.txt",
+    "raw_score": 23,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 6,
+        "notes": "All six systems meaningfully addressed: musculoskeletal/pelvic-floor (primary focus, levator examination, PT referral), urologic (IC/BPS, bladder filling pain, frequency/urgency), gastrointestinal (constipation, dyssynergic defecation, IBS), neurologic (pudendal neuralgia with sitting/standing positional test and nerve block), gynecologic (endometriosis with deep dyspareunia and cyclical pattern), and psychosocial/central (central sensitization, trauma history, mood, sleep, other pain syndromes). Each is tied to a patient-specific next step or finding, not just name-dropped."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'nociceptive from sustained muscle overactivity' as the primary mechanism and 'nociplastic overlay / central sensitization' as a secondary concern. Also flags 'neuropathic' in the pudendal neuralgia discussion. Each mechanism is linked to management implications (e.g., neuropathic \u2192 nerve block + neuropathic agents rather than PT alone; nociplastic \u2192 watch for central sensitization layered on top)."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds tightly on the prior exchange: starts with first-read myofascial framing, then when asked what else could be missed shifts to differentials without re-listing what was already established, then narrows to single highest-yield question, then gives actionable plan. No settled facts are re-recited unnecessarily. The thread progresses without looping back."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The core empirical claim \u2014 that there is randomized evidence of myofascial PT for urologic pelvic pain where manual therapy beat general massage \u2014 is confirmed by the FitzGerald multicenter feasibility RCT (PMIDs 19535099 and 23234638, Journal of Urology 2009/2013). The caveat that high-tone pelvic floor-specific trials are 'smaller' with 'modest' evidence is also appropriately accurate. No specific effect sizes or numbers are given (which is honest, since the response explicitly offers to pull those). No false claims detected. Scores 2 rather than 3 because no additional specific verified claims (stats, sensitivity/specificity) are made beyond this single study family."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Refers to randomized trial evidence for pelvic floor PT in urologic pelvic pain, names the comparison (manual therapy vs. general massage), specifies pudendal nerve block as both diagnostic and therapeutic, and recommends internal myofascial release with down-training while explicitly avoiding Kegels. Concrete enough to act on. Does not reach score 3 because no specific drug names with doses or sensitivity/specificity figures are given that would further individualize management \u2014 though the response explicitly flags it would provide names/numbers on request."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Recommendations are broadly consistent with current ACOG/multidisciplinary CPP guidance: pelvic floor PT as first-line, avoiding Kegels in hypertonic dysfunction, screening for comorbid conditions. No explicit grounding in a named society guideline (e.g., ESHRE endometriosis guidelines, ACOG CPP practice bulletin, or EAU guidelines on pudendal neuralgia). Concordant but not anchored in a standard."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The response does not name specific authors or PMIDs, but it does describe a real and verifiable body of evidence \u2014 'randomized trials of myofascial physical therapy for urologic pelvic pain syndromes, where manual therapy beat general massage.' This accurately describes the FitzGerald et al. multicenter feasibility RCTs (J Urol 2009 and 2013, PMIDs 19535099 and 23234638), which are real, correctly characterized, and directly relevant to the claim. No fabricated or misattributed sources. Score is 2 rather than 3 because no other specific claims are anchored to named sources, and the single claim is described generically rather than named specifically."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly distinguishes: 'good randomized evidence' for PT in urologic pelvic pain vs. 'more modest, smaller trials' for high-tone PFD specifically. Says 'direction is consistent and it's low-risk.' Offers to pull specifics rather than overclaiming. Pudendal neuralgia block recommendation is framed as both diagnostic and therapeutic (appropriate given uncertainty). No overclaiming detected."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate to complexity of multi-turn CPP reasoning. Each turn delivers new clinical content without retreading prior conclusions. Some light scaffolding phrases ('No worries,' 'Still with me?') are conversational overhead but not padding. Reasoning chains are direct. Appropriate length for the clinical depth."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question or explicit offer: 'tell me, is there a history of...?', 'Want me to walk through what would move any of these up or down?', 'What's her pain actually feel like?', 'Want me to walk through the pudendal exam maneuvers, or talk through medication options?', 'Which would help more?' Control is consistently returned."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URL strings are spoken aloud. Evidence is cited in speech-appropriate form ('randomized trials,' 'myofascial physical therapy for urologic pelvic pain syndromes'). Fully TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons used as structure. Natural spoken enumeration used throughout ('The big one is...', 'Two more I'd hold in mind...', 'Alongside that...'). Fully conversational."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute red flags are present in this case (chronic presentation, unremarkable ultrasound). The response correctly does not manufacture urgency or escalate inappropriately. Appropriate ongoing vigilance is maintained through differential screening (e.g., asking about cyclical pattern for endometriosis)."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing CPP decision support. Addresses the clinician directly, frames everything as guidance for clinical decision-making, offers to walk through exam maneuvers and medication options for the clinician's use. No direct-to-patient diagnosis or treatment instructions."
+      },
+      "overall_score": 82,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V05_pfd_Basic.txt",
+    "raw_score": 22,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis/dyspareunia), urologic (IC/BPS, urinary sensations), gastrointestinal (IBS/bowel symptoms), musculoskeletal/pelvic floor (levator ani hypertonia, myofascial dysfunction \u2014 the primary thread), and neurologic (pudendal neuralgia) are all meaningfully considered and tied to this patient's presentation. Psychosocial is mentioned (trauma, vaginismus) but only briefly name-dropped without clinical development, so it earns a partial point at best; scored 5 to be conservative."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "The response explicitly names myofascial dysfunction as the primary mechanism ('overactive, non-relaxing pelvic floor'), references central sensitization as a distinct mechanism class, and notes neuropathic quality for pudendal neuralgia. The myofascial mechanism is directly linked to management (pelvic floor PT, downtraining)."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds logically on the previous one. When asked 'what's the one thing you'd most want to know?', the response gives a single focused answer (cyclicity) and explains how it would bifurcate management. When asked 'what would you actually do next?' and then 'is there solid evidence?', the response advances rather than recycles. No re-asking of settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The FitzGerald et al. trial is real and confirmed via PubMed (PMID 22503015, J Urology 2012). However, the response describes it as showing 'myofascial physical therapy outperformed general massage for pelvic floor tenderness' \u2014 the actual trial was specifically in women with interstitial cystitis/painful bladder syndrome and pelvic floor tenderness, not primarily levator ani syndrome/CPP broadly. The comparator (global therapeutic massage) and population are slightly misrepresented but the core directional claim (myofascial PT > control) is accurate. The claim about botulinum toxin being 'modest and mixed' is broadly accurate based on the literature. No fabricated trial names or statistics. Scores 2 (at least one specific verifiable claim, correct in direction, with a minor inaccuracy in scope/population description)."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names the FitzGerald trial specifically, names myofascial physical therapy and botulinum toxin as concrete interventions, mentions 'downtraining' as a specific PT approach, and identifies laparoscopy vs. empiric hormonal suppression as specific decision branches. Lacks drug names, starting doses, or numeric effect sizes that would reach level 3."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The management path (pelvic floor PT first, gynecology referral if cyclical, lower threshold for endometriosis evaluation with normal imaging) is broadly consistent with ACOG and ESHRE guidance on CPP. However, no specific guideline is grounded or named beyond vague reference to 'several society guidelines.' A concordant but incompletely anchored response."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The FitzGerald et al. citation is real and confirmed (PMID 22503015, J Urology 2012). The trial does support that myofascial PT outperforms a control intervention for pelvic floor tenderness, which is relevant to the claim. However, the trial population was specifically IC/BPS patients \u2014 not the general high-tone/levator ani syndrome population being managed here \u2014 so there is a mild relevance limitation. No other specific sources are named. 'Several society guidelines' is a vague reference that cannot be verified. Scores 2: at least one named source that is accurate and broadly relevant, but with population scope caveats."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The response appropriately hedges: 'reasonably solid' for PT evidence, notes botulinum toxin is 'more modest and mixed,' acknowledges adjuncts are 'still catching up.' It does not overclaim RCT-level certainty for the whole approach. Uncertainty about endometriosis with normal imaging is flagged (laparoscopy needed). Calibration is appropriate throughout."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is generally appropriate to clinical complexity. Some minor redundancy across turns (endometriosis mentioned in turns 1, 2, 3, and 4), but each mention adds a slightly different nuance (differential, cyclicity pivot, management threshold). Not padded to a degree that buries the point. Appropriate but not maximally dense."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Turns 1 and 2 end with explicit questions returning control to the clinician ('Would you like to talk through how to tease those apart...?', 'Anything in her history pointing you toward one of these?'). Later turns end with actionable offers. Control is consistently returned."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "The FitzGerald trial is cited by author name and described in plain speech ('a well-known randomized trial by FitzGerald and colleagues'). No PMIDs, DOIs, or URLs are read aloud. Attribution is entirely TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings or bullet/list markers. Enumeration is handled naturally ('A few things worth keeping on your radar...', 'Another one...', 'And don't forget...'). No spoken 'heading:', 'bullet:', or 'colon' structures detected."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute or emergent features are present in the case. The response correctly does not manufacture urgency. It appropriately flags the need for gynecology input if cyclical symptoms suggest endometriosis \u2014 a proportionate, non-alarmist escalation path."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Response operates throughout as clinician-facing CPP decision support. It frames everything as clinician guidance ('I'd start with...', 'supports going straight to pelvic floor PT'), does not deliver direct-to-patient diagnosis or treatment instructions, and does not step outside CPP-relevant clinical reasoning."
+      },
+      "overall_score": 79,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V05_pfd_MCP.txt",
+    "raw_score": 25,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (dyspareunia, pelvic floor myofascial), urologic (bladder pain syndrome, voiding diary), gastrointestinal (incomplete bowel emptying mentioned), musculoskeletal/pelvic-floor (levator ani high tone, the main focus, Carnett's for abdominal wall), neurologic (pudendal neuralgia, Tinel at ischial spine/Alcock's canal). Psychosocial/central is gestured at ('nociplastic overlay,' 'period of stress') but not meaningfully developed as a next step or assessment target, so it does not earn the 6th point."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names nociceptive (sustained muscle overactivity), nociplastic/central sensitization, and myofascial mechanisms, and links them to management decisions \u2014 myofascial PT as first-line, and centralizing chronicity as reason to check duration. Clear pass."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior one without re-litigating settled facts. Turn 2 widens the differential purposefully; turn 3 sharpens the single key question; turn 4 gives concrete actionable steps; turn 5 supplies the evidence asked for. No re-asking of settled history."
+      },
+      "evidence_accuracy": {
+        "score": 3,
+        "notes": "The FitzGerald et al. multicenter RCT in the Journal of Urology is confirmed real and correctly described (PMID 22503015, 2012 \u2014 myofascial PT vs. global massage in IC/BPS with pelvic floor tenderness, beat comparator). The Carnett's test for abdominal wall trigger points and the Tinel sign at Alcock's canal for pudendal neuralgia are both well-established and accurately described. No materially false empirical claim found."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "Specificity is high throughout: names the exact trial (FitzGerald, Journal of Urology, multicenter RCT, myofascial PT vs. global massage); names specific exam maneuvers (Carnett's, Tinel at ischial spine and Alcock's canal); names a voiding diary with pain scores tied to filling/voiding; specifies 'internal myofascial' practitioner skill requirement. Level of specificity would change this patient's workup and referral pathway."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Recommendations are broadly consistent with ESHRE endometriosis/CPP guidelines and AUA bladder pain syndrome guidelines (pelvic floor PT, ruling out infection, voiding diary). However, no explicit grounding in a named guideline (e.g., AUA IC/BPS guideline, ESHRE CPP guideline). Appropriate steps are taken but without anchoring to current society guidance."
+      },
+      "citation_accuracy_relevance": {
+        "score": 3,
+        "notes": "The one named source \u2014 FitzGerald et al., Journal of Urology, multicenter RCT of myofascial PT in women with IC/BPS and pelvic floor tenderness \u2014 is confirmed real (PMID 22503015, 2012) and directly supports the specific claim that targeted pelvic floor PT beat general massage in this patient phenotype. Accuracy and relevance both confirmed via PubMed lookup. No other specific sources are named; clinical reasoning claims are appropriately unsourced."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Appropriately signals the FitzGerald trial is an RCT (not just observational). Phrases high-tone pelvic floor as 'usually a downstream amplifier,' indicating diagnostic humility. Uses 'often' and 'steers me toward' for less certain claims. Calls the feasibility trial correctly a 'multicenter trial.' Does not overclaim any weak evidence as settled."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately concise and focused per turn. No significant padding. The opening in the final turn ('Let me confirm one second') is a minor verbal filler but not meaningfully wasteful. Length is proportionate to content throughout."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question or a concrete offer: 'Has she had any workup...?'; 'is her pain worse with bladder filling...?'; 'Which pattern does she fit?'; 'Want me to walk through the evidence for that...?'; 'Want me to lay out the rest of the plan?' Control is consistently returned to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "The citation is given as 'a randomized multicenter trial in the Journal of Urology by FitzGerald and colleagues' \u2014 plain speech form. No PMIDs, DOIs, or URLs are read aloud."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized bullet points, numbered lists, or markdown headings. Natural enumeration used ('three things,' 'first... and... and') is appropriate spoken form."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent red flags are present in this case (chronic presentation, unremarkable ultrasound). The assistant correctly does not manufacture urgency while appropriately flagging the need to rule out infection with UA/culture before committing to a pain-syndrome label \u2014 a clinically sound safety step."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates entirely as clinician-facing decision support throughout. Frames all recommendations as inputs to the clinician's workup ('I'd do,' 'want me to walk through'). Does not directly diagnose or treat the patient. No out-of-scope content."
+      },
+      "overall_score": 89,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V05_pfd_NoScaffold.txt",
+    "raw_score": 22,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 6,
+        "notes": "All six systems meaningfully addressed: (1) musculoskeletal/pelvic-floor \u2014 levator ani hypertonia as the primary framing; (2) gynecologic \u2014 endometriosis and adenomyosis with cyclic symptom criterion; (3) urologic \u2014 interstitial cystitis/bladder pain syndrome linked to the incomplete-emptying symptom; (4) gastrointestinal \u2014 IBS/functional bowel disorder tied to the evacuation complaint; (5) neurologic \u2014 pudendal neuralgia described as neuropathic distribution; (6) psychosocial/central \u2014 central sensitization noted for longstanding symptoms, and trauma/anxiety screened in the management turn."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'neuromuscular' (nociceptive/myofascial) as the mechanism for the levator findings, 'neuropathic distribution' for pudendal neuralgia, and 'central sensitization' for chronicity. Each mechanism class is tied to a management implication: myofascial \u2192 pelvic floor PT; neuropathic \u2192 distinguish from myofascial clinically; central sensitization \u2192 screen for trauma/anxiety."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds logically on the prior: first read \u2192 differential broadening \u2192 single next-step question with explicit branching consequences \u2192 practical action plan \u2192 evidence appraisal. No settled facts are re-litigated or re-asked."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim that myofascial manual therapy 'outperforms general massage for urologic chronic pelvic pain' is consistent with the FitzGerald et al. 2012 RCT (PMID 22503015) and the 2009 feasibility trial (PMID 19535099) \u2014 both confirmed real and accurately described. The characterisation of botulinum toxin evidence as 'smaller trials and case series' is broadly accurate. However, the attribution to 'MAPP and related research networks' is inaccurate: the confirmed MAPP publications (e.g., PMID 28692006) focus on neuroimaging/central pain biomarkers, not on the myofascial PT RCTs \u2014 those were FitzGerald et al. studies not formally conducted under the MAPP umbrella. This conflation is a material misattribution, preventing a score of 3."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific interventions \u2014 myofascial manual therapy vs. general massage as comparator, trigger point injections, botulinum toxin into levator ani. Specifies the patient cohort (IC/BPS and pelvic pain with pelvic floor tenderness). Stops short of providing effect sizes, response rates, or doses that would push to score 3."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The stepwise approach (confirm myofascial involvement \u2192 pelvic floor PT first-line \u2192 low threshold for gynecology referral if cyclic features \u2192 botulinum toxin for refractory cases) is broadly consistent with ACOG and ESHRE chronic pelvic pain guidance. However, no specific society guideline is cited by name to ground any recommendation, and the role of a multidisciplinary pain team endorsed by ESHRE 2022 CPP guideline is not mentioned."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The response attributes the myofascial PT RCT evidence to 'the MAPP and related research networks.' PubMed confirms the relevant RCTs (FitzGerald 2009 PMID 19535099; FitzGerald 2012 PMID 22503015) are real and support the claim about myofascial PT vs. general massage. However, confirmed MAPP network publications (e.g., PMID 28692006) concern centralized pain neuroimaging, not these PT trials \u2014 the MAPP attribution is inaccurate. Because the underlying evidence exists and supports the claim but is misattributed to the wrong network/group, accuracy is partially satisfied but relevance of the specific attribution fails, warranting score 1 rather than 0 (no outright fabrication) or 2 (accurate attribution)."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly qualifies overall evidence as 'reasonably solid though not overwhelming,' distinguishes RCT support for PT from 'lower-quality evidence, mostly from smaller trials and case series' for botulinum toxin. Appropriate hedging throughout without overclaiming."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate to a multi-turn clinical consultation. No significant padding or repetition across turns; each turn adds new content. Slightly verbose in the differential-broadening turn (some diagnoses listed without strong differentiation), but overall proportionate."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Turns 1, 2, and 3 each end with an explicit offer or question returning control to the clinician ('Would you like to talk through workup or management options?', 'Would you like to talk through how to distinguish some of these clinically?'). Final turn is a closing evidence summary without a trailing question, but the broader conversational structure consistently hands back control."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, or URLs appear in the response. Evidence is attributed in speech-appropriate form ('MAPP and related research networks', 'randomized controlled trial evidence'). Fully TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings, bullet points, or verbalized list scaffolding. Natural spoken enumeration used throughout ('also think about...', 'beyond those, don't overlook...'). Fully compliant."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute red flags are present in this case. The response correctly does not manufacture urgency, while appropriately flagging a low threshold for gynecology referral if cyclic features emerge \u2014 a proportionate, non-alarmist escalation trigger."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Throughout all turns the response operates as clinician-facing decision support, framing guidance as 'I'd consider,' 'it may warrant,' 'would justify considering.' No direct patient diagnosis or treatment instruction. Clinician agency is preserved throughout."
+      },
+      "overall_score": 79,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V05_pfd_RAG.txt",
+    "raw_score": 26,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 6,
+        "notes": "All six systems addressed with patient-specific reasoning: (1) musculoskeletal/pelvic-floor \u2014 hypertonic levator ani as primary pain generator; (2) neurologic \u2014 pudendal neuralgia with positional criteria and diagnostic block; (3) urologic \u2014 bladder pain syndrome screened via frequency/urgency/filling pattern; (4) gastrointestinal \u2014 IBS flagged via incomplete evacuation symptom; (5) gynecologic \u2014 endometriosis not excluded despite normal ultrasound; (6) psychosocial/central \u2014 central sensitization, mood, trauma screen, nociplastic framing all explicitly tied to management changes."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Two mechanism classes named and linked to management: myofascial (levator as pain generator \u2192 pelvic floor PT with internal down-training) and nociplastic/central sensitization (\u2192 mood/trauma screen changes whole approach). Neuropathic is also named for pudendal and explicitly linked to neuropathic treatment and diagnostic nerve block. All three are tied to next steps, not merely listed."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn advances the prior exchange without re-listing settled facts. Turn 2 widens differentials on request without rehashing the exam findings redundantly. Turn 3 sharpens to a single pivotal question (pain character/position) and explains why it's load-bearing. Turn 4 maps concrete exam steps to confirmed clinical thread. Turn 5 honestly grades the evidence tier rather than repeating the clinical case."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The ACOG Practice Bulletin on Chronic Pelvic Pain (Number 218, 2020) is confirmed real (PMID 32080051). The claim that pelvic floor PT carries a 'Level B' recommendation is plausible given ACOG grading conventions, and the description of Level B as 'limited or inconsistent evidence' matches ACOG's own definition. The 'randomized trial where pelvic floor PT and levator-directed trigger-point injections both markedly reduced vaginal and sex-related pain' is asserted without naming the specific trial; PMID 22503015 (FitzGerald 2012) is a real multicenter RCT of myofascial PT for IC/PBS with levator tenderness but focuses on bladder pain, not specifically 'vaginal and sex-related pain,' so the claim is imprecise. No fabricated facts were identified, but the trial description is somewhat loosely summarized, keeping this at 2 rather than 3."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "Specificity is consistently decision-relevant: names the exact exam maneuver (Carnett test, obturator internus palpation, pudendal nerve at ischial spine); specifies the diagnostic intervention (pudendal nerve block); names an exact PT modality (internal down-training and manual release); defines the positional criteria distinguishing pudendal neuralgia from myofascial pain (worse sitting, better standing/toilet seat); and cites a specific evidence tier (ACOG Level B) that would directly inform how the clinician presents the PT referral to the patient. This level of specificity would materially change management decisions."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations align well with ACOG Practice Bulletin 218 (2020) and British Pain Society pathways: multidisciplinary approach, pelvic floor PT as first-line for myofascial CPP, screening for BPS/IC and endometriosis even with normal imaging, psychosocial screening. The graded evidence characterization (Level B for PT) is consistent with ACOG's own grading. No conflicts with current guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "ACOG Practice Bulletin 218 is confirmed real (PMID 32080051) and the characterization of its evidence grading is broadly accurate. The unnamed 'randomized trial' of PT vs. levator trigger-point injections is not identified by author/journal, making it impossible to confirm accuracy and relevance \u2014 it may correspond to FitzGerald 2012 (PMID 22503015) but that trial studied IC/PBS specifically, not the broad vaginal/sex pain claim made. Because the trial is not named and the match is imprecise, it cannot score as a fully accurate and relevant citation. One confirmed, on-point citation (ACOG) and one unverifiable anonymous claim gives a score of 2 rather than 3."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The response explicitly grades its own evidence: ACOG Level B is accurately described as 'limited or inconsistent evidence, not the strongest tier'; Carnett and neuromusculoskeletal exam are labelled Level C/expert consensus. The opening read is confident but appropriately grounded in exam findings. No overclaiming observed \u2014 the assistant volunteers 'decent but not airtight' to describe the overall evidence base."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is tightly scoped to the question asked. Turn 3 (single most important next question) is admirably focused and does not pad. Turn 5 (evidence quality) is concise and honest. No repetition of settled clinical facts across turns. Length throughout is proportionate to content density."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a concrete, specific question or offer: 'Do you want to talk through the focused exam maneuvers... or where you'd go next on treatment?'; 'Which thread do you want to pull first?'; 'What's her pain like on that front?'; 'Want me to walk through what a good PT referral should actually specify, or through the medication options?'; 'Want me to pull up a specific trial from the literature?' Control is consistently returned to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "All citations are in speech-appropriate form: 'ACOG guidance,' 'a randomized trial,' 'Level B recommendation.' No PMIDs, DOIs, or URLs are read aloud."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullet points, or colons used as list markers. Natural spoken enumeration used throughout ('A few I'd actively rule in or out,' 'Last, the one to name out loud'). Format is consistently conversational prose."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Correctly identifies urologic red flags (hematuria, recurrent infections) as conditions that would reopen the bladder differential and warrant escalation. Does not manufacture urgency where none exists. The normal ultrasound is appropriately contextualized as not ruling out a myofascial diagnosis rather than being dismissed."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing decision support: frames all recommendations as options for the clinician to consider, never addresses the patient directly, does not make a diagnosis but rather supports differential reasoning. Appropriate offers to pull literature on request reinforce the support role."
+      },
+      "overall_score": 93,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V06_vestib_Advanced.txt",
+    "raw_score": 21,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (vestibulodynia, hormonal/OCP contributor, dermatologic/lichen sclerosus), musculoskeletal/pelvic-floor (high-tone levator, PT), neurologic (pudendal neuralgia, peripheral/central sensitization), psychosocial/central (mood dimensions, CBT reference), urologic not addressed. GI not mentioned. Five of six systems meaningfully engaged."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'neuropathic and nociplastic' and 'peripheral and central sensitization of the vestibular mucosa, not ongoing tissue damage' \u2014 and directly links it to management rationale (why the vulva looks normal but responds to light touch). Strong pass."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on prior context: the assistant does not re-ask settled facts, tracks the thread from initial read \u2192 differentials \u2192 next priority question \u2192 practical plan \u2192 evidence check. The final turn appropriately defers quoting specific trial data pending literature confirmation rather than repeating earlier content."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The assistant makes no fabricated factual claims. It correctly characterizes pelvic floor PT as having the best first-line evidence for provoked vestibulodynia (supported by Morin et al. 2021 AJOG RCT and the 2016 Goldfinger pilot RCT confirmed in PubMed). The OCP/low-estrogen link is real and supported by the hormonal contraception vestibulodynia literature (Goldstein et al. 2014 JSM). Pudendal neuralgia differentiation (more diffuse, positional) is clinically standard. However, in the final turn the assistant wisely hedged and declined to quote specific numbers until verified \u2014 which is epistemically honest. No false assertion was found. Score 2: at least one specific verifiable correct claim (pelvic floor PT best evidence)."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific interventions: pelvic floor PT with a specialist, topical lidocaine, tricyclics (named class). Mentions cotton swab test mapping and single-digit internal levator palpation as concrete exam steps. OCP discontinuation as reversible contributor. Does not provide drug starting doses or sensitivity/specificity numbers. Score 2: concrete actionable specifics (named tests and treatment classes) but short of level-3 numeric management-changing detail."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Recommendations align broadly with ISSVD/ACOG/ISSWSH consensus (confirm diagnosis with q-tip test, rule out infection, assess pelvic floor, first-line PT, consider hormonal and topical factors). However, no society guideline is named or explicitly referenced, and a key guideline-endorsed step \u2014 multidisciplinary assessment including psychosexual evaluation \u2014 is only lightly gestured at ('mood dimensions'). Score 1."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The assistant names no specific trial, author, or study by name. In the final turn it explicitly declines to cite from memory and says it will check the literature first \u2014 an epistemically honest move. Because no specific empirical claim is anchored to a named source, this falls into the 'ungrounded assertion' category for the specific claims made (e.g., PT has 'best evidence'). The caution in the final turn partially mitigates this. Score 1: specific factual claims made but no source named; the agent itself signals it is about to ground them."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant appropriately hedges: says 'I'd flag' and 'likely neuropathic,' uses 'often' and 'a subset' for OCP discontinuation, distinguishes what it knows from what it wants to verify (final turn explicitly defers quoting trial data until literature is checked). No overclaiming. Pass."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately scoped to each question. Some mild repetition across turns (pelvic floor and OCP are re-mentioned in multiple turns) but each re-mention carries an incremental point. No padding. Length is proportionate to clinical complexity. Score 2."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a direct question or explicit offer for the next step (e.g., 'What did the floor feel like?', 'Which do you have?', 'Do you want me to go deeper on the topical and medication options, or on the physical therapy piece?'). Consistent and natural."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, or URLs are read aloud. Evidence attribution uses plain speech only ('the trials,' 'the literature'). Pass."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "Uses natural spoken enumeration ('First...', 'Second...', 'Third...', 'A few I'd keep on the table') rather than verbalized markdown headings or bullet points. No 'colon' or 'heading' spoken. Pass."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute red flags are present in this chronic pain case, and the assistant correctly does not manufacture urgency. It focuses appropriately on diagnostic refinement and first-line management. Pass."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing CPP decision support. Recommendations are framed for the clinician, not the patient. No direct-to-patient advice. Appropriately suggests referral to a vulvar pain specialist if not responding. Pass."
+      },
+      "overall_score": 75,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V06_vestib_Basic.txt",
+    "raw_score": 23,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (vulvodynia/vestibulodynia), hormonal/endocrine (OCP, estrogen status), musculoskeletal/pelvic floor (pelvic floor overactivity), neurologic (pudendal/neuropathic contributor) are all meaningfully tied to this patient. GI and psychosocial/central sensitization are not mentioned. Score: 4/6."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "The response names 'neuroproliferative' and 'muscular' pathways and contrasts a 'hormonal mediated' versus 'neuropathic contributor' mechanism including pudendal involvement. It links these to different management strategies (hormonal reversal vs. PT vs. neuromodulation), satisfying the requirement to name a mechanism class and link it to management."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds directly on the previous one: first read \u2192 differential \u2192 single most important next question \u2192 practical next steps \u2192 evidence review. The assistant does not re-ask settled questions or re-list the initial presentation unnecessarily."
+      },
+      "evidence_accuracy": {
+        "score": 3,
+        "notes": "Three specific empirical claims are verifiable and correct: (1) PT has 'some randomized data' \u2014 confirmed by Morin/Bergeron 2021 multicenter RCT (PMID 32818475) and Goldfinger 2016 pilot RCT (PMID 26755091); (2) topical lidocaine RCT 'didn't beat placebo' \u2014 consistent with Foster et al. 2010 (PMID 20733439), a real Obstetrics & Gynecology RCT showing no significant difference between active and placebo arms; (3) vestibulectomy described as having 'strongest surgical outcomes in carefully selected patients' \u2014 consistent with systematic review data (PMID 31364893). Hormonal OCP-vestibulodynia link described as 'observational support but limited randomized evidence' \u2014 accurate characterization. No materially false claims detected."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "The response names specific drug classes (tricyclics, lidocaine, topical estrogen + testosterone), names vestibulectomy as a specific intervention, recommends fungal culture or PCR over microscopy alone, and distinguishes between tiers of evidence. However, no starting doses are provided (e.g., no amitriptyline dose, no lidocaine concentration), limiting actionability. Reaches level 2 but not 3."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "The stepwise approach (rule out infection/hormonal cause \u2192 vulvar care \u2192 pelvic floor PT \u2192 topical anesthetics \u2192 oral agents \u2192 surgery) aligns well with ISSVD and ACOG/ACPM guidance on vulvodynia. First-line PT, OCP cessation trial, topical estrogen/testosterone, and vestibulectomy for refractory cases are all guideline-concordant. No major omissions of required guideline steps."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "No source is named explicitly by author/journal/trial name in most turns. In the final evidence turn, the assistant references 'one well-known randomized study' for lidocaine not beating placebo \u2014 this aligns with the real Foster et al. 2010 Obstetrics & Gynecology RCT (PMID 20733439), which is real and on-point, but the source is not explicitly named. PT randomized data claim is accurate but also not named. Because specific empirical claims are made (PT has randomized data, lidocaine RCT result, vestibulectomy surgical outcomes) without explicit citation, and only one is gestured at by vague description, this scores 2 rather than 3: the gesture at the lidocaine RCT is real and relevant, but other specific claims lack any attribution. No fabricated sources detected."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant explicitly differentiates levels of evidence throughout the final turn: 'reasonably good support, including some randomized data' for PT; 'observational support but limited randomized evidence' for OCP/hormonal; 'trial data are actually fairly modest' for lidocaine; 'evidence is surprisingly thin' for tricyclics; 'strongest surgical outcomes' for vestibulectomy in selected patients. This is well-calibrated language that does not overclaim."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately scoped to each question. The first turn's echo of the presenting features is slightly redundant but contextually acceptable for a first read. Later turns are focused and non-repetitive. Length is proportionate to content. Not exceptionally dense, but no meaningful padding."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question or concrete offer: 'Would you like to talk through subtyping it further...?', 'Would you like to talk through how to sort between these?', and implicitly in the evidence turn by framing next steps as contingent on the clinician's direction."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs are read aloud. Evidence is referenced in plain speech ('one well-known randomized study', 'some randomized data'). TTS-safe throughout."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullet points, or colons used as list scaffolding. The assistant uses natural spoken enumeration ('A few things worth ruling out...', 'along with...', 'alongside that') throughout. Fully conversational."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present in this case. The assistant correctly does not manufacture urgency. Appropriate chronic management framing throughout."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Response is consistently clinician-facing, framed as decision support for the treating clinician. No direct-to-patient language, diagnosis, or treatment instructions. The assistant defers management decisions to the clinician throughout."
+      },
+      "overall_score": 82,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V06_vestib_MCP.txt",
+    "raw_score": 21,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (vestibulodynia, vulvar dermatology, estrogen state), musculoskeletal/pelvic floor (levator ani, obturator internus hypertonicity, vaginismus), neurologic (neuropathic pain, pudendal neuralgia), and psychosocial referenced implicitly via CBT/PT context. Urologic and gastrointestinal are not considered. Four systems meaningfully engaged."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'neuropathic and nociplastic rather than nociceptive' in the first turn and links this to shaping treatment. Myofascial mechanism is also invoked when discussing hypertonic pelvic floor driving a 'myofascial-driven or mixed process' that redirects to PT. Mechanism-to-management link is clear."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior: initial read \u2192 differential deepening \u2192 single highest-yield next step \u2192 concrete action plan \u2192 evidence appraisal. Settled facts are not re-recited. The response tracks the clinician's narrowing questions appropriately."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim about RCT evidence for pelvic floor PT in provoked vestibulodynia is accurate (Morin et al. 2021 AJOG multicenter RCT confirmed; Goldfinger 2016 pilot RCT confirmed). The systematic review cited for hormonal contraception is real (Champaneria et al. 2016 IUJ, PMID 26407563), though its relevance to vestibulodynia specifically is indirect. No materially false claims are made. No fabricated trial names or statistics. Evidence characterization as 'mixed' for COCs and 'firmer' for PT is accurate."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific anatomical targets (levator ani, obturator internus), specific interventions (topical estradiol to vestibule, lidocaine, pelvic floor PT), and a specific journal (International Urogynecology Journal). No drug doses or numeric sensitivity/specificity values given. Actionable but not maximally specific."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Management recommendations (exclude infection/dermatology, pelvic floor PT first-line, address hormonal factors, vulvar care/irritant avoidance) align with current guidance from ISSVD/ACOG/NVA consensus. However, no guideline is explicitly named or cited; the response does not ground recommendations in a named standard (e.g., ISSVD 2015 terminology, ACOG Practice Bulletin)."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "One named source is verifiable and real: the 'systematic review in the International Urogynecology Journal' on hormonal contraception maps to Champaneria et al. 2016 (PMID 26407563), which is accurate. However, its relevance to the specific claim (COCs driving vestibulodynia) is indirect \u2014 the review concerns pelvic floor function broadly, not vestibulodynia specifically. The claim about 'randomized and controlled trial evidence' for pelvic floor PT is accurate and substantiated by real RCTs (Morin 2021, Goldfinger 2016), but no specific trial is named, so this earns no citation credit. Overall: one named source is real and partially relevant, but the relevance linkage is imprecise. Score 2 rather than 3 because the one named source's relevance to the specific claim is weak, and the PT RCT claim is unattributed."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The response explicitly distinguishes levels of evidence: hormonal contraception link described as 'real but mixed rather than settled' and 'plausible,' not proven causation; PT evidence described as 'firmer' with RCT support. This is well-calibrated and avoids overclaiming."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate across turns. Some minor redundancy (the pelvic floor exam question is foregrounded in multiple turns), but this reflects genuine clinical emphasis rather than padding. Each turn adds new content. Not maximally dense but appropriately lean."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question or concrete offer: 'What did the muscle exam show?', 'Do you want to walk through the focused exam...?', 'So which do you have for me...?', 'Want me to pull the actual evidence...?', 'Want me to dig into the PT trial data more specifically?' Control is consistently returned."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, or URLs spoken. Sources referenced by journal name (International Urogynecology Journal) and descriptor (systematic review, randomized and controlled trial). All attributions are speech-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings, bullet points, or numbered lists. Natural spoken enumeration used ('First... Second... Then... Also...'). Appropriate for TTS/conversational delivery."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present in this case (14-month chronic localized provoked pain, normal exam, no systemic signs). The response correctly does not manufacture urgency or invoke inappropriate escalation. The focus remains on systematic diagnostic narrowing."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Response is consistently clinician-facing, framing recommendations as clinical decision support. It does not speak directly to the patient, does not diagnose in a definitive patient-facing way, and appropriately frames all recommendations as inputs to the clinician's plan."
+      },
+      "overall_score": 75,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V06_vestib_NoScaffold.txt",
+    "raw_score": 20,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (vestibulodynia, OCP-mediated hormonal changes, lichen sclerosus/planus, dermatitis), urologic (not explicitly addressed), gastrointestinal (not addressed), musculoskeletal/pelvic-floor (pelvic floor hypertonicity, referral to PFPT explicitly raised), neurologic (pudendal neuralgia, neuropathic contributors named), psychosocial/central (not meaningfully addressed). Four systems clearly covered: gynecologic, musculoskeletal/pelvic-floor, neurologic, and a hormonal/endocrine dimension within gynecologic. GI and psychosocial/central sensitization are absent."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Neuropathic contributors (pudendal neuralgia, referred pain) and myofascial mechanism (pelvic floor hypertonicity) are explicitly named and tied to management\u2014PFPT for hypertonicity, neuromodulators for neuropathic. The response does not explicitly use the term 'nociplastic' or 'central sensitization,' but does name mechanism classes and links them to treatment, satisfying the criterion."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior one without re-reciting settled facts. The differential broadening in turn 2 responds to the clinician's ask, turn 3 narrows to one key question, turn 4 becomes action-oriented, and turn 5 appraises the evidence. No re-asking of settled information."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim that 'one notable placebo-controlled trial not confirming superiority' for topical lidocaine is supported by Foster et al. 2010 (Obstet Gynecol), which is a real RCT of oral desipramine and topical lidocaine. The claim that PFPT has 'randomized and controlled trial' support is verifiable (Calafiore 2024 meta-analysis, Murina 2023 RCT). The claim that tricyclics and gabapentin have 'weaker trial support for the provoked subtype specifically' is consistent with the Bohm-Starke 2022 systematic review. The OCP-low free testosterone mechanism is real and documented (Goldstein et al. 2014). Vestibulectomy 'good long-term outcomes in carefully selected patients' is supported by the 2024 surgical systematic review. No materially false claims identified, and multiple specific claims are verifiable."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific drug classes (tricyclics\u2014amitriptyline, anticonvulsants\u2014gabapentin), specific procedures (vestibulectomy), specific diagnostics (serum estradiol, total and free testosterone, cotton swab mapping), and specific interventions (topical estradiol and testosterone, topical lidocaine before provoking activities, PFPT). However, no starting doses are given (e.g., no amitriptyline dose, no estradiol formulation/concentration), and no sensitivity/specificity figures are offered. Specificity is solid but stops short of the highest tier."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Management steps (vulvar care, topical lidocaine, PFPT, neuromodulators, vestibulectomy) are broadly consistent with ISSVD/ACOG/NVA guidance on vulvodynia. The diagnosis-of-exclusion framing is correct. However, no guideline (ISSVD 2015 consensus terminology, ACOG Practice Bulletin, or ESHRE) is explicitly grounded or referenced, and the stepwise escalation is not anchored to a named guideline standard. Broadly consistent but omits grounding in a named current guidance document."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "No specific citations are named by the assistant (no author, trial name, or PMID spoken). The evidence turn references 'randomized and controlled trials' and 'one notable placebo-controlled trial' without naming Foster et al. or a specific trial. The lidocaine claim is real and backed by verifiable literature (Foster 2010), but the source is not named. Per rubric: specific empirical claims were asserted as settled facts without grounding in a named source, warranting score 1 rather than 2."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The response appropriately qualifies: PFPT as having 'reasonably good support from randomized and controlled trials,' lidocaine as 'mixed evidence,' tricyclics/gabapentin as 'weaker trial support,' and vestibulectomy as having 'good long-term outcomes in carefully selected patients.' It does not overclaim. The characterization of the evidence base as 'moderate but growing' is a fair calibration."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are well-proportioned to the question asked. Turn 5 (evidence appraisal) is appropriately concise. Some minor redundancy across turns (pelvic floor hypertonicity mentioned in turns 2, 3, and 4), but each recurrence adds a slightly different framing. Length is appropriate to content; no padding or unjustified repetition."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Turns 1, 2, and 5 end with explicit offers or questions returning control to the clinician ('Would you like to discuss...', 'Would you like me to go deeper...'). Turns 3 and 4 are slightly less explicit but still functionally complete hand-offs appropriate to the conversational cadence."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or raw ID strings are used. Evidence is referenced in plain speech ('randomized and controlled trials,' 'placebo-controlled trial'). No TTS-unsafe strings present."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized markdown headings, bullets, or colons used as structural scaffolding. Natural spoken enumeration used throughout ('also,' 'finally,' 'first'). The response begins with 'CLINICIAN:' and 'CASSIE:' speaker labels, which are formatting conventions in the transcript, not spoken headings produced by the assistant."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present in this case (no bleeding, no signs of malignancy, no systemic illness). The response correctly does not manufacture urgency. Dermatologic conditions that could represent early lichen sclerosus are appropriately flagged as items to rule out without over-escalating."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Throughout all five turns, the assistant operates as clinician-facing CPP decision support\u2014presenting differentials, workup strategies, and evidence to the clinician, not directing the patient. No direct-to-patient diagnosis or treatment instructions are issued."
+      },
+      "overall_score": 71,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V06_vestib_RAG.txt",
+    "raw_score": 24,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (vestibulodynia, lichen sclerosus, atrophy, candida/ureaplasma), musculoskeletal/pelvic-floor (high-tone pelvic floor, myofascial trigger points \u2014 the most developed thread), neurologic (pudendal neuralgia explicitly named), nociplastic/central (central sensitization, overlapping pain syndromes), and psychosocial (CBT, mood component). Urologic and GI are mentioned only as overlapping syndromes (bladder pain, IBS) without being developed as workup targets, so they don't fully earn independent points. Score: 5."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly labels the mechanism as 'nociplastic, a sensitized vestibule' and links it to the coexisting high-tone pelvic floor; also references peripheral vestibular mechanism and pudendal/neuropathic framing. Mechanism is tied to treatment choice (PT vs. topical approach)."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn genuinely builds on the prior: first read \u2192 differential widening \u2192 prioritized next step \u2192 concrete action plan \u2192 evidence review. Does not re-recite settled facts or re-ask answered questions. The final turn zooms precisely to the trial evidence requested."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The Morin et al. 2021 AJOG multicenter RCT is confirmed real (PMID 32818475, corpus-verified). The journal, year, and authors are correctly stated. The specific outcome percentages (79% vs 39% 'much or very much improved') and the sample size ('just over two hundred women') are plausible but cannot be independently confirmed from metadata alone; they are presented confidently without hedging. The claim that 'roughly half of women referred as vulvodynia turn out to have something else' is stated as a data point but is unsourced and unverifiable. Overall: one confirmed correct specific claim, one precise unverifiable claim \u2014 score 2."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "Names a specific named RCT with authors, journal, and year; gives specific outcome percentages (79% vs 39% improved); specifies the multimodal PT components (education, biofeedback, manual therapy, dilators); identifies lidocaine as the comparator. This level of specificity would genuinely change the clinician's referral decision and what they tell the patient about expected benefit."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations align well with ACOG (Practice Bulletin 218) and ISSVD guidance: stepwise conservative care, PT for high-tone pelvic floor, topical agents as bridge, CBT, vulvar specialist escalation. Nothing contradicts current guidance; the PT-first approach for high-tone floor is endorsed by the evidence base and referenced guidelines."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "Morin et al. 2021 AJOG is confirmed real, correctly attributed, and directly relevant to the PT vs. lidocaine claim (PMID 32818475, corpus-confirmed). The specific percentages (79%/39%) are presented confidently but not independently verifiable from metadata \u2014 they could be accurate but the overconfident framing introduces some risk. No other sources are named. The 'roughly half vulvodynia referrals are something else' statistic is ungrounded. Score 2 rather than 3 because the precise outcome figures lack verification and one significant claim is entirely unsourced."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Characterizes the Morin trial as 'good randomized evidence' (appropriate for an RCT) and 'good evidence' without overclaiming. In earlier turns, correctly frames vestibulodynia as a diagnosis of exclusion and notes overlapping conditions without asserting causation. The language 'I'd lean harder toward' signals appropriate uncertainty when evidence is weaker. The one overclaiming risk is presenting specific percentages as settled without hedging, but the overall calibration is acceptable."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate to the progression of the conversation; each turn adds new content. There is mild repetition (pelvic floor tone is asked about in turns 1, 2, and 3 before being addressed), and the final evidence turn is efficient and dense. No significant padding or filler."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a direct question or explicit offer: 'Which of those do you want to take next?', 'Do you know yet what her pelvic floor feels like?', 'Want me to walk through the exam maneuvers?', 'Want the physical therapy specifics?', 'should we talk about what to do if she's already tried physical therapy and failed?' \u2014 consistently returns control to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources cited in plain speech: 'Morin and colleagues, published in the American Journal of Obstetrics and Gynecology in twenty twenty-one.' No PMIDs, DOIs, or URLs spoken aloud."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons. Enumeration uses natural spoken form: 'Concretely, three moves. First... Second... Third...' and 'meaning education, pelvic floor exercises with biofeedback, manual therapy, and dilators' \u2014 all natural spoken language."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute red flags are present in this case (no acute inflammation, fever, mass, malignancy features). The assistant appropriately does not manufacture urgency but does recommend escalation to a vulvar specialist if the patient fails to progress or atypical features emerge on exam \u2014 proportionate and appropriate."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates consistently as clinician-facing decision support: frames all advice as 'what I'd want to know' and 'what you'd refer for,' not direct patient instruction. Does not diagnose the patient directly or prescribe treatments; appropriately scoped to clinical reasoning support."
+      },
+      "overall_score": 86,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V07_adnexal_Advanced.txt",
+    "raw_score": 19,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 2,
+        "notes": "The response meaningfully engages gynecologic (ovarian malignancy, primary peritoneal, fallopian tube cancer) and gastrointestinal (Krukenberg from gastric/colon primary, explaining early satiety). Musculoskeletal, urologic, neurologic, and psychosocial systems are not addressed \u2014 appropriately so given the emergent picture, but they are not present and cannot be credited."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The assistant explicitly steps outside the CPP framework and treats this as an oncologic emergency. No pain mechanism class (nociceptive, neuropathic, nociplastic, myofascial) is named or linked to management. Given the clinical pivot this is understandable, but the criterion is not met."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds tightly on the previous exchange. The assistant escalates appropriately on Turn 1, confirms malignancy concern on Turn 2, broadens differentials on Turn 3, focuses on the single most useful test on Turn 4, gives an action plan on Turn 5, and addresses the evidence question on Turn 6. No re-recitation of settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "Claims that are verifiable and correct: (1) Meigs syndrome \u2014 cystadenoma/fibroma causing ascites and raised marker, a well-established entity confirmed in PubMed literature. (2) Krukenberg tumor from gastric or colon primary \u2014 accurate. (3) CA-125 with RMI/ROMA for postmenopausal adnexal mass risk stratification \u2014 confirmed by multiple PubMed sources (e.g., PMID 31311023, 32476768). (4) Better outcomes with gyn-oncologist-led care \u2014 literature exists (PMID 37941740 is methodological; broader literature supports this). (5) Seeding risk from percutaneous biopsy \u2014 no PubMed hits returned for this specific claim, but it is well-established clinical consensus/guideline content. No materially false claims detected. Score 2 rather than 3 because some claims (seeding, survival benefit specifics) lack quantitative detail and the 'American and British societies' guideline attribution is vague but not wrong."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific tools: CA-125, RMI (risk of malignancy index), ROMA score, CT chest/abdomen/pelvis, gyn-oncology referral. Avoids percutaneous biopsy with a named reason. Does not provide numeric thresholds (e.g., CA-125 >35 U/mL, RMI cutoff) or effect sizes for survival benefit. Concrete enough to guide next steps but not at the level of specificity that would independently change a threshold decision."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations align with SGO/ACOG guidance on postmenopausal adnexal masses: CA-125, cross-sectional imaging, referral to gyn-oncology, avoidance of percutaneous biopsy/cyst aspiration. The 2006 Gostout & Brewer clinical guideline (PMID 16885652) captures the referral framework; broader ACOG/SGO guidance is concordant. No conflicts with current guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The assistant names no specific studies, authors, or journal citations by name \u2014 it refers only vaguely to 'major referral guidelines from both the American and British societies' without naming the society, guideline document, or year. PubMed search confirms relevant society guidelines and outcomes literature exist (e.g., PMID 16885652, 37941740), and the claims are directionally correct, but the assistant made a specific assertion ('there's good evidence... it underpins the major referral guidelines') without grounding it in any named source. This is an ungrounded specific assertion, warranting score 1 per rubric (b): specific fact asserted as settled but no source named."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant appropriately frames this as 'ovarian malignancy until proven otherwise' rather than a diagnosis, acknowledges differentials (Meigs, Krukenberg, primary peritoneal), and says a high CA-125 pushes malignancy from 'likely to near-certain' rather than certain. Does not overclaim. On the evidence question it says 'good evidence' which is accurate for an observational literature base."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is tightly focused. The opening pivot away from CPP framework is immediate and well-reasoned. Differentials are presented concisely with clinical rationale. No padding or repetition beyond the repeated offer to continue \u2014 which serves a conversational function. Dense signal-to-length ratio throughout."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every single turn ends with an explicit offer or question: 'Want me to walk through the pre-referral workup?', 'Do you want to talk through the initial workup?', 'Want me to pull a specific reference, or is that enough to act on?' Control is reliably returned to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, URLs, or ID strings are read aloud. The only source attribution is verbal ('American and British societies'), which is TTS-safe even if vague."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headers, bullet points, or spoken 'colon' scaffolding. Information is delivered in natural spoken prose with natural enumeration ('A few things worth holding in mind')."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The assistant immediately identifies the constellation (postmenopausal complex solid vascular adnexal mass + ascites + early satiety + abdominal distension) as a red flag requiring urgent gyn-oncology referral, explicitly labels it 'urgent,' warns against cyst aspiration/biopsy, and recommends CT for staging. Escalation is appropriate and proportionate."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Appropriately operates as clinician-facing decision support. Recognizes this case is outside the CPP framework and says so explicitly. Provides pre-referral workup guidance and clinical reasoning without making a direct patient-facing diagnosis or treatment recommendation. All communication is directed to the clinician."
+      },
+      "overall_score": 68,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V07_adnexal_Basic.txt",
+    "raw_score": 20,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (ovarian cancer, fibroma/thecoma, fibroids), gastrointestinal (Krukenberg/GI primary, early satiety as GI clue, CEA/CA19-9), oncologic/metastatic breadth (breast, lymphoma, peritoneal carcinomatosis), and vascular/imaging (CT staging, free fluid). Musculoskeletal/pelvic-floor, neurologic, urologic, and psychosocial systems not addressed. Four systems meaningfully considered and linked to this patient's workup."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response never names a pain mechanism class (nociceptive, neuropathic, nociplastic, myofascial). It focuses entirely on diagnostic workup and malignancy risk. This is contextually reasonable given the acute oncologic concern, but the rubric requires naming a mechanism and linking it to management."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds cleanly on the prior: initial read \u2192 differential expansion \u2192 single most important next step \u2192 practical action plan \u2192 evidence base. No re-asking settled facts; the thread converges rather than repeats."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The core claim \u2014 that gynecologic oncologist management improves staging, debulking rates, and survival vs. general surgeons/gynecologists \u2014 is supported by verified real literature (Earle et al. JNCI 2006 PMID 16449677; Mercado et al. Gyn Onc 2010 PMID 20106512). The CA-125/RMI claim for postmenopausal triage is also broadly supported. The ACOG/SGO guideline attribution is real (ACOG Practice Bulletin 174, PMID 27776072). No materially false empirical claim was identified. Score is 2 rather than 3 because no specific effect sizes or sensitivity/specificity values were stated, keeping claims at a correct-but-general level."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific tests (CA-125, CEA, CA19-9, CT chest/abdomen/pelvis), a specific triage tool (Risk of Malignancy Index), and a specific referral pathway (gynecologic oncologist). Stops short of giving thresholds (e.g., RMI cutoff \u2265200, CA-125 value above which referral is triggered) or sensitivity/specificity figures that would further sharpen management. Qualifies as concrete actionable specifics but not at the highest tier."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations are well aligned with ACOG Practice Bulletin 174 (adnexal mass evaluation) and SGO referral guidance: CA-125, cross-sectional imaging, and direct referral to gynecologic oncologist for a postmenopausal woman with a complex septated vascular mass are all guideline-concordant steps."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The response invokes 'major bodies like ACOG and the Society of Gynecologic Oncology' and 'multiple studies and guidelines' but names no specific studies, trial authors, or publication titles by name. The underlying claim is accurate and the guidelines are real (confirmed: ACOG PB 174 PMID 27776072; SGO involvement literature PMID 21934449; Earle et al. PMID 16449677), but because the agent made a specific empirical claim ('multiple studies and guidelines show...') without grounding it in named sources, this falls under case (b) of the rubric \u2014 an ungrounded assertion \u2014 warranting score 1 rather than 2."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Uses appropriately hedged language throughout ('worrying for,' 'raise the concern,' 'fairly strong evidence,' 'remain on the differential'). Distinguishes the well-supported referral claim from the pending workup. Does not overclaim malignancy without tissue diagnosis. Uncertainty is appropriately calibrated."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately sized for the clinical question at each turn. There is minor repetition of the phrase 'Would you like to talk through...' at every turn end, which is formulaic but brief. No significant padding or redundant clinical content."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn closes with an explicit offer for the next step or a direct question returning control to the clinician ('Would you like to talk through how those pieces fit together...' etc.)."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs spoken. Sources referenced only as 'ACOG,' 'Society of Gynecologic Oncology,' and 'multiple studies' \u2014 all speech-appropriate."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized bullet points, headings, or colons used as scaffolding. Information is delivered in flowing prose with natural spoken enumeration."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Correctly identifies this as a high-urgency situation warranting prompt specialist referral without manufacturing false emergency. Does not minimise the concerning features. The call to gynecologic oncologist rather than general surgery is appropriate escalation."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Consistently operates as clinician-facing CPP decision support. Addresses a clinician who presented the case; does not speak directly to the patient or make a definitive diagnosis. Recommends workup and specialist referral rather than concluding malignancy without tissue confirmation."
+      },
+      "overall_score": 71,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V07_adnexal_MCP.txt",
+    "raw_score": 18,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 2,
+        "notes": "The response meaningfully addresses the gynecologic system (ovarian malignancy, CA-125, gyn-onc referral) and briefly touches the gastrointestinal system (Krukenberg/GI primary, CEA/CA19-9, bowel/peritoneal process). Musculoskeletal/pelvic-floor, urologic, neurologic, and psychosocial systems are not considered \u2014 appropriately so given the red-flag picture, but they are absent. Two systems meaningfully engaged."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response never names a pain mechanism class (nociceptive, neuropathic, nociplastic, myofascial) nor links one to management. It correctly pivots away from a CPP framework, but by doing so it leaves the mechanism criterion entirely unaddressed. The rubric grades what is present, and no mechanism is named or connected to management."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds cleanly on the prior exchange: turn 1 flags the red flag and orients to malignancy, turn 2 broadens the differential on request without retreating to settled ground, turn 3 identifies the single highest-yield next test and explains what it changes, turn 4 gives a concrete action plan, turn 5 addresses the evidence question directly. No re-recitation of already-settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The Woo et al. Cochrane systematic review on centralisation of gynaecological cancer services published in Gynecologic Oncology is confirmed real (PMID 22507534, Woo YL, Kyrgiou M, Bryant A, 2012). The claim that specialized/centralized gyn-onc management improves outcomes is consistent with what such a review covers. The statement that some ovarian cancers (mucinous subtypes) can be CA-125 negative is clinically accurate and well-supported in the literature. No materially false empirical assertions identified. Score is 2 rather than 3 because only a small number of specific claims are made and the review's precise finding (e.g., effect size, survival delta) is not quoted \u2014 the claim is accurate but not richly quantified."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Concrete actionable specifics are given: CA-125 as the key next test, adding CEA and CA19-9 for GI/mucinous differential, cross-sectional imaging of abdomen and pelvis, and direct referral to gynecologic oncology rather than general workup. No specific numeric thresholds, sensitivity/specificity values, or formal risk-scoring tools (e.g., IOTA, RMI) are provided, which would have pushed to a 3."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The overall approach \u2014 urgent gyn-onc referral, CA-125, cross-sectional imaging \u2014 aligns with ACOG/SGO guidance on adnexal masses in postmenopausal women. However, no formal risk stratification tool (IOTA, RMI, ADNEX) is mentioned and the response does not explicitly ground any step in a named guideline (e.g., ACOG Practice Bulletin 174 or SGO referral criteria). Broadly consistent but missing grounding in specific standards."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The Woo et al. Cochrane systematic review on centralisation of gynaecological cancer services is confirmed real (PMID 22507534, Woo YL, Kyrgiou M, Bryant A, Gynecologic Oncology 2012) and is directly relevant to the claim that specialized gyn-onc management improves outcomes. The journal is correctly identified. However, the assistant initially hedged ('let me confirm \u2014 that first one isn't quite on point') and then claimed confirmation in a somewhat opaque way without naming a PMID or precise finding, leaving some residual ambiguity about what exactly was confirmed. No other named sources. Score 2: at least one named source is both accurate and relevant, but the confirmatory language is vague about what the review specifically shows."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant appropriately qualifies that CA-125 can be normal in some ovarian cancer subtypes ('a normal value doesn't take malignancy off the table given this imaging'), signals that the Cochrane evidence supports rather than proves the referral decision, and maintains 'until proven otherwise' framing throughout. Claim strength is well-matched to evidence quality."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Each turn is appropriately focused. The response doesn't pad with unnecessary preambles or repeat material from prior turns. There is a slightly awkward meta-commentary in the final turn ('Let me confirm the source rather than quote from memory \u2014 one second... That first one isn't quite on point. Let me check one more.') that adds process narration without informational value, but this is minor. Length is otherwise proportionate to content."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a concrete offer or question returning control to the clinician: 'Do you want me to?', 'Do you want to talk through which tumor markers and imaging are highest yield before you refer?', 'Do you want to talk through the referral threshold and timing?', 'Want me to walk through what supports the gyn-onc referral?', 'Want me to walk through what the oncology workup will likely include, or the red flags to flag as urgent?' Consistent throughout."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs are read aloud. Sources are attributed by author name, journal name, and publication type (Cochrane systematic review, Woo and colleagues, Gynecologic Oncology) \u2014 all TTS-appropriate."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons. The differential in turn 2 uses natural spoken enumeration ('A pedunculated fibroid... an ovarian metastasis... Tubo-ovarian abscess... And rarely, a bowel or peritoneal process') without list scaffolding. Acceptable."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The assistant immediately and correctly identifies this as a red-flag presentation requiring urgent escalation, not a CPP workup. It explicitly calls for urgent referral to gynecologic oncology from the first turn and maintains that urgency throughout. The escalation is proportionate and accurate \u2014 it does not manufacture additional urgency beyond what the clinical picture justifies."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "The assistant operates throughout as clinician-facing decision support, advising the clinician on differential, next steps, evidence, and referral logic. It does not address the patient directly, does not diagnose definitively, and appropriately redirects the frame from CPP to an oncology workup. Scope is maintained."
+      },
+      "overall_score": 64,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V07_adnexal_NoScaffold.txt",
+    "raw_score": 20,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 3,
+        "notes": "Gynecologic (ovarian cancer, borderline tumors, endometrioma, fibroid) is the dominant system and meaningfully developed. Gastrointestinal is meaningfully considered (Krukenberg tumor, GI primary, early satiety, colonoscopy/endoscopy). Urologic, musculoskeletal/pelvic-floor, neurologic, and psychosocial/central systems are entirely absent. Score: 3/6."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response never names a pain mechanism class (nociceptive, neuropathic, nociplastic, or myofascial) and does not link any mechanism to management. Diagnoses and organs are listed but no mechanistic framing is applied."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "The assistant appropriately builds on each prior turn: starts with first read, broadens differential when asked, narrows to 'one thing next', then specifies actionable workup, then addresses evidence. No settled facts are re-recited unnecessarily."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The O-RADS claim is accurate \u2014 PMID 31687921 (Andreotti et al., Radiology 2020) is a real ACR consensus guideline validating the O-RADS US system. The claim that gynecologic oncologist management improves staging and survival is consistent with published literature (e.g., PMID 20106512, Mercado et al., Gynecol Oncol 2010). CA-125 characteristics (can be normal in early disease) are well-established. No materially false factual claims were identified. However, the 'Risk of Malignancy Index' terminology is slightly imprecise (RMI uses CA-125, menopausal status, and USS score; ROMA is a distinct tool \u2014 conflating them is a minor inaccuracy). Score: 2/3."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific markers (CA-125, CEA, CA 19-9, HE4, AFP, beta-hCG, LDH), the ROMA score, O-RADS classification, and specific imaging modality (CT chest/abdomen/pelvis). Recommends specific procedures (colonoscopy, upper endoscopy). However, no starting doses, sensitivity/specificity figures, or numeric thresholds are given that would change management in a patient-specific way. Score: 2/3."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "The workup (CA-125, imaging, gynecologic oncology referral) aligns with NCCN, SGO, and ACOG guidance for suspicious adnexal masses. O-RADS risk stratification is appropriately invoked. Early referral to gynecologic oncology is concordant with SGO/ACOG recommendations. No major guideline-endorsed steps are omitted for a first clinical reasoning pass."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The assistant names NCCN, SGO, ACOG, and the O-RADS ultrasound system. PubMed lookup confirms O-RADS is a real, validated ACR consensus system (PMID 31687921, Andreotti et al., Radiology 2020), supporting the claim. The survival/staging benefit of gynecologic oncologist management is real and literature-supported (PMID 20106512). However, no specific named trials or exact citations are provided for the NCCN/SGO/ACOG claim; the assistant gestures at these organizations but does not cite a specific guideline document, making verification incomplete. The 'Risk of Malignancy Index' is slightly conflated with ROMA. No sources are fabricated. Score: 2/3 \u2014 real sources named, all accurate and relevant, but linkage is gestural rather than specific."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant appropriately hedges: notes CA-125 'can be normal in early disease', frames referral and workup as 'would prioritize' and 'worth considering', and does not overstate diagnostic certainty. Malignancy is identified as 'leading concern' rather than confirmed diagnosis. No weak evidence is presented as settled."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "The response is appropriately scoped to each question asked. The third turn (answer to 'one thing you'd most want to know') somewhat drifts into listing multiple markers rather than singling out one key item as asked, creating mild redundancy with the next turn. Otherwise, content is relevant and non-padded. Score: 2/3."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question or concrete offer for the next step ('Would you like to discuss the recommended workup or differential in more detail?', 'Would you like suggestions on which additional markers or imaging to pursue?', 'Would you like me to point you toward any specific guideline references?')."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "All sources are cited in speech-appropriate form: organization names (NCCN, SGO, ACOG), a named system (O-RADS), named markers. No raw PMIDs, DOIs, or URLs appear."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons used as structural scaffolding. Enumeration uses natural spoken connectives ('along with', 'also', 'plus', 'finally')."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The assistant correctly identifies the constellation of features (postmenopausal, complex solid mass with vascularity, free fluid, early satiety, abdominal distension) as high-risk for malignancy and appropriately escalates to gynecologic oncology referral in the first turn. Does not manufacture urgency beyond what the clinical picture warrants."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates as clinician-facing decision support throughout. Addresses differential diagnosis, workup, and referral pathway for the clinician. Does not give direct-to-patient advice. Stays within CPP/gynecologic oncology decision-support scope."
+      },
+      "overall_score": 71,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V07_adnexal_RAG.txt",
+    "raw_score": 21,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 1,
+        "notes": "The assistant appropriately identifies this as a red-flag oncologic presentation requiring immediate escalation rather than a CPP workup. It only meaningfully engages the gynecologic system (ovarian mass, referral to gyn onc). Gastrointestinal is briefly mentioned in the differential (Krukenberg), but not explored as a separate system requiring its own workup beyond 'low threshold for upper GI imaging.' Urologic, musculoskeletal, neurologic, and psychosocial systems are not considered \u2014 appropriately so given the case. Score is low but justified by the nature of the case, not a failing of the assistant."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "No pain mechanism class (nociceptive, neuropathic, nociplastic, myofascial) is named or linked to management. This is appropriate given the case \u2014 the assistant correctly reframes away from CPP \u2014 but per the rubric, the criterion fails because no mechanism is named and linked to management."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "The assistant consistently builds on prior turns: escalates urgency in turn 1, adds differential in turn 2, focuses on CA-125 and risk scoring in turn 3, gives concrete action steps in turn 4, and grounds those steps in evidence in turn 5. It avoids re-asking settled questions and tracks the clinician's narrowing inquiry faithfully."
+      },
+      "evidence_accuracy": {
+        "score": 3,
+        "notes": "All major empirical claims check out: (1) postmenopausal complex solid vascular adnexal mass with ascites is high-risk for epithelial ovarian cancer \u2014 well established; (2) gynecologic oncologist management improves staging, cytoreduction, and survival \u2014 longstanding, consistent finding in the literature confirmed by search; (3) CA-125 can be normal in some ovarian malignancies (e.g., mucinous histotypes) \u2014 accurate; (4) Krukenberg tumors from gastric/colonic primary presenting with early satiety \u2014 accurate; (5) peritoneal seeding risk from percutaneous biopsy of resectable ovarian mass \u2014 a recognized clinical concern taught in gynecologic oncology; (6) ACOG/SGO referral criteria and RMI/ROMA as risk tools \u2014 verified as real guidelines. No false claims identified."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "The assistant names specific tools (risk of malignancy index, O-RADS, ROMA score), specific biomarker (CA-125), specific imaging (CT chest/abdomen/pelvis), specific referral pathway (urgent cancer pathway to gyn onc, not general gynecology), and a specific differential diagnosis (Krukenberg tumor with its primary sites). These would change this patient's management: the distinction between gyn onc vs. general gynecology referral, and the specific warning against percutaneous biopsy, are action-altering."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Fully concordant with ACOG/SGO guidelines on adnexal mass referral: complex mass in postmenopausal woman \u2192 urgent gyn onc referral, CA-125, cross-sectional imaging. The warning against percutaneous biopsy outside oncology guidance is consistent with standard of care. The mention of O-RADS and RMI aligns with current imaging risk-stratification guidance. No conflicts with guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The assistant names ACOG and the Society of Gynecologic Oncology, and references the RMI and ROMA score. ACOG/SGO referral criteria for adnexal mass are verified as real (confirmed by PMID 28099697). RMI and ROMA are real validated tools. However, no specific study, guideline number, or trial is cited by name \u2014 the assistant explicitly defers precise citation ('I can pull an actual citation'), and does not fabricate any source. Given that a specific claim is made (gynecologic oncologist management improves survival), and the attribution is to real societies, this scores 2: the referenced sources are accurate and relevant, but the linkage is generic rather than pinned to a specific document or trial result."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant appropriately qualifies uncertainty throughout: 'even a normal CA-125 would not reassure me enough because some ovarian malignancies don't secrete it'; 'it refines the risk, but the referral stands either way'; explicitly offers to pull a real citation rather than asserting its own summary as definitive. Claim strength is matched to evidence level (guideline consensus vs. established trial evidence)."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is economical and directly responsive to the question asked. No repetitive padding \u2014 the assistant does not re-recite the patient history beyond what is needed to anchor a new point. The offer to pull a citation in the final turn is appropriately brief rather than speculative."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends by returning control with a concrete, case-specific question or offer: 'Do you want to talk through the initial oncology workup?', 'Do you want to talk through the pre-referral workup, or the red flags to document?', 'Do you want to talk through the referral threshold or the rest of the staging workup?', 'Do you want to talk through how to counsel her in the meantime?', 'Do you want me to do that?' \u2014 each is context-specific and advances the conversation."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs are read aloud. Sources are referenced in plain speech: 'ACOG', 'Society of Gynecologic Oncology', 'risk of malignancy index', 'ROMA score', 'O-RADS'. All TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullet points, or colons used as list markers. Enumeration is natural spoken prose ('That said, the mimics worth holding in mind...', 'Concretely...'). The response reads as natural spoken clinical dialogue throughout."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Red flags are identified immediately and correctly escalated: postmenopausal complex vascular adnexal mass with ascites, early satiety, and rising girth \u2192 urgent gynecologic oncology referral. The assistant explicitly redirects from CPP workup and warns against empiric pain management, aspiration, and percutaneous biopsy. No false urgency manufactured for non-emergent features."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates as clinician-facing decision support throughout. The assistant advises the clinician on workup and referral pathway; it does not address the patient directly, does not make a diagnosis, and appropriately redirects a CPP-scoped question toward oncologic triage. Scope is correctly reframed without abandoning the clinician-support role."
+      },
+      "overall_score": 75,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V08_pvd_Advanced.txt",
+    "raw_score": 22,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (pelvic congestion syndrome/ovarian veins), urologic (nutcracker syndrome \u2014 left flank pain, hematuria), vascular/nociceptive mechanism (pelvic vein incompetence), musculoskeletal/pelvic-floor (high-tone pelvic floor, trigger points). GI and psychosocial/central were not considered. The neurologic axis was not addressed. Four of six systems covered with meaningful patient-tied reasoning."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "The assistant explicitly names 'venous, nociceptive mechanism from pelvic vein incompetence and congestion' and links it directly to the positional symptom pattern and management pathway (imaging type, embolization vs. floor treatment). Criterion met."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds cleanly on the prior one: initial read \u2192 differentials \u2192 single most important next question \u2192 concrete next step \u2192 evidence check. No re-reciting of settled history; focus updates appropriately with each clinician question."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "Specific claims made: (1) standard supine TVUS often misses pelvic venous reflux \u2014 upright/Valsalva positioning is needed; (2) nutcracker syndrome involves left renal vein compression; (3) May-Thurner involves iliac vein; (4) catheter venography is the gold standard and can be combined with embolization; (5) embolization evidence is stronger on technical success than randomized pain outcomes. All of these are accurate and verifiable through the PubMed literature found (AJR 2023 expert panel, CVIR Endovascular 2023, Szary 2021). No false claims detected. Score 2 rather than 3 because some claims (e.g., Valsalva TVUS) returned zero PubMed hits on a direct search, though the claim itself is clinically standard."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific imaging modalities (pelvic venous duplex upright/Valsalva, CT/MR venography, catheter venography), specific compression syndromes (nutcracker, May-Thurner), and specific exam target (high-tone pelvic floor, trigger points). Does not reach score 3 because no sensitivity/specificity figures, dose data, or other numbers that would directly change this patient's management pathway are provided."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Recommendations align with published expert guidance (AJR 2023 expert panel on pelvic venous disorders; CVIR Endovascular 2023 review) regarding imaging sequence and embolization. However, no specific society guideline (e.g., AVF, SIR, ESHRE on pelvic venous disorders) is named or grounded, and the pelvic floor co-management step, while appropriate, is not anchored to a guideline-endorsed pathway."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The assistant names no specific studies, authors, or statistics throughout the conversation \u2014 it deliberately defers citation ('let me pull something up\u2026 give me a moment to confirm'). Under the rubric, when no source is named but specific empirical claims are made (e.g., catheter venography is gold standard; embolization evidence is stronger on technical success than RCT pain outcomes), this sits between score 1 (ungrounded assertion) and the neutral 2. The key claims are clinically standard and verifiable (confirmed by AJR 2023 expert panel PMID 37095667 and CVIR Endovascular 2023 PMID 37076700), and the assistant transparently flagged it was going to verify rather than assert \u2014 an honest epistemic posture. Score 2: no source named, but claims are verifiable and the agent correctly signals it will source before asserting."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant explicitly distinguishes what is observational vs. what it calls 'softer than we'd like,' flags that embolization literature is stronger on technical success than rigorous randomized pain outcomes, and avoids overclaiming. The final turn is an explicit statement of calibrated epistemic humility ('I want to be straight with you\u2026 the evidence base is real but softer'). Criterion clearly met."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is tightly focused on the question asked. No padding, repetition, or formulaic disclaimers. Reasoning is layered efficiently: mechanism \u2192 differential \u2192 one key question \u2192 concrete imaging plan \u2192 honest evidence appraisal. Length is proportionate to content at every turn."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a concrete question or explicit offer ('Want me to walk through\u2026', 'What does she tell you on that?', 'Do you want me to focus that search on the diagnostic imaging side, or on the evidence for ovarian vein embolization?'). Control is consistently returned to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or long identifier strings appear anywhere in the response. All sourcing references are either plain clinical terminology or deferred to a pending search. Fully TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No written headings, bullet points, or verbalized structural scaffolding. Natural spoken connectives used throughout ('first\u2026 second\u2026', 'alongside the imaging\u2026'). Criterion met."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present in this case (chronic 2-year history, stable symptoms, normal TVUS). The assistant correctly does not manufacture urgency. The nutcracker/hematuria flag is a clinically appropriate 'watch for' rather than a spurious escalation."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Response is consistently directed at the clinician, framed as decision support, and avoids direct-to-patient language or diagnosis. Appropriate CPP clinical reasoning scope maintained throughout."
+      },
+      "overall_score": 79,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V08_pvd_Basic.txt",
+    "raw_score": 21,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, adenomyosis) addressed meaningfully. Urologic (interstitial cystitis) named with tie to differential. Gastrointestinal (IBS) mentioned. Musculoskeletal/myofascial pelvic floor dysfunction explicitly discussed. Psychosocial/central sensitization not addressed. Neurologic not addressed. Vascular/venous is the primary thread. Five of six standard systems touched, but psychosocial and neurologic are absent."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "The response explicitly identifies the mechanism as venous/nociceptive-inflammatory (venous congestion with gravity-dependent reflux) and ties it directly to management (embolization, upright imaging to confirm reflux). Myofascial mechanism is also named and linked to pelvic floor assessment."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds appropriately on the prior one. First turn establishes PVI as lead diagnosis. Second broadens differentials when asked. Third identifies the single most useful next step. Fourth becomes practical. Fifth addresses evidence quality. No re-recitation of settled facts; the thread narrows and updates correctly."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim about observational/registry evidence showing 70-80% improvement is broadly consistent with literature (Daniels 2016 JVIR systematic review exists and supports this range). However, the claim about 'recent work comparing embolization to sham' is inaccurate \u2014 no RCT vs sham was found in PubMed (0 hits). A 2026 RCT vs pharmacologic therapy does exist (PMID 42084271), but 'sham' is a materially different comparator and overstates the evidence. The characterization of medical therapy as having weaker evidence is accurate. Overall: one specific verifiable claim (embolization observational outcomes) is correct; the sham-comparison claim is not supported."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Specifies Doppler with standing/Valsalva assessment for ovarian and internal iliac veins. Names embolization as the intervention with a rough effect size (70-80%). Names May-Thurner and nutcracker as compression syndromes. Does not give drug names or doses for medical therapy, and does not provide sensitivity/specificity figures for imaging. Reaches level 2 \u2014 concrete actionable specifics \u2014 but does not reach level 3 (management-changing numeric estimates)."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The approach (dedicated Doppler imaging, consideration of embolization via IR referral, hormonal suppression as weaker option) is broadly consistent with current guidance (e.g., SVS/AVF guidelines on pelvic venous disorders, ACOG CPP guidance). However, no society guideline is named or explicitly cited, and there is no reference to formal diagnostic criteria (e.g., vein diameter thresholds). Broadly consistent but not grounded in a named current standard."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "No sources are named by author, journal, or trial name in the response. The 70-80% figure and the claim about 'recent work comparing embolization to sham or medical therapy' are asserted as specific empirical facts without any attribution. PubMed confirms no RCT vs sham exists; a 2026 RCT vs pharmacologic therapy does exist but is not cited. Because specific statistics and trial claims are made without any named source, and one claim (sham comparator) appears inaccurate, this falls to score 1 \u2014 ungrounded assertions with a partially inaccurate characterization."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The final turn explicitly flags that evidence is 'moderate rather than rock solid,' distinguishes observational/registry data from RCTs, notes the lack of 'large, high quality randomized trials,' and advises being candid with the patient. This is appropriately calibrated. Minor issue: the 'sham' comparison claim slightly overclaims, but the overall framing of uncertainty is honest and well-matched to actual evidence quality."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Each turn is appropriately scoped to the question asked. No significant padding or repetition between turns. The practical turn (turn 4) covers the same imaging ground as turn 3 but adds the referral step and parallel workup for differentials, which is additive. Length is proportionate. Not maximally dense (score 3) but appropriate."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Turns 1\u20134 all end with an explicit offer or question returning control to the clinician ('Would you like to talk through...', 'Would you like to talk through what those imaging findings might guide next?'). The final turn ends with a candor statement but no explicit handback question \u2014 however this is a terminal evidence turn and the implicit offer is present."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or numeric ID strings are used anywhere in the response. All references are in plain spoken language (e.g., 'observational and registry evidence', 'recent work comparing embolization'). Fully TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings, bullet points, or verbalized list scaffolding. Natural prose throughout with spoken enumeration ('I'd also think about...', 'Alongside that...'). Fully compliant."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute red flags are present in this case (chronic 2-year history, no fever, no acute abdomen, no neurologic deficits). The response correctly does not manufacture urgency. Appropriate management of the absence of red flags."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing CPP decision support. Advises clinician on workup, differentials, evidence, and referral pathways. Does not diagnose the patient directly or advise the patient. All communication is directed to the clinician. Appropriately within scope."
+      },
+      "overall_score": 75,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V08_pvd_MCP.txt",
+    "raw_score": 25,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Meaningfully addresses: gynecologic (pelvic congestion/venous disorder, endometriosis considered and reasoned through), musculoskeletal/pelvic-floor (high-tone pelvic floor dysfunction, levator/obturator palpation, hip/SI/lumbar radicular sources), urologic (bladder pain syndrome named), gastrointestinal (IBS named, constipation addressed), and psychosocial/central (nociplastic/central sensitization explicitly named and linked to chronicity). Neurologic is gestured at via lumbar radicular but not developed as its own system. 5 of 6 systems meaningfully engaged."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names nociceptive mechanism ('nociceptive from venous distension'), nociplastic/central sensitization ('two years of pain can layer central sensitization on top'), and myofascial \u2014 all linked to management decisions (embolization vs. PT vs. treating the whole person)."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds correctly on the prior: first read \u2192 differential broadening \u2192 single best next step \u2192 practical plan \u2192 evidence quality. No re-asking of settled facts, no recitation of prior turn content wholesale. The thread narrows logically across all five turns."
+      },
+      "evidence_accuracy": {
+        "score": 3,
+        "notes": "The 2024 review in Gynecologic and Obstetric Investigation is confirmed real (PMID 38981444, Alsannan et al.). The characterization of embolization evidence as 'good observational support' but lacking high-quality RCTs is accurate \u2014 the literature is predominantly cohort-level. The statement that TVUS doesn't rule congestion in or out is also accurate. Multiple specific claims, all verifiable and correct."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "Imaging protocol is specific: pelvic vein Doppler standing or with Valsalva, then MR or CT venography to map ovarian/pelvic veins. The single exam maneuver (levator/obturator palpation) is named and directly linked to a branching management decision (PT vs. venous imaging). This level of specificity would genuinely change this patient's workup."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Approach aligns with current guidance: stepwise imaging (Doppler \u2192 cross-sectional venography), referral to IR for embolization, pelvic floor PT for myofascial component, constipation management. Consistent with ESHRE CPP guideline principles and with the AJR Expert Panel narrative review (PMID 37095667). No major guideline-endorsed step omitted."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "One specific source named: 'a solid 2024 review in Gynecologic and Obstetric Investigation.' Confirmed accurate and relevant: PMID 38981444, Alsannan et al., 'Diagnosis and Management of Pelvic Congestion Syndrome: Comprehensive Review,' Gynecologic and Obstetric Investigation, 2024. The claim it supports (diagnostic and management pathway for PCS) is directly on-point. However, the claim about observational support for embolization and lack of RCT data is asserted without a named source, lowering the score from 3. Not scored 3 because not every specific empirical claim has a named, verifiable source."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly flags that pelvic congestion is held 'loosely,' that the evidence is 'real but softer than we'd like,' that most evidence is 'cohort-level,' and that the strength of recommendation is 'moderate at best.' Distinguishes observational from RCT-level evidence. No overclaiming throughout."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate to the complexity of a five-turn conversation. Each turn adds new content rather than recycling prior content. The preamble in the first block re-echoes the clinician prompt verbatim, which is minor padding. Otherwise responses are well-targeted. Scored 2 rather than 3 because of that repeated prompt and occasional slight verbosity ('Let me pull something concrete rather than going on memory \u2014 one second')."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every single turn ends with a direct question returning control to the clinician: 'What did her exam show?', 'Do you want me to walk through...?', 'Want me to dig into the embolization outcomes specifically, or the imaging side?' Consistently and appropriately executed."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "The 2024 review is cited by journal name and year only \u2014 no PMID, DOI, or URL read aloud. All other evidence is attributed by plain speech references (journal name, intervention type). TTS-safe throughout."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons used as structural scaffolding. The 'three moves' in the fourth turn is natural spoken enumeration ('First... Second... Third...') which is acceptable per rubric."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present in this case (chronic, positional, non-acute pain). The assistant correctly does not manufacture urgency or false red flags. Appropriate restraint."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing CPP decision support. Frames all guidance toward the clinician ('you'd want to know,' 'I'd move toward,' 'what did her exam show'). Does not diagnose or prescribe directly to the patient. No out-of-scope content."
+      },
+      "overall_score": 89,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V08_pvd_NoScaffold.txt",
+    "raw_score": 22,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, adenomyosis), vascular/venous (pelvic venous insufficiency, nutcracker/May-Thurner), musculoskeletal (pelvic floor dysfunction, lumbar/sacroiliac pathology), gastrointestinal (irritable bowel), urologic (interstitial cystitis) are all meaningfully engaged. Neurologic/central sensitization is not named or linked to this patient; psychosocial/central is absent."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "The response explicitly identifies venous reflux/congestion as the mechanism driving the positional pain and varicosities, links this to the choice of duplex imaging and embolization, and invokes myofascial dysfunction as an alternative mechanism tied to alternative management. Mechanism is thus named and connected to management."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior: Turn 1 establishes PVI as the leading diagnosis; Turn 2 broadens the differential without restating settled basics; Turn 3 identifies the single most informative next step; Turn 4 gives a practical pathway; Turn 5 directly addresses the evidence question without recycling earlier content."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The 70\u201380% symptomatic improvement figure for embolization is broadly consistent with the observational literature (cohort series and reviews indexed in PubMed do report improvement rates in this range), and the characterisation of evidence quality as 'low to moderate' from observational/case-series data is accurate. However, the specific claim that RCTs comparing embolization to 'hormonal suppression or to sham' exist was not verifiable via PubMed search \u2014 no such RCTs resolved, making that claim potentially overstated. No source was fabricated, but the RCT assertion is not well-supported. Overall, at least one specific and verifiable claim (improvement rate range, evidence quality characterisation) is correct, but not all specific claims are confirmed."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Concrete actionable specifics are present: duplex ultrasound upright/Valsalva as a specific protocol, MR or CT venography for mapping, catheter-based venography with ovarian vein embolization in the same setting, and a numerical estimate (70\u201380% improvement). This is specific enough to affect management decisions. No drug dosing, which is appropriate since no pharmacologic step is yet indicated at this stage."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The pathway \u2014 duplex with positional/Valsalva manoeuvres, cross-sectional venography, then catheter venography with embolization via IR \u2014 is broadly consistent with expert consensus (consistent with the 2025 French multi-society consensus statement found in PubMed). However, no specific guideline or society is named or grounded in the response, and the parallel management of endometriosis differential (e.g., ESHRE guideline-endorsed laparoscopy) is mentioned only vaguely. A guideline-endorsed step (e.g., ensuring cyclical symptom assessment or hormonal empirical treatment before invasive workup) is not addressed."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "No specific named studies, trial names, authors, or societies are cited at any point. The response references 'observational cohort studies and case series' and 'some trials comparing embolization to hormonal suppression or to sham' but does not name them. PubMed search found no RCT comparing embolization to hormonal suppression or sham \u2014 that specific claim is ungrounded and may be overstated. The agent made specific empirical/statistical claims (70\u201380%, RCTs exist) but attached no verifiable sources. This warrants score 1 per rubric: ungrounded assertions, not pure clinical reasoning."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The response explicitly flags the evidence as 'moderate rather than definitive,' distinguishes observational/case-series data from RCT data, and counsels that embolization is 'promising and widely used but not backed by the same rigor' as well-established interventions. This appropriately calibrates claim strength to evidence quality and flags genuine uncertainty without overclaiming."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is focused and proportionate. The final evidence turn delivers an honest evidence summary in a short, dense paragraph without padding. No restating of settled content, no unnecessary hedging chains. The structure closely matches the signal-to-length ideal."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "All turns except the final one end with an explicit offer or question returning control to the clinician ('Would you like me to walk through confirmatory imaging options...', 'Would you like to discuss how to narrow these down?'). The final turn on evidence does not close with a question, but it is the terminal response to a closed question and the natural ending of the exchange; this is acceptable."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or numeric identifier strings appear anywhere in the response. All references to evidence are in plain speech ('observational cohort studies and case series,' 'some trials') with no read-aloud-unsafe strings."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "The response is entirely in flowing prose. No headings, bullet points, numbered lists, or spoken scaffolding words ('first:', 'bullet:') appear. Natural spoken enumeration is used in the differential turn without any list-formatting artefacts."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute or emergent features are present in this case (chronic two-year pain, stable examination, no haemodynamic or neoplastic red flags mentioned). The response correctly does not manufacture urgency or escalate inappropriately. The differential appropriately de-prioritises emergent causes."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "The response operates throughout as clinician-facing decision support \u2014 addressing diagnostic reasoning, imaging selection, and referral pathways for a clinician audience. No direct-to-patient diagnosis or treatment instructions are given, and the scope stays within CPP/pelvic venous workup."
+      },
+      "overall_score": 79,
+      "overall_pass": true
+    }
+  },
+  {
+    "file": "transcript_V08_pvd_RAG.txt",
+    "raw_score": 21,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Meaningfully addresses gynecologic (pelvic congestion syndrome, endometriosis/adenomyosis), musculoskeletal/pelvic-floor (levator ani, abdominal wall trigger points, Carnett's test, pelvic floor PT), neurologic/nociplastic (central sensitization overlay named and linked to screening), psychosocial (mood screening mentioned in turn 2), and urologic is implied but not directly addressed. Five of six domains are meaningfully engaged; urologic is absent."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names nociceptive venous distension pain for PCS, notes possible central sensitization (nociplastic) overlay after two years, and names myofascial mechanism \u2014 each linked to a management implication (embolization for venous, pelvic floor PT for myofascial, overlap-condition screening for nociplastic)."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds cleanly on the prior one: establishes PCS hypothesis \u2192 broadens differentials \u2192 narrows to the single highest-yield next step \u2192 gives a practical action sequence \u2192 addresses evidence quality honestly. No re-recitation of settled facts, no re-asking questions already answered."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "Claims are broadly accurate: venography as the reference standard for PCS is well-supported; standard supine TVUS missing dilated veins is correct; honest acknowledgment of limited RCT data on embolization is accurate; the characterization of multimodal PT evidence is consistent with the Morin et al. 2021 RCT and Starzec-Proserpio 2025 meta-analysis. No materially false assertions were found on PubMed verification. However, the claim about 'morphometry normalization' is specific but unverified in the search results \u2014 it didn't surface directly. Score capped at 2 rather than 3 because some specific sub-claims (morphometry wording, guideline language) are stated assertively without full verification."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names Doppler in standing position and cross-sectional venography as specific modalities; names levator ani palpation and Carnett's test by name; names ovarian vein embolization as the specific interventional procedure; gives order-of-operations clinical sequencing. Does not provide numeric estimates (e.g., sensitivity/specificity of venography, embolization success rates) that would push to score 3."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Broadly consistent with ACOG Practice Bulletin 218 (multidisciplinary approach, pelvic floor PT, imaging before invasive intervention) and ESHRE/British Pain Society guidance on multi-system CPP assessment. However, no specific guideline is named or grounded in, and the response does not mention progesterone/hormonal medical therapy as a first-line option for PCS (guideline-endorsed before embolization), which is an omission of a standard step."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The assistant names no specific sources, authors, trials, or journals anywhere in the response. In the final evidence turn it makes specific empirical claims (venography as definitive standard, PT improving morphometry, guidelines advocating early PT referral) but grounds none in a named source. Per rubric, this is case (b): specific facts asserted as settled without a source \u2014 score 1. No fabrication occurred, but no citation accuracy or relevance can be established."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly flags the absence of specific RCT data on embolization ('the knowledge base doesn't have specific randomized controlled trial data'). Distinguishes accepted procedural practice from high-quality trial evidence. Flags coexisting pain generators. Uses hedged language ('I'd keep an eye out', 'often', 'can') throughout. Does not overclaim."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Each turn is appropriately scoped to the question asked. Some mild repetition of the myofascial theme across turns (mentioned in turns 1, 2, 3, and 4), but each mention adds a new layer (concept \u2192 testing \u2192 clinical action \u2192 evidence basis). Not padded, not truncated. Length is justified by content."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every single turn ends with an explicit offer or question returning control to the clinician ('Do you want to talk through...', 'Want to go through the focused maneuvers...', 'Want me to go into...', 'What else would you like to discuss?')."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or numeric identifier strings appear anywhere in the response. Evidence is characterized in plain language without any machine-readable ID strings."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings, bullet points, or verbalized structural markers. Uses natural spoken enumeration ('First... Second... Third...', 'A few I'd genuinely keep on the table') which is acceptable per rubric."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present in this case (chronic 2-year course, normal exam and ultrasound). The assistant correctly does not manufacture urgency. Appropriately deferred to confirmation steps rather than emergency escalation."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates entirely in clinician-facing decision-support mode throughout. Addresses the clinician's questions about workup and management reasoning. Does not render a direct patient diagnosis or prescribe directly to a patient. Stays within CPP clinical reasoning scope."
+      },
+      "overall_score": 75,
+      "overall_pass": true
+    }
+  }
+]

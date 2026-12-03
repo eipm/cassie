@@ -1,0 +1,16 @@
+metric,outcome,condition,W,p
+fkgl,Flesch–Kincaid Grade Level,No Scaffold,0.945642759355395,0.30574018488283405
+fkgl,Flesch–Kincaid Grade Level,Basic Prompt,0.9715170458078465,0.7865440844785894
+fkgl,Flesch–Kincaid Grade Level,Advanced System Prompt,0.961734396831773,0.5790529022937929
+fkgl,Flesch–Kincaid Grade Level,Advanced System Prompt + MCP,0.946940945145291,0.32302861020984475
+fkgl,Flesch–Kincaid Grade Level,Advanced System Prompt + RAG,0.9451757230081979,0.29972099176263667
+smog,SMOG grade level,No Scaffold,0.9353750194920765,0.19581651855783574
+smog,SMOG grade level,Basic Prompt,0.9703309295845371,0.761849150490842
+smog,SMOG grade level,Advanced System Prompt,0.9624613308913506,0.5941078361901517
+smog,SMOG grade level,Advanced System Prompt + MCP,0.9634749675739719,0.6153504226355416
+smog,SMOG grade level,Advanced System Prompt + RAG,0.9240298149366006,0.11848023551859851
+gpt2_perplexity,GPT-2 perplexity,No Scaffold,0.9588360711314311,0.5208672438653885
+gpt2_perplexity,GPT-2 perplexity,Basic Prompt,0.9691561892619253,0.7369616287144444
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt,0.9346812194516778,0.18992291518466456
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + MCP,0.9503910222532804,0.37306419679997305
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + RAG,0.9044975101133136,0.05011416329978827

@@ -1,0 +1,11 @@
+"reference","comparison","advanced_vs_control","mean_difference","higher","tied","lower","raw_p","rank_biserial","holm_all10","holm_advanced_control6"
+"No Scaffold","Basic Prompt",FALSE,0.3,10,2,8,0.516227722167969,0.181286549707602,1,NA
+"No Scaffold","Advanced System Prompt",TRUE,0.625,12,0,8,0.201457977294922,0.328571428571429,1,0.66082763671875
+"No Scaffold","Advanced System Prompt + MCP",TRUE,1.075,14,0,6,0.0576190948486328,0.480952380952381,0.576190948486328,0.345714569091797
+"No Scaffold","Advanced System Prompt + RAG",TRUE,1,15,0,5,0.0597000122070312,0.476190476190476,0.576190948486328,0.345714569091797
+"Basic Prompt","Advanced System Prompt",TRUE,0.325,12,0,8,0.59980583190918,0.138095238095238,1,0.66082763671875
+"Basic Prompt","Advanced System Prompt + MCP",TRUE,0.775,12,1,7,0.165206909179688,0.368421052631579,1,0.66082763671875
+"Basic Prompt","Advanced System Prompt + RAG",TRUE,0.7,12,1,7,0.173309326171875,0.357894736842105,1,0.66082763671875
+"Advanced System Prompt","Advanced System Prompt + MCP",FALSE,0.45,13,0,7,0.334392547607422,0.247619047619048,1,NA
+"Advanced System Prompt","Advanced System Prompt + RAG",FALSE,0.375,10,1,9,0.39654541015625,0.226315789473684,1,NA
+"Advanced System Prompt + MCP","Advanced System Prompt + RAG",FALSE,-0.075,10,0,10,0.926071166992188,-0.0285714285714286,1,NA

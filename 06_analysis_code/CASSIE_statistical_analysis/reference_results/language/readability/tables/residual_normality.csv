@@ -1,0 +1,4 @@
+metric,outcome,residual_W,residual_p
+fkgl,Flesch–Kincaid Grade Level,0.99500292148588,0.9752341440206305
+smog,SMOG grade level,0.9937416654798992,0.9285010192976995
+gpt2_perplexity,GPT-2 perplexity,0.9647443436145946,0.008889012166655469

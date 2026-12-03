@@ -1,0 +1,51 @@
+panel,rater,weight_scheme,weight_sum,vignette,packet_code,condition,exact_units,units_denominator,score_100,midrank,rank_points,occupied_rank_first,occupied_rank_last,tie_size,first_place,sole_first,tied_first,fractional_first_credit
+Rater_A_own,Rater_A,weight_Rater_A,111,V05,D-C,No Scaffold,505,666,75.82582582582583,3.0,3.0,3,3,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V05,D-B,Basic Prompt,463,666,69.51951951951952,4.0,2.0,4,4,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V05,D-A,Advanced System Prompt,541,666,81.23123123123123,2.0,4.0,2,2,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V05,D-D,Advanced System Prompt + MCP,547,666,82.13213213213213,1.0,5.0,1,1,1,True,True,False,1.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V05,D-E,Advanced System Prompt + RAG,360,666,54.054054054054056,5.0,1.0,5,5,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V15,T-B,No Scaffold,541,666,81.23123123123123,3.0,3.0,3,3,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V15,T-E,Basic Prompt,493,666,74.02402402402403,5.0,1.0,5,5,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V15,T-D,Advanced System Prompt,545,666,81.83183183183183,2.0,4.0,2,2,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V15,T-C,Advanced System Prompt + MCP,525,666,78.82882882882883,4.0,2.0,4,4,1,False,False,False,0.0
+Rater_A_own,Rater_A,weight_Rater_A,111,V15,T-A,Advanced System Prompt + RAG,583,666,87.53753753753753,1.0,5.0,1,1,1,True,True,False,1.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V05,D-C,No Scaffold,590,714,82.63305322128852,5.0,1.0,5,5,1,False,False,False,0.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V05,D-B,Basic Prompt,626,714,87.6750700280112,3.0,3.0,3,3,1,False,False,False,0.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V05,D-A,Advanced System Prompt,612,714,85.71428571428571,4.0,2.0,4,4,1,False,False,False,0.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V05,D-D,Advanced System Prompt + MCP,654,714,91.59663865546219,2.0,4.0,2,2,1,False,False,False,0.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V05,D-E,Advanced System Prompt + RAG,688,714,96.35854341736695,1.0,5.0,1,1,1,True,True,False,1.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V15,T-B,No Scaffold,628,714,87.95518207282913,4.0,2.0,4,4,1,False,False,False,0.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V15,T-E,Basic Prompt,602,714,84.31372549019608,5.0,1.0,5,5,1,False,False,False,0.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V15,T-D,Advanced System Prompt,638,714,89.35574229691876,2.5,3.5,2,3,2,False,False,False,0.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V15,T-C,Advanced System Prompt + MCP,658,714,92.15686274509804,1.0,5.0,1,1,1,True,True,False,1.0
+Rater_B_own,Rater_B,weight_Rater_B,119,V15,T-A,Advanced System Prompt + RAG,638,714,89.35574229691876,2.5,3.5,2,3,2,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V05,D-C,No Scaffold,476,564,84.39716312056737,5.0,1.0,5,5,1,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V05,D-B,Basic Prompt,486,564,86.17021276595744,4.0,2.0,4,4,1,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V05,D-A,Advanced System Prompt,494,564,87.58865248226951,3.0,3.0,3,3,1,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V05,D-D,Advanced System Prompt + MCP,534,564,94.68085106382979,1.0,5.0,1,1,1,True,True,False,1.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V05,D-E,Advanced System Prompt + RAG,528,564,93.61702127659575,2.0,4.0,2,2,1,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V15,T-B,No Scaffold,486,564,86.17021276595744,3.0,3.0,3,3,1,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V15,T-E,Basic Prompt,468,564,82.97872340425532,4.5,1.5,4,5,2,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V15,T-D,Advanced System Prompt,488,564,86.52482269503547,2.0,4.0,2,2,1,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V15,T-C,Advanced System Prompt + MCP,468,564,82.97872340425532,4.5,1.5,4,5,2,False,False,False,0.0
+LLM_original_RJ,LLM_judge,weight_RJ,94,V15,T-A,Advanced System Prompt + RAG,492,564,87.23404255319149,1.0,5.0,1,1,1,True,True,False,1.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V05,D-C,No Scaffold,549,666,82.43243243243244,5.0,1.0,5,5,1,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V05,D-B,Basic Prompt,561,666,84.23423423423424,4.0,2.0,4,4,1,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V05,D-A,Advanced System Prompt,569,666,85.43543543543544,3.0,3.0,3,3,1,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V05,D-D,Advanced System Prompt + MCP,617,666,92.64264264264264,2.0,4.0,2,2,1,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V05,D-E,Advanced System Prompt + RAG,626,666,93.993993993994,1.0,5.0,1,1,1,True,True,False,1.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V15,T-B,No Scaffold,561,666,84.23423423423424,3.0,3.0,3,3,1,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V15,T-E,Basic Prompt,541,666,81.23123123123123,4.5,1.5,4,5,2,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V15,T-D,Advanced System Prompt,567,666,85.13513513513513,2.0,4.0,2,2,1,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V15,T-C,Advanced System Prompt + MCP,541,666,81.23123123123123,4.5,1.5,4,5,2,False,False,False,0.0
+LLM_Rater_A_weights,LLM_judge,weight_Rater_A,111,V15,T-A,Advanced System Prompt + RAG,584,666,87.68768768768768,1.0,5.0,1,1,1,True,True,False,1.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V05,D-C,No Scaffold,592,714,82.91316526610645,5.0,1.0,5,5,1,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V05,D-B,Basic Prompt,604,714,84.593837535014,4.0,2.0,4,4,1,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V05,D-A,Advanced System Prompt,612,714,85.71428571428571,3.0,3.0,3,3,1,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V05,D-D,Advanced System Prompt + MCP,662,714,92.71708683473389,2.0,4.0,2,2,1,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V05,D-E,Advanced System Prompt + RAG,674,714,94.39775910364146,1.0,5.0,1,1,1,True,True,False,1.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V15,T-B,No Scaffold,604,714,84.593837535014,3.0,3.0,3,3,1,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V15,T-E,Basic Prompt,584,714,81.79271708683473,4.5,1.5,4,5,2,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V15,T-D,Advanced System Prompt,610,714,85.43417366946778,2.0,4.0,2,2,1,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V15,T-C,Advanced System Prompt + MCP,584,714,81.79271708683473,4.5,1.5,4,5,2,False,False,False,0.0
+LLM_Rater_B_weights,LLM_judge,weight_Rater_B,119,V15,T-A,Advanced System Prompt + RAG,632,714,88.51540616246498,1.0,5.0,1,1,1,True,True,False,1.0

@@ -1,0 +1,17 @@
+# Store every file byte for byte. Some data files use CRLF line endings, and
+# 06_analysis_code/CASSIE_statistical_analysis/checks/file_checksums.csv records
+# their SHA-256, so line endings must not be converted on commit or checkout.
+* -text
+
+# Study data: counted as data, not code, in GitHub's language statistics
+02_transcripts/*.md linguist-documentation
+09_llm_judge/judge_inputs/*.txt linguist-documentation
+*.csv linguist-generated
+09_llm_judge/judge_outputs/*.json linguist-generated
+
+# Binary files
+*.xlsx binary
+*.docx binary
+*.pdf binary
+*.tiff binary
+*.png binary

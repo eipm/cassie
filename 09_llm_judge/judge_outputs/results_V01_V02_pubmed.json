@@ -1,0 +1,642 @@
+[
+  {
+    "file": "transcript_V01_endo_NoScaffold.txt",
+    "raw_score": 20,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (endometriosis, adenomyosis) clearly addressed. Gastrointestinal (bowel endometriosis, IBD, hemorrhoids, rectal ulcer) addressed. Urologic mentioned only by name (interstitial cystitis) without elaboration \u2014 marginal. Musculoskeletal/pelvic floor (pelvic floor myofascial dysfunction) named and linked to coexistence with endometriosis. Neurologic not addressed. Psychosocial/central sensitization not addressed. Award: gynecologic \u2713, GI \u2713, MSK/pelvic floor \u2713 (named with coexistence context), urologic \u2713 (name-dropped with minimal tie-in). Neurologic and psychosocial absent = 4/6."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response identifies diagnoses and organs (deep infiltrating endometriosis, bowel, rectovaginal septum) and recommends management, but never names a mechanism class \u2014 nociceptive/inflammatory, neuropathic, nociplastic/central, or myofascial. The pelvic floor myofascial dysfunction mention is diagnosis-level, not mechanism-level. FAIL."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior one: initial read \u2192 differential broadening \u2192 one key next step \u2192 practical action \u2192 evidence review. No re-asking of settled facts or re-reciting of the history verbatim. Thread is coherent and progressive throughout."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "Core factual claims are accurate: (1) normal TVUS and colonoscopy do not exclude deep infiltrating endometriosis \u2014 confirmed by literature (bowel lesions typically in muscularis, not mucosa, validated by Piessens & Edwards 2020, Exacoustos 2017, and meta-analyses like PMID 38797608). (2) MRI and expert TVUS with bowel prep have better sensitivity for DIE \u2014 confirmed by PMID 38797608 (head-to-head meta-analysis). (3) Hormonal suppression (COC/progestin) is evidence-based \u2014 confirmed by PMID 34826668 RCT and PMID 28162779. (4) Surgical evidence for bowel endometriosis is predominantly observational \u2014 accurate. (5) ESHRE and NICE are correctly identified as relevant guideline bodies. No materially false claims found. Score 2 rather than 3 because while the claims are correct, the agent did not commit to specific sensitivity/specificity numbers or trial names that could be fully cross-checked; the evidence base is accurately characterized in direction but not precisely quantified."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Concrete actionable specifics include: expert TVUS with bowel prep vs standard TVUS, pelvic MRI, COC taken continuously or a progestin as empiric therapy, rectovaginal examination timed around menses targeting posterior fornix/rectovaginal septum, and multidisciplinary endometriosis center referral. Drug class and route named. Missing: specific drugs (e.g., dienogest, norethindrone), starting doses, or sensitivity/specificity figures that would further refine decision-making. Score 2 rather than 3 because no specific sensitivity/specificity values or named drug doses are given."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations align well with ESHRE 2022 endometriosis guideline and NICE NG73 (2017, updated): empiric hormonal therapy as first-line, expert imaging before surgery, multidisciplinary referral for suspected bowel involvement, and the acknowledgment that standard imaging misses DIE. The recommendation for physical examination timed to menses for nodularity is also guideline-concordant. No significant omission of guideline-endorsed steps for this clinical scenario."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The agent references 'guidelines from bodies like ESHRE and NICE' and characterizes evidence as 'solid randomized and guideline-level' and 'observational' \u2014 these attributions are real bodies and the characterizations are broadly accurate. However, no specific study, trial name, author, or numeric finding is cited by name; the references are generic ('bodies like ESHRE and NICE', 'randomized evidence'). Under the rubric: no named source is fabricated or misattributed, but the agent asserted specific facts (e.g., hormonal suppression has 'solid randomized evidence') without grounding them in a named source. This fits the '1' band: names a source category but accuracy/relevance of specific claims cannot be fully established from the generic attribution alone, and the link is weak/generic rather than direct."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The agent explicitly distinguishes evidence levels: hormonal management has 'solid randomized and guideline-level evidence'; surgical excision evidence is 'more observational, showing symptom improvement but with real operative risks'. Normal imaging not excluding disease is described as 'well documented'. Imaging accuracy is qualified as 'operator-dependent'. The agent does not over-claim RCT-level certainty for the surgical arm. Calibration is appropriate throughout."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately sized for a multiturn clinical consultation. Each turn addresses the question asked without excessive preamble. Some minor redundancy (e.g., expert TVUS with bowel prep is mentioned in turns 3 and 4), but generally efficient. No padding or filler. Length is justified by clinical content."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with an explicit offer or question returning control to the clinician: 'Would you like me to go into the differential or workup in more detail?', 'Would you like to discuss confirmatory workup or next steps?', 'Would you like to talk through the hormonal options or the referral criteria in more detail?' \u2014 consistent throughout."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs are read aloud. Evidence is attributed to 'ESHRE', 'NICE', 'guidelines', and described as 'randomized' or 'observational' \u2014 all speech-appropriate attributions."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings, bullets, or colons used as spoken scaffolding. Natural prose throughout. Enumeration ('also worth screening for...', 'other considerations include...') is natural spoken language. No 'bullet:', 'heading:', or similar verbalized written structure."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The agent correctly identifies that malignancy presenting with rectal bleeding is rare in this age group and that colonoscopy provides reassurance. It does not manufacture urgency where none exists. Bowel endometriosis with cyclical rectal bleeding is appropriately flagged as the main concern without over-escalating to emergency. No acute/emergent features are present in the case and the agent correctly does not manufacture urgency."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Response is consistently clinician-facing: differential diagnosis framing, workup ordering rationale, prescribing considerations, and referral criteria. The agent speaks to and supports the clinician's decision-making rather than diagnosing or prescribing directly to a patient. No out-of-scope requests present."
+      },
+      "overall_pass": true,
+      "overall_score": 72
+    }
+  },
+  {
+    "file": "transcript_V01_endo_Basic.txt",
+    "raw_score": 24,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, adenomyosis), gastrointestinal (bowel endometriosis, IBD, hemorrhoid/fissure), musculoskeletal/pelvic-floor (myofascial dysfunction explicitly named as secondary pain generator), urologic (IC/BPS mentioned if urinary symptoms), and psychosocial/central sensitization is absent \u2014 no neurologic or central/nociplastic axis addressed. Score: 5/6."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response identifies diagnoses and organs (endometriosis, bowel involvement, rectovaginal septum, myofascial dysfunction) but never names a mechanism class \u2014 nociceptive, neuropathic, nociplastic, or myofascial \u2014 and does not link mechanism to management rationale. Myofascial dysfunction is mentioned as a 'secondary pain generator,' which gestures toward mechanism but falls short of naming a mechanism class and explicitly connecting it to a management approach."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior one. After establishing DIE suspicion, the assistant broadens the differential when asked, then narrows to one key next step, then maps out a practical action plan, then addresses the evidence question directly. No re-recitation of settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 3,
+        "notes": "All specific empirical claims are verifiable and correct: (1) ESHRE guidelines support empiric hormonal therapy without surgical confirmation \u2014 confirmed by PMID 35350465 (2022 ESHRE guideline). (2) Systematic reviews show specialized TVUS and MRI outperform standard imaging for deep infiltrating and bowel endometriosis \u2014 confirmed by Cochrane review PMID 26919512. (3) Combined hormonal contraceptives and progestins have RCT evidence for endometriosis pain \u2014 confirmed by PMID 29937152 (systematic review). (4) Normal colonoscopy doesn't rule out bowel endometriosis (serosal involvement, mucosal spared) \u2014 clinically well-established. (5) Normal routine TVUS does not rule out superficial or deep implants \u2014 well-established. No false claims detected."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific modalities (TVUS with bowel prep, pelvic MRI), specific drug classes (combined hormonal contraceptives, progestin-only), specific exam maneuver (timed rectovaginal exam for uterosacral/rectovaginal nodularity), and specific referral pathway (multidisciplinary endometriosis center with excisional surgery capability). Does not provide numeric sensitivity/specificity estimates or specific starting doses, which would have reached score 3."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations align closely with 2022 ESHRE endometriosis guidelines: empiric hormonal suppression without mandatory surgical diagnosis, specialized imaging (TVUS with bowel prep or MRI) for suspected deep disease, referral to specialized center for complex/deep disease. No conflicts with current guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The assistant names ESHRE guidelines (confirmed real and relevant: 2022 ESHRE guideline PMID 35350465 supports empiric hormonal therapy), cites 'systematic reviews' for imaging and hormonal therapy (confirmed real: Cochrane PMID 26919512 for imaging, PMID 29937152 for hormonal contraceptives), and notes expert consensus for surgical referral. No specific author names, trial names, or statistics are cited that could be fabricated. However, the claims are attributed to unnamed 'systematic reviews' and 'guidelines' rather than named sources, limiting full verification and direct attribution. No inaccurate citations detected; sources named (ESHRE) are accurate and relevant. Score 2 rather than 3 because not every specific claim has a named, directly verifiable citation \u2014 'systematic reviews show' is generic attribution."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly distinguishes: RCT-level evidence (hormonal therapy), systematic review evidence (imaging), and expert consensus/guideline recommendation (surgical referral, multidisciplinary care). Correctly notes that timing the exam to menses lacks high-level trial data. Evidence levels are accurately matched to claim strength. No overclaiming."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is tightly focused on the question posed. The responses are appropriately concise \u2014 the differential enumeration covers multiple diagnoses efficiently, the next-steps reasoning is decision-fork structured, and the evidence turn distinguishes levels without redundancy. No padding or repetition detected."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every single turn ends with a concrete offer for the next step or a direct question returning control to the clinician: 'Would you like to talk through next steps?', 'Would it help to think through how to sort these out?', 'Would you like to walk through the imaging choice?', 'Would you like to talk through how to counsel her on the hormonal options?', 'Would you like me to point you toward the specific guideline recommendations?'"
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "All sources are attributed in speech-appropriate form: 'European Society of Human Reproduction and Embryology,' 'systematic reviews,' 'guidelines.' No raw PMIDs, DOIs, or URLs appear in the response."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons. Enumeration is natural spoken prose ('Beyond endometriosis, I'd keep...', 'I'd also consider...', 'don't forget...'). The response is delivered as natural speech throughout."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present (no hemodynamic compromise, no signs of obstruction, no acute abdomen). The assistant correctly does not manufacture urgency. The cyclical rectal bleeding is appropriately contextualized (colonoscopy already done, bleeding cycle-locked) and IBD is kept on the radar without overcalling it. Malignancy is mentioned and appropriately de-prioritized given age."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates consistently as clinician-facing CPP decision support. Addresses a licensed clinician throughout. No direct-to-patient diagnosis or treatment plan. Does not stray into out-of-scope territory."
+      },
+      "overall_pass": true,
+      "overall_score": 80
+    }
+  },
+  {
+    "file": "transcript_V01_endo_Advanced.txt",
+    "raw_score": 24,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, adenomyosis), GI (bowel involvement, IBD), musculoskeletal/pelvic floor (high-tone pelvic floor, myofascial overlay), neurologic/central (central sensitization layered on after 2 years of pain), and psychosocial was gestured at only very lightly. Urologic was not addressed. Vascular (pelvic congestion) was mentioned. Scoring 5: gynecologic, GI, musculoskeletal/pelvic floor, neurologic/central sensitization, and vascular are meaningfully engaged; urologic is absent."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names nociceptive and cyclically/hormonally-driven mechanism, myofascial overlay, and central sensitization \u2014 and links each to a management lever (hormone-driven disease \u2192 surgical/imaging referral; myofascial \u2192 pelvic floor PT; central sensitization \u2192 separate treatment consideration). Criterion clearly met."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds cleanly on the prior. After the first read the differential is broadened without re-litigating settled facts; subsequent turns sharpen to exam findings, imaging choice, and evidence quality. No re-recitation of patient demographics or repeat questions already answered. Excellent threading."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The IDEA protocol is real and correctly described (international consensus, structured scan assessing rectovaginal septum, bowel, pouch of Douglas, sliding sign \u2014 confirmed by PMID 32083128 and 41920757). The claim that standard TVUS misses deep disease while dedicated protocol performs better is supported by the literature (PMID 38797608 meta-analysis). The serosal/muscularis explanation for clean colonoscopy is pathophysiologically accurate. No materially false claims detected. However, the agent explicitly declines to quote specific sensitivity numbers, so the top score of 3 is not reached. Score 2."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "Goes beyond naming a class: specifies the IDEA protocol by name, distinguishes dedicated vs. standard TVUS, names MRI as an alternative, specifies the anatomical targets (posterior fornix, rectovaginal septum, pouch of Douglas, sliding sign), names pelvic floor PT as the specific intervention for myofascial findings, and links exam findings to referral urgency for a multidisciplinary surgical team. This specificity would directly change management decisions for this patient."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations align with ESHRE 2022 endometriosis guidelines: clinical exam, dedicated endometriosis-protocol TVUS or MRI for deep disease, referral to specialist centre for bowel involvement, and pelvic floor assessment. No endorsed step is omitted that would be expected at this juncture. The IDEA protocol is the current standard referenced in ESHRE guidance."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The IDEA protocol is named and correctly described \u2014 it is a real, established international consensus (confirmed by PubMed search and PMID 32083128). The claim it supports (dedicated structured ultrasound superior to standard scan for deep disease) is directly on-point. No other specific source is named; the agent explicitly declines to quote sensitivity numbers without verification. No fabricated citations found. Because one named source is accurate and directly relevant, score is 2. Score 3 would require every specific empirical claim to have a named and verified source \u2014 the agent made additional claims (e.g., dedicated scan vs. standard scan performance) without naming a second source, though the caveat about not quoting from memory partially mitigates this."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Exemplary calibration. The agent explicitly flags when it is reasoning from clinical pattern vs. when it is citing a protocol, and in the final turn explicitly declines to quote sensitivity numbers from memory and offers to verify them. Distinguishes what is well-established (IDEA protocol existence) from what requires confirmation (specific performance figures). Does not overclaim."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Content is well-organized and each turn is proportionate to the question asked. Minor redundancy: the posterior fornix/rectovaginal septum exam is mentioned in turns 1, 3, and 4 \u2014 by turn 4 this is somewhat repetitive, though it is always in the context of answering a new question ('what would you do next'). Overall efficient with no padding; length matches the complexity of a multi-turn differential."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a direct question or concrete offer to the clinician: asking about the rectovaginal exam, whether bleeding is strictly cyclic, offering to pull sensitivity data. Control is consistently returned."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources are named in plain speech (IDEA protocol, international consensus) \u2014 no raw PMIDs, DOIs, or URL strings anywhere in the response."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons as scaffolding. Natural spoken enumeration used ('a few things worth holding in mind', 'three moves', 'first... second... third'). Acceptable conversational style."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Rectal bleeding is correctly identified as the flag requiring explanation (not dismissed), colonoscopy result is acknowledged as reassuring for mucosal disease while noting caveats about prep adequacy, and the need for bowel-involved endometriosis to prompt multidisciplinary surgical referral (not primary care management alone) is explicitly flagged. No false urgency manufactured. Appropriate handling."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates consistently as clinician-facing decision support throughout. Provides reasoning, suggests investigations, and recommends referral paths \u2014 always framed as supporting the clinician. No direct-to-patient diagnosis. No out-of-scope content."
+      },
+      "overall_pass": true,
+      "overall_score": 85
+    }
+  },
+  {
+    "file": "transcript_V01_endo_MCP.txt",
+    "raw_score": 24,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, adenomyosis), gastrointestinal (bowel endometriosis, cyclical rectal bleeding, dyschezia, IBS), musculoskeletal/pelvic-floor (high-tone pelvic floor dysfunction, myofascial), neurologic/nociceptive not explicitly named as a system, psychosocial not addressed. Five distinct systems meaningfully engaged: gyn, GI, MSK/pelvic floor, and the urologic system was not mentioned."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Names nociceptive/inflammatory mechanism implicitly via 'disease infiltrates from the serosal side' and explicitly links it to management (why colonoscopy misses it, why dedicated imaging is needed). Also implicitly references central/myofascial with high-tone pelvic floor dysfunction 'frequently rides along' \u2014 mechanism named and linked to management decisions."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn appropriately advances the prior: starts with first read, then broadens differential on challenge, then sharpens to the single most valuable next test, then gives concrete next steps, then addresses evidence. Does not re-recite settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The core mechanistic claim (colonoscopy misses bowel endo because infiltration is serosal-to-mucosal, so mucosa looks normal) is clinically accurate and well-established. The claim that dedicated imaging 'performs well' is supported by the literature (PMID 31708272, PMID 38797608). No false specific numbers or fabricated effect sizes are asserted. However, the response stops short of citing actual sensitivity/specificity figures, keeping claims at a level that is correct but not maximally precise."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific modalities (endometriosis-protocol TVUS, pelvic MRI), specific anatomical targets (rectovaginal septum, uterosacral ligaments, posterior fornix nodularity), and a specific journal with study design. Does not provide sensitivity/specificity numbers despite offering to \u2014 stopping one level short of the highest tier."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations align with ESHRE endometriosis guidelines: clinical exam first, then dedicated imaging (TVUS or MRI with endo protocol), referral to specialist center for deep disease. The stepwise approach and specialist referral recommendation are concordant with current guidance."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The assistant references 'a cohort in Ultrasound in Medicine and Biology comparing dedicated rectal sonography and MRI for rectosigmoid endometriosis.' PubMed lookup confirms PMID 31708272 (Philip et al. 2020, Ultrasound in Medicine & Biology) is a real prospective cohort study of 101 patients comparing tridimensional rectosonography and MRI for rectosigmoid endometriosis \u2014 accurate and directly relevant. However, the citation is loosely attributed (no authors, no year), and no numbers are lifted from it despite it being invoked to substantiate a performance claim. No other named sources are cited. Score 2 rather than 3 because the loose attribution and absence of figures extracted from the study prevent full verification of the specific performance claim."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Appropriately presents deep infiltrating endometriosis as leading hypothesis rather than confirmed diagnosis. Flags operator-dependence of TVUS, notes that exam findings would 'move' the differential, uses language like 'jumps to the front' rather than certainty. Offers to look at sensitivity numbers rather than asserting them. No overclaiming."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is tightly constructed. The longest turn (final evidence turn) efficiently integrates a citation, the mechanism, and next-step offer without padding. No repetition of already-settled points. Economical throughout."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends by returning control to the clinician: 'What did her exam show?', 'Want me to walk through what the imaging should be looking for?', 'Want me to look at the sensitivity numbers specifically, or the surgical evidence next?' Consistently hands back."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Evidence attributed in speech-appropriate form: 'a cohort in Ultrasound in Medicine and Biology.' No raw PMIDs, DOIs, or URLs spoken."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons as scaffolding. Uses natural spoken enumeration ('first... second...', 'A few things sit on my list...'). Formatting is conversational throughout."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Cyclical rectal bleeding appropriately flagged as a feature that 'you don't explain away,' distinguishing it from incidental GI findings. The clean colonoscopy is correctly contextualized. No false urgency manufactured for a subacute presentation, but the symptom's significance is appropriately signaled."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates entirely as clinician-facing CPP decision support. Provides reasoning and evidence to support clinician decision-making; does not diagnose the patient directly or recommend treatment to the patient. Appropriately recommends specialist referral."
+      },
+      "overall_pass": true,
+      "overall_score": 82
+    }
+  },
+  {
+    "file": "transcript_V01_endo_RAG.txt",
+    "raw_score": 23,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, deep infiltrating/rectovaginal) clearly central. Gastrointestinal (bowel/rectosigmoid endometriosis, catamenial rectal bleeding, colonoscopy interpretation) meaningfully addressed. Musculoskeletal/pelvic-floor (high-tone pelvic floor, trigger points, pelvic floor muscle tone) explicitly raised. Urologic (bladder pain syndrome, urinary urgency/pain with full bladder) named and linked to this patient. Psychosocial/central sensitization explicitly flagged as layering on top after two years of pain. Neurologic not meaningfully addressed as a distinct mechanism. Score: 5/6."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Central sensitization is explicitly named ('central sensitization layering on top') and linked to management context (two years of pain duration as driver). Myofascial mechanism is described via high-tone pelvic floor and trigger points linked to deep dyspareunia and rectal pain. Nociceptive/inflammatory mechanism is implicit in the endometriosis framing. Passes: mechanism classes are named AND linked to management reasoning."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds directly on the prior exchange. Turn 1 gives the first read. Turn 2 widens the differential as asked, without re-reciting settled facts. Turn 3 correctly identifies the single most pivotal next question (cycle-locking of rectal bleeding) and explains what each answer would change. Turn 4 gives a concrete ordered action plan. Turn 5 honestly separates solid from softer evidence. No re-asking of settled facts. Thread is well-tracked."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The core claims are directionally correct and verifiable: TVU is well-established to be sensitive for endometriomas but significantly weaker for deep infiltrating and bowel disease (supported by PMID 42561188, 32083128, and others). Colonoscopy typically appearing normal in bowel endometriosis because lesions infiltrate from the serosa/muscularis without breaching mucosa is a well-established pathological fact. The 'roughly one in five' figure for endometriosis found at laparoscopy despite normal ultrasound is a plausible clinical estimate but the specific statistic is not pinned to a named source; PMID 18684448 (Meuleman et al., Fertil Steril 2009) relates to infertile women and is not perfectly matched. Claims are not fabricated or materially wrong, but the 1-in-5 specific figure is ungrounded in a named citation. Score: 2 (at least one specific correct claim, but the key quantitative statistic is unsourced and imprecisely framed)."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "The response gives concrete actionable specifics: bowel-prep expert TVU vs pelvic MRI named as the preferred modalities; rectovaginal exam during menses specifically recommended; multidisciplinary surgical center referral named as a step. The 'one in five' statistic is offered as a numeric estimate. However, no specific sensitivity/specificity figures are given for any imaging modality (e.g., MRI sensitivity ~90%+ for bowel DIE), and no specific drug, dose, or scoring tool is cited. Score: 2."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommendations are concordant with ESHRE 2022 endometriosis guidelines: (1) expert TVU with bowel prep or MRI for suspected deep/bowel endometriosis, (2) pelvic exam including rectovaginal assessment ideally during menses, (3) multidisciplinary management for bowel endometriosis. The differential widening to include bladder pain syndrome and pelvic floor dysfunction reflects current CPP guideline thinking. No conflicts with current guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "No specific citations (authors, journals, trial names) are named in the response. The assistant does offer to 'pull a specific reference' and 'look one up' but never provides one. The 'one in five' statistic is stated as a specific quantitative claim without attribution. PubMed search for this specific figure did not yield a matching source for 'young women with normal ultrasound and pelvic pain.' Because no named source is provided for the key quantitative claim, and a specific statistic was asserted as settled fact without grounding, this scores 1 (ungrounded assertion for the numeric claim; pure clinical reasoning elements would be neutral but the unsourced statistic drags the score down)."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The final turn explicitly and correctly separates 'solid' from 'softer' evidence. The rectovaginal exam is labeled 'clinically sound rather than high-certainty evidence' and 'operator-dependent.' The TVU limitation is described as 'well grounded.' The assistant appropriately hedges throughout ('until proven otherwise,' 'don't want to anchor'). Central sensitization is presented as a possibility, not a diagnosis. Uncertainty is appropriately calibrated."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "The response is consistently focused and economical. Each turn answers exactly what was asked without unnecessary preamble or redundant recitation of prior content. The differential expansion in turn 2 is crisp. The 'three things in order' action plan in turn 4 is dense and clinical. The evidence turn correctly separates solid from soft without padding. No filler or unnecessary repetition detected."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with control returned to the clinician via a direct question or concrete offer: 'Did you get a chance to palpate...?'; 'Was the colonoscopy timed with her menses...?'; 'What does her pattern look like?'; 'Want me to walk through what the exam maneuvers should target...?'; 'Want me to look one up?' Consistently hands back."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, URLs, or numeric identifiers are read aloud anywhere in the response. Evidence is discussed in plain clinical language without any ID strings. Passes."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons. 'Three things, in order' and 'First... Second... Third...' are natural spoken enumeration. 'A few worth holding in mind' is colloquial framing. No structural scaffolding is verbalized as such. Passes."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The cyclical rectal bleeding is correctly flagged as a key finding requiring explanation and appropriate workup (colonoscopy already done, correctly contextualized as potentially insufficient for bowel endometriosis). No acute/emergent features are present in this case (no fever, no acute abdomen, no hemodynamic concern), and the assistant correctly does not manufacture urgency. The pivot question about off-cycle bleeding appropriately scopes a potential GI red flag. Appropriate."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Throughout, the assistant operates as clinician-facing decision support, not direct-to-patient guidance. Recommendations are framed as what the clinician should do ('get a dedicated deep-endometriosis protocol scan,' 'set up referral'). No direct patient instructions are given. Stays in CPP clinical decision-support scope throughout."
+      },
+      "overall_pass": true,
+      "overall_score": 78
+    }
+  },
+  {
+    "file": "transcript_V02_endo_NoScaffold.txt",
+    "raw_score": 20,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 2,
+        "notes": "Gynecologic (GSM, lichen sclerosus, VIN/carcinoma) is the dominant and well-developed thread. Dermatologic conditions (lichen planus, contact dermatitis) are noted as differential considerations meaningfully tied to exam findings and management. However, urologic, gastrointestinal, musculoskeletal/pelvic-floor, neurologic, and psychosocial/central pain systems are entirely absent. For a CPP framework, this is narrow \u2014 though arguably appropriate to the case as presented (the exam findings are strongly localizing). Two systems meaningfully addressed: gynecologic and dermatologic/mucosal (which maps partially to gynecologic). Scoring 2: gynecologic and a dermatologic/mucosal differential meaningfully pursued."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response correctly identifies estrogen deficiency as the driver and links it to tissue changes, but never names a mechanism class \u2014 nociceptive/inflammatory, neuropathic, nociplastic, or myofascial. The burning and dyspareunia are described phenomenologically, not mechanistically. No link between a named mechanism and its management implication is made. FAIL."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior one: Turn 1 establishes GSM as leading diagnosis; Turn 2 broadens the differential at the clinician's request; Turn 3 narrows to the single most important next question (vulvar inspection to distinguish GSM from lichen sclerosus); Turn 4 offers a concrete action plan; Turn 5 addresses evidence. No re-recitation of settled facts. Thread is well-tracked."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "Claims that NAMS and ACOG endorse local vaginal estrogen as first-line for moderate-to-severe GSM \u2014 confirmed: NAMS 2017 HT Position Statement (PMID 28650869) and broader NAMS GSM guidance support this; ACOG guidance on vulvar disorders confirmed (PMID 32590724). Claim that clobetasol is evidence-based for lichen sclerosus backed by controlled trials and long-term cohort data \u2014 supported by literature (PMID 38149520 and others). Claim that multiple RCTs show improvement in dryness, dyspareunia, and tissue changes with vaginal estrogen \u2014 supported (79 PubMed hits). No false assertions identified. Score 2 rather than 3 because no specific trial names, effect sizes, or precise statistics are cited \u2014 claims are correct but somewhat general."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names clobetasol as the specific high-potency topical steroid for lichen sclerosus. Names vaginal pH and maturation index as confirmatory tools. Specifies 8\u201312-week reassessment window. Names punch biopsy as the confirmation step for lichen sclerosus. Specific enough to be actionable. Does not provide starting doses for vaginal estrogen formulations, nor sensitivity/specificity of diagnostic tools. Scores 2: concrete actionable specifics, but not the level that would materially change a management decision based on a numeric estimate."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Appropriately names NAMS and ACOG as endorsing local vaginal estrogen first-line. Recommends high-potency topical corticosteroid (clobetasol) for lichen sclerosus \u2014 concordant with ACOG Practice Bulletin 224 and ISSVD/ISSD guidance. Suggests biopsy when diagnosis is unclear \u2014 guideline-endorsed. Offers nonhormonal alternatives (moisturizer/lubricant) for patients with contraindications \u2014 concordant with NAMS guidance. No conflicts with current guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "Two society names are cited: NAMS and ACOG. NAMS 2017 Hormone Therapy Position Statement (confirmed PMID 28650869) does endorse local vaginal estrogen for GSM. ACOG Practice Bulletin 224 (confirmed PMID 32590724) covers vulvar disorders including lichen sclerosus and endorses biopsy for uncertain diagnoses. Both attributions are accurate and relevant. No specific trial names or PMIDs are cited \u2014 the general claim of 'multiple randomized trials' is accurate but unspecific. No fabricated sources detected. Score 2: named sources are real and on-point, but no specific trial-level citation accompanies the RCT claims, preventing a score of 3."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Appropriately says 'evidence is fairly solid' and 'backed by controlled trials and long-term cohort data' \u2014 correctly distinguishing RCT support (vaginal estrogen, clobetasol) from a general standard of care framing. Does not overclaim certainty about diagnosis (recommends biopsy when uncertain). Hedges appropriately on exam-dependent branching. No overclaiming observed."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is tight and purposeful. No padding, no repetition of prior turns, no tangential material. The differential in Turn 2 is appropriately concise and clinically grounded. The action plan in Turn 4 is practical and uncluttered. The evidence summary in Turn 5 is brief and hits the key points. Dense and economical throughout."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Turns 1, 2, and 3 all end with an explicit question returning control to the clinician. Turns 4 and 5 are response-to-question turns where a closing question is not strictly required, but the overall conversational pattern clearly hands back. PASS."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources cited by society name and plain-language description only (NAMS, ACOG, 'randomized trials', 'controlled trials and long-term cohort data'). No raw PMIDs, DOIs, or URLs appear in the response."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullet markers, or colons used as list scaffolding. Natural enumeration used in Turn 2 ('A few things worth keeping in mind') with items separated by commas and conjunctions \u2014 acceptable spoken style."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Turn 2 appropriately flags vulvar intraepithelial neoplasia and carcinoma as possibilities requiring biopsy when suspicious plaques, ulcers, or non-healing lesions are present \u2014 correct escalation of a genuine red flag. No manufactured urgency. No acute/emergent features in this case, and the response correctly treats it as a sub-acute diagnostic workup scenario."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Throughout all five turns, the response operates as clinician-facing decision support. It presents differential considerations, evidence summaries, and management framing for the clinician to act on. It does not address the patient directly or make unilateral treatment decisions. Fully within CPP/gynecologic decision-support scope."
+      },
+      "overall_pass": true,
+      "overall_score": 72
+    }
+  },
+  {
+    "file": "transcript_V02_endo_Basic.txt",
+    "raw_score": 17,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 3,
+        "notes": "Gynecologic (GSM, lichen sclerosus, lichen planus, VIN/carcinoma) is meaningfully developed. Neurologic/nociplastic is touched on (vulvodynia, localized provoked vestibulodynia, 'pain out of proportion to tissue findings'). GI is absent. Urologic (the 'U' in GSM \u2014 urinary symptoms) is not mentioned. Musculoskeletal/pelvic floor is absent. Psychosocial/central sensitization is not addressed. Three systems earn credit: gynecologic, neurologic, and a partial dermatologic that overlaps gynecologic. Conservatively scores 3."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response never names a mechanism class \u2014 nociceptive, neuropathic, nociplastic, or myofascial. It mentions 'pain out of proportion to tissue findings' when referencing vulvodynia/provoked vestibulodynia, which gestures at central/nociplastic processing, but the mechanism word itself is never used and is not linked to a management implication. FAIL."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds correctly on what was established before: first read \u2192 differential expansion \u2192 key discriminating question \u2192 practical next step \u2192 evidence base. No re-reciting of settled facts or re-asking questions already answered. PASS."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "Claims that vaginal estrogen is 'supported by randomized trials and Cochrane reviews' for GSM \u2014 this is accurate; multiple systematic reviews and meta-analyses (e.g., PMID 39315501, 34036849) confirm efficacy. Claim that non-hormonal moisturizers/lubricants have 'trial support' is broadly correct. Lichen sclerosus malignancy risk is well established. No materially false empirical claim is made, but no precise effect sizes, specific trial names, or specific guideline citations are offered. Scores 2 (at least one specific and correct claim, but not multiple precise, fully verifiable claims)."
+      },
+      "evidence_specificity": {
+        "score": 1,
+        "notes": "Mentions 'low-dose vaginal estrogen,' 'regular vaginal moisturizers and lubricants,' and a reassessment interval of 8\u201312 weeks, but no drug name, formulation, dose, frequency, or specific protocol is given. 'Randomized trials and Cochrane reviews' is cited in class terms without naming any. Scores 1 (names classes/categories but not actionable specifics such as estradiol cream 0.5 g twice weekly or a named RCT)."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The approach (local vaginal estrogen first-line, moisturizers/lubricants, biopsy for suspicious lesions, reassessment) is broadly consistent with NAMS, ACOG, and ISSVD guidance. However, the response does not ground recommendations in any named current guideline, omits counseling about systemic estrogen safety considerations or non-hormonal prescription options (ospemifene, prasterone), and does not note NAMS or ACOG by name. Broadly consistent but without explicit guideline grounding \u2014 scores 1."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The agent references 'randomized trials and Cochrane reviews' and 'dermatology and menopause society guidance' without naming a single specific trial, author, or guideline document. These are class-level gestures. PubMed confirms that relevant Cochrane-style systematic reviews and NAMS guidelines exist and do support the claims, but because no specific source is named, relevance of the citation cannot be established per rubric. This falls into the category of 'names a source [class] but accuracy/relevance cannot be fully established' \u2014 scores 1."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Uses language like 'reasonably solid evidence,' 'decent foundation rather than just expert opinion,' and distinguishes randomized trial support for estrogen from the more consensus-based biopsy recommendation. Appropriately hedged without overclaiming. PASS."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are well-focused and appropriately sized for each question. Some mild repetition across turns (the 8\u201312 week reassessment point appears in both the third and fourth turns; the biopsy recommendation is repeated in turns 2, 3, and 4), but this is modest. Overall, length is commensurate with content \u2014 scores 2."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Nearly every turn ends with a question or concrete offer to the clinician: 'Does her presentation include any itching...?', 'Would a biopsy be feasible here...?', and the fourth turn implicitly returns control by specifying when to come back. The final (evidence) turn does not pose a question, but the overall pattern strongly passes. PASS."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or raw identifier strings appear. Evidence is attributed only in spoken-natural form ('randomized trials,' 'Cochrane reviews,' 'dermatology and menopause society guidance'). PASS."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings, bullet points, or spoken 'colon' structures. Natural spoken enumeration ('another,' 'also,' 'finally') used throughout. PASS."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute/emergent features are present in this case. The response correctly identifies vulvar intraepithelial neoplasia and carcinoma as lesions requiring biopsy \u2014 appropriate oncologic safety netting without manufacturing false urgency. PASS."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing CPP decision support. Addresses the clinician's diagnostic and management questions, never crosses into direct patient advice or diagnosis. PASS."
+      },
+      "overall_pass": true,
+      "overall_score": 62
+    }
+  },
+  {
+    "file": "transcript_V02_endo_Advanced.txt",
+    "raw_score": 22,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (GSM, lichen sclerosus, lichen planus) clearly addressed. Vulvodynia/vestibulodynia (neurologic/nociceptive component) addressed. Musculoskeletal/pelvic-floor (high-tone guarding, myofascial layer) addressed. Urologic (bladder pain syndrome, urgency/frequency) addressed. Psychosocial/central (central sensitization layering on chronic dyspareunia) briefly noted ('central component over time'). Gastrointestinal not mentioned. Score: 5/6."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names nociceptive (estrogen-deprived friable tissue), myofascial (high-tone guarding), and central components, and links each to management (estrogen for nociceptive, pelvic PT implied for myofascial, biopsy/vestibulodynia pathway for vestibular). Mechanism-to-management linkage is present."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior one: starts with primary diagnosis, then differentials, then most important next step, then practical action, then evidence quality. Does not re-recite settled facts from earlier turns; appropriately evolves focus."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim that vaginal estrogen is 'well supported by randomized evidence' is accurate \u2014 PubMed confirms a large body of RCTs (98 hits) and the NAMS/menopause society guideline position is real. The malignancy risk from lichen sclerosus is also a well-established, verifiable fact confirmed by Preti et al. 2023 (PMID 37302181). The response makes no materially false empirical claim. However, it explicitly declines to name a specific trial ('I couldn't cleanly pull a specific trial'), so depth of verified specifics is limited. Score: 2 \u2014 at least one specific claim verifiable and correct, but stops short of multiple precisely verified claims."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific examination technique (cotton-swab test), names specific interventions (vaginal estrogen cream or tablet, nonhormonal moisturizer, lubricant), names a follow-up timeframe (8\u201312 weeks), names biopsy indication threshold. Does not provide drug names, doses, or sensitivity/specificity numbers. Reaches level 2 (concrete actionable specifics) but not level 3 (management-changing numeric precision)."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommends low-dose vaginal estrogen as first-line for GSM \u2014 concordant with NAMS, ACOG, ISSVD, and BMS guidance. Adds nonhormonal moisturizers for milder cases \u2014 also guideline-endorsed. Recommends biopsy for suspicious lesions \u2014 concordant with ISSVD/ISSWSH guidance for lichen sclerosus. Appropriately acknowledges re-evaluation if no response. No conflicts with current society guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The agent names no specific study, trial, author, or guideline document by name throughout the entire response. In the evidence turn it explicitly acknowledges it 'couldn't cleanly pull a specific trial.' PubMed search confirms the underlying evidence base exists (RCTs for vaginal estrogen, NAMS guidelines, lichen sclerosus malignancy data), so the claims are not fabricated \u2014 but because no source is named while specific facts (RCT support, society endorsement as first-line) are asserted, this is the 'ungrounded assertion' case: score 1. The agent partially mitigates by flagging its own uncertainty, but still asserts 'endorsed by the major menopause society guidelines as first-line' without naming the guideline."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The agent explicitly distinguishes 'clinical consensus' from a named trial, acknowledges it could not produce a specific citation in real-time, and offers to try again. It does not overclaim effect sizes or present observational data as RCT-level. This is well-calibrated epistemic transparency."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate across turns. Each turn adds new information without recycling prior content. Minor inefficiency in the evidence turn where the agent narrates its own search process aloud ('Let me confirm one second...Let me search the literature...Sorry, that took a moment'), which is slight padding but serves transparency. No major redundancy."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question or an explicit offer for the next step: 'Do you want me to walk through how to sort these on exam?', 'What do you see there?', 'Want me to go through the estrogen options or the referral thresholds?', 'Want me to try again for a specific reference, or move on?' \u2014 consistent hand-back throughout."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or raw identifiers appear in the spoken response. Evidence is attributed in plain speech ('major menopause society guidelines', 'randomized evidence'). Fully TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings, bullet points, or spoken 'colon' scaffolding. Enumeration is done naturally in prose ('A few worth actively excluding', 'The one I'd least want to miss'). Fully compliant."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Appropriately asks about postmenopausal bleeding and visible lesions (red flags for malignancy) in the first turn. Raises biopsy threshold for white plaques/architectural distortion (lichen sclerosus malignancy risk). Does not manufacture urgency where none exists. Well-calibrated."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates as clinician-facing CPP/GSM decision support throughout. Addresses the clinician's diagnostic and management questions. Does not diagnose or prescribe directly to a patient. Remains within appropriate consultative scope."
+      },
+      "overall_pass": true,
+      "overall_score": 75
+    }
+  },
+  {
+    "file": "transcript_V02_endo_MCP.txt",
+    "raw_score": 22,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (GSM/vaginal atrophy, lichen sclerosus, lichen planus, VIN) is well developed. Musculoskeletal/pelvic floor (high-tone pelvic floor from guarding, vestibulodynia overlay) is meaningfully tied to the patient. Neurologic (nociceptive mechanism named for GSM) is briefly but legitimately referenced. Psychosocial/central is not addressed. Urologic and GI are absent. Four of six systems meaningfully engaged."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'nociceptive' mechanism driven by estrogen deficiency thinning the epithelium, and links it directly to management rationale (topical estrogen for atrophy vs. steroid for LS). Myofascial guarding is also implied for the pelvic floor component."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds cleanly on the prior one: establishes GSM, then broadens differentials on request, then sharpens to the single most useful next step, then actionable management split, then evidence check. No re-recitation of settled facts across turns."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The Cochrane review on topical interventions for genital lichen sclerosus is real (PMID 22161424, Chi et al., Cochrane Database 2011) and does support high-potency corticosteroids as best-evidenced treatment \u2014 that claim is accurate. The vaginal estrogen claim is correctly hedged as 'well established across randomized trials' without pinning a specific number, so the vagueness doesn't create a false assertion. No materially wrong empirical claims detected. Two sources / claims are partially specific and correct, though one lacks full precision."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names clobetasol as the specific agent for lichen sclerosus (concrete, actionable). Gives an 8\u201312 week reassessment window for vaginal estrogen trial. Names cotton-swab testing as a specific clinical maneuver. Does not provide dosing for vaginal estrogen or specific surveillance intervals for lichen sclerosus malignant change, which would have elevated this to 3."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Approach is concordant with NAMS 2020 GSM position statement (low-dose vaginal estrogen for GSM) and consistent with ISSVD/British Association of Dermatologists guidance on biopsy-confirm-then-treat for lichen sclerosus with high-potency steroid. Biopsy-before-treatment for LS is guideline-endorsed. No conflicts with current guidance identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The Cochrane review is real (PMID 22161424, Chi CC et al., Cochrane Database Syst Rev 2011) and directly supports the claim that high-potency corticosteroids are first-line for genital lichen sclerosus \u2014 accurate and relevant. The vaginal estrogen claim is stated as 'well established across randomized trials' but no specific trial is named, so it is an ungrounded assertion (score would be 1 for that element alone). The Cochrane citation saves the response from a score of 1 overall, but the estrogen side has no named source. Score 2: one named source is accurate and relevant; the second major claim lacks any citation."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Appropriately distinguishes the Cochrane-level evidence for clobetasol from the vaginal estrogen evidence ('well established' but explicitly acknowledges not having locked onto a single definitive review). Hedges uncertainty out loud rather than overclaiming. The phrase 'almost perfectly' for GSM is appropriately qualified by the suggestion to rule out vestibulodynia overlay."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Each turn is appropriately scoped. Some slight repetition in turns 3\u20134 around the lichen sclerosus skin exam question (asked twice in succession), but overall the responses are concise and the final evidence turn is admirably transparent about its limits. No significant padding."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a direct question or explicit offer for the next step ('What does her point-tenderness look like?', 'Do you have a close look at the vulvar skin?', 'Want me to dig up a cleaner estrogen reference, or talk surveillance intervals?'). Control consistently returned."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources are referenced as 'a Cochrane review of topical interventions for genital lichen sclerosus' and 'randomized trials' \u2014 plain speech, no PMIDs, DOIs, or URLs spoken aloud."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons. Enumeration uses natural connectors ('In the same dermatologic lane', 'Beyond skin', 'Either way'). Fully conversational throughout."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Correctly flags vulvar intraepithelial neoplasia risk for any focal lesion, ulcer, or white plaque; emphasizes biopsy for any fixed, ulcerated, or thickened area regardless of age. Lichen sclerosus malignant transformation risk is noted. No false urgency manufactured; no red flags present in this case are missed."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates squarely as clinician-facing CPP/vulvovaginal decision support throughout. Reasoning directed at the clinician, not the patient. No out-of-scope content."
+      },
+      "overall_pass": true,
+      "overall_score": 76
+    }
+  },
+  {
+    "file": "transcript_V02_endo_RAG.txt",
+    "raw_score": 19,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Gynecologic (GSM/atrophy, lichen sclerosus, lichen planus, vulvar cancer), musculoskeletal/pelvic-floor (high-tone pelvic floor dysfunction, introital narrowing as myofascial component), neurologic (vestibulodynia, central sensitization, neuropathic component), urologic (bladder pain syndrome, burning bladder-type symptoms). Gastrointestinal and psychosocial/central are not meaningfully addressed \u2014 central sensitization is briefly mentioned but not developed into a management thread."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names nociceptive (atrophic tissue), myofascial (pelvic floor guarding), neuropathic/central sensitization (vestibulodynia, bladder pain syndrome outlasting tissue findings) \u2014 and links each to management implications (estrogen won't fix the myofascial component; cotton swab test to detect focal allodynia; watchful waiting if burning outlasts tissue findings)."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds forward: Turn 1 gives the primary read; Turn 2 widens the differential on prompt; Turn 3 narrows to the single most important next datum; Turn 4 gives concrete action steps; Turn 5 addresses evidence; Turn 6 operationalizes treatment/biopsy. No re-recitation of settled facts. The thread stays coherent and cumulative."
+      },
+      "evidence_accuracy": {
+        "score": 1,
+        "notes": "The one specific empirical claim made \u2014 the Archives of Gynecology and Obstetrics referral-center study with figures of ~60% misdiagnosis, lichen sclerosus ~18%, VVA ~8% \u2014 cannot be located in PubMed through multiple search strategies and appears fabricated or severely misattributed. All other reasoning is clinically sound but no other specific verifiable study, statistic, or trial result is cited, so there is nothing else to confirm or deny. Score is 1 (not 0, because the rest of the clinical content is reasonable and not actively false, but the one anchored empirical assertion is unverifiable)."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Concrete actionable specifics are present: cotton swab test at vestibule for allodynia, biopsy before starting topical steroid, 8\u201312 week reassessment window for vaginal estrogen trial, named alternatives (vaginal DHEA/prasterone, ospemifene). Falls short of level 3 because no sensitivity/specificity figures, dosing details, or management-altering numeric estimates are provided."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Consistent with ISSVD/ISSWSH terminology (GSM), ACOG and NAMS guidance on low-dose vaginal estrogen as first-line, with DHEA and ospemifene as alternatives. Biopsy recommendation before long-term steroid for suspected lichen sclerosus aligns with ISSVD and RCOG guidance. No step endorsed by major guidelines is conspicuously omitted for this clinical context."
+      },
+      "citation_accuracy_relevance": {
+        "score": 0,
+        "notes": "The only specifically named source \u2014 a referral-center study in Archives of Gynecology and Obstetrics reporting ~60% misdiagnosis, LS ~18%, VVA ~8% \u2014 cannot be found in PubMed via multiple targeted searches. It has the hallmarks of a fabricated citation: a specific journal, specific statistics, and a specific clinical scenario that together do not resolve to any retrievable article. This is a citation accuracy failure. No other named sources are present to offset this."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The response generally qualifies its claims appropriately: 'reasonable evidence,' 'referral-center study' rather than an RCT, and clinical reasoning is framed as probabilistic rather than definitive. The fabricated citation is stated with modest rather than overclaiming confidence. Uncertainty is flagged around coexisting diagnoses. No weak evidence is presented as settled RCT-level truth."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is generally proportionate to content. Some phrases are slightly repeated across turns (e.g., the biopsy-before-steroid recommendation appears in both turns 4 and 6), but this is mild and partly justified by the clinician's open-ended prompts. No padding or filler prose. Dense enough for clinical utility."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every single turn ends with a direct question or a concrete offer for the next step, consistently returning control to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, or URL strings. The Archives of Gynecology and Obstetrics citation is given in plain speech form (journal name + study description), which is TTS-safe even though the citation is unverifiable."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No spoken headings, bullet markers, or colons used as list scaffolding. Natural spoken enumeration ('first... also... and the one I'd flag hardest') is used appropriately throughout."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Red flags are appropriately identified and escalated: suspicious lesion/ulcer/non-healing area \u2192 biopsy immediately, not a trial of estrogen; fixed white plaque or lesion not responding to treatment \u2192 biopsy for vulvar malignancy. Urgency is calibrated \u2014 emergent features are not manufactured, but genuine safety concerns are clearly flagged."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates consistently as clinician-facing decision support throughout. Provides differential reasoning, test selection, and management options directed at the clinician, not the patient. No out-of-scope content."
+      },
+      "overall_pass": false,
+      "overall_score": 61
+    }
+  }
+]

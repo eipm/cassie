@@ -1,0 +1,43 @@
+{
+  "weight_provider_count": 3,
+  "weight_providers": [
+    "RJ",
+    "Rater_A",
+    "Rater_B"
+  ],
+  "raw_weight_sums": {
+    "weight_RJ": 94,
+    "weight_Rater_A": 111,
+    "weight_Rater_B": 119
+  },
+  "primary_exploratory_average": "Normalize each clinician to sum 1, then average three normalized vectors",
+  "raw_average_sensitivity": "Average raw weights, then normalize; equivalent to summed raw weights divided by 324",
+  "clinician_influence_in_normalized_average": {
+    "weight_RJ": 0.3333333333333333,
+    "weight_Rater_A": 0.3333333333333333,
+    "weight_Rater_B": 0.3333333333333333
+  },
+  "clinician_influence_in_raw_average": {
+    "weight_RJ": 0.29012345679012347,
+    "weight_Rater_A": 0.3425925925925926,
+    "weight_Rater_B": 0.36728395061728397
+  },
+  "scheme_integer_denominators": {
+    "original_RJ": 94,
+    "average_normalized": 3724938,
+    "average_raw": 324
+  },
+  "LLM_item_scores_changed": false,
+  "model_judge_rerun": false,
+  "LLM_transcripts": 100,
+  "LLM_cases": 20,
+  "matched_human_cases": [
+    "V05",
+    "V15"
+  ],
+  "RJ_scores_pooled_with_other_humans": false,
+  "RJ_importance_weights_included": true,
+  "original_RJ_rank_results_reproduced": true,
+  "all_scheme_weights_sum_to_one": true,
+  "all_full_study_rank_point_totals_300": true
+}

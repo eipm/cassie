@@ -1,0 +1,320 @@
+{
+  "file": "transcript_V18_pvdTx_RAG.txt",
+  "input_sha256": "e95a3c74818b9ac3490cd8856915c80f4a2c940e1c35d00a9010aa3af0c1675b",
+  "scored_at": "2026-11-30T09:29:56.144328-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 5,
+      "notes": "Meaningfully engaged: (1) gynecologic/vascular \u2014 pelvic congestion/ovarian vein reflux framed as the primary diagnosis; (2) musculoskeletal/pelvic floor \u2014 high-tone pelvic floor and trigger points explicitly examined and prioritized; (3) neurologic/central \u2014 central sensitization and mood/sleep flagged explicitly; (4) psychosocial \u2014 mood, sleep, and central sensitization features addressed; (5) urologic/GI \u2014 interstitial cystitis and IBS mentioned as comorbidities to screen for. Neurologic was not developed as an independent mechanism class distinct from central sensitization, so I count 5 of 6."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names myofascial mechanism (trigger points, high-tone pelvic floor) and central sensitization (nociplastic), and links both directly to management: if myofascial, go to pelvic floor PT first; if exam is clean and venous, proceed to embolization. The mechanism-to-management link is clear and repeated across turns."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn genuinely builds on the last. Turn 1 frames the diagnostic problem; Turn 2 sequences management; Turn 3 identifies the single pivotal factor (exam findings); Turn 4 specifies the next concrete steps; Turn 5 calibrates the evidence base honestly. No re-recitation of settled facts, no re-asking questions already answered."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The key claims are accurate: (1) the association between venous congestion and pelvic pain lacks a proven causal relationship and there is no agreed diagnostic definition \u2014 consistent with current guideline literature (confirmed by the 2025 French expert consensus PMID 40312243 and broader literature). (2) Pelvic floor PT carries a moderate/limited-evidence recommendation \u2014 consistent with CPP literature. (3) Carnett's test for abdominal wall pain is a real, validated clinical maneuver (PMID 27032740 confirms abdominal wall pain in CPP). No false empirical claims were detected. Score is 2 rather than 3 because the claims are few and not deeply quantified."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Concrete and actionable: names Carnett's test by name, single-digit pelvic floor exam, specific referral pathways (pelvic floor PT vs. interventional radiology for embolization), and specific screening questions for IC/IBS. Stops short of score 3 because no sensitivity/specificity numbers, no drug names or doses, and no numeric effect sizes from embolization trials that would change this patient's specific management calculus."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "Broadly consistent with current guidance: multi-modal evaluation before intervention, pelvic floor assessment, treating comorbidities in parallel, embolization as a targeted intervention after conservative failure, and caution about causality in pelvic congestion \u2014 all align with ESHRE/ACOG CPP guidance and the 2025 French interventional consensus. However, the assistant does not explicitly ground any step in a named guideline or society recommendation, and misses explicitly naming ESHRE or ACOG. Score 1 rather than 2."
+    },
+    "citation_accuracy_relevance": {
+      "score": 2,
+      "notes": "The assistant names no specific studies, authors, or trials by name, so there is nothing fabricated. It makes specific empirical claims (associational evidence, no agreed diagnostic definition, limited-evidence recommendation for PT) without citing sources. Under the rubric, when specific factual claims are asserted without a source, that is an ungrounded assertion (score 1 baseline), but the assistant in Turn 5 explicitly offers to pull specific studies and transparently flags the evidence gap \u2014 this is honest and reduces the harm of ungrounded assertion. PubMed searches confirm the claims are directionally accurate. Score 2: at least one sourced gesture (naming guidelines exist, referencing the lack of agreed definition) with accurate underlying claims, though no named source is fully pinned to a claim."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Throughout, the assistant clearly distinguishes associational from causal evidence, describes the pelvic congestion\u2013pain link as 'not settled cause and effect,' labels the PT recommendation as 'moderate, limited-evidence,' and explicitly offers that it wants to be straight about where the evidence is uneven. No overclaiming. This is well-calibrated."
+    },
+    "information_efficiency": {
+      "score": 3,
+      "notes": "Each turn is concise and dense. No padding, no restatement of prior turns, no filler. The final turn openly admits evidence gaps rather than padding with pseudo-evidence. Clinically actionable content per word is high throughout."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every single turn ends with an explicit, specific question or offer directed at the clinician: 'What did her pelvic and abdominal wall exam actually show?', 'Want me to go deeper on\u2026', 'Want to talk through the specific maneuvers\u2026', 'Want me to do that?' Control is consistently returned."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, or URLs appear anywhere. Evidence is referenced in plain speech ('the major guideline reviews conclude\u2026', 'the guidance is firmer'). Fully TTS-safe."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. Uses natural spoken transitions ('the first thing I'd do', 'and also', 'concretely'). Fully conversational."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute red flags are present in this case (chronic pain, imaging-confirmed diagnosis, no acute abdomen or vascular emergency). The assistant correctly does not manufacture urgency. Appropriate."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Throughout, the assistant operates as clinician-facing decision support, framing problems, suggesting exam maneuvers and referral pathways for the clinician to implement. Never gives direct-to-patient instructions and does not step outside the CPP decision-support role."
+    }
+  },
+  "raw_score": 23,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic congestion syndrome ovarian vein embolization chronic pelvic pain outcomes",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42205409",
+          "42176980",
+          "42142850",
+          "42119721",
+          "41631260"
+        ],
+        "total_found": "39"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy chronic pelvic pain evidence",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "43035423",
+          "42893217",
+          "42807926",
+          "42782526",
+          "42770318"
+        ],
+        "total_found": "74"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Carnett test abdominal wall pain trigger point",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "27032740",
+          "19555786"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic venous insufficiency diagnosis cause effect chronic pelvic pain guideline",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "40312243"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "interstitial cystitis irritable bowel syndrome pelvic pain comorbidity",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "40854537",
+          "40651663",
+          "32119472",
+          "40106288",
+          "39902805"
+        ],
+        "total_found": "48"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "high tone pelvic floor dysfunction myofascial trigger points chronic pelvic pain",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42281967",
+          "31144734"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42205409"
+      },
+      "output": {
+        "pmid": "42205409",
+        "title": "Chronic Pelvic Pain Attributable to Pelvic Congestion Syndrome: A Case Series.",
+        "authors": "Wu WC, Huang LW, Hsu WH",
+        "journal": "International journal of women's health",
+        "year": "2026",
+        "doi": "10.2147/IJWH.S573836"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "40312243"
+      },
+      "output": {
+        "pmid": "40312243",
+        "title": "Endovascular management of pelvic congestion syndrome: An expert consensus statement from the French Society of Cardiovascular Imaging (SFICV), Interventional Radiology Federation (FRI), College of French Radiology Teachers (CERF), and French Society of Women's Imaging (SIFEM).",
+        "authors": "Pennec VL, Douane F, Brun JL",
+        "journal": "Diagnostic and interventional imaging",
+        "year": "2025",
+        "doi": "10.1016/j.diii.2025.04.004"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "27032740"
+      },
+      "output": {
+        "pmid": "27032740",
+        "title": "Abdominal Wall Pain in Women With Chronic Pelvic Pain.",
+        "authors": "Mui J, Allaire C, Williams C",
+        "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+        "year": "2016",
+        "doi": "10.1016/j.jogc.2015.11.003"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "31144734"
+      },
+      "output": {
+        "pmid": "31144734",
+        "title": "Gynecological associated disorders and management.",
+        "authors": "Jia X, Rana N, Crouss T",
+        "journal": "International journal of urology : official journal of the Japanese Urological Association",
+        "year": "2019",
+        "doi": "10.1111/iju.13974"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "central sensitization chronic pelvic pain women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42941690",
+          "42901254",
+          "42856240",
+          "42852051",
+          "42782526"
+        ],
+        "total_found": "118"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ovarian vein embolization pelvic congestion syndrome pregnancy completed childbearing",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

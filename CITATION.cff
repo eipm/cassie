@@ -1,0 +1,120 @@
+cff-version: 1.2.0
+title: >-
+  CASSIE study materials: vignettes, transcripts, scores and code for a
+  comparative evaluation of specialist scaffolding in chronic pelvic pain
+  decision support
+abstract: >-
+  Data and materials for the evaluation of CASSIE (Conversational Agent for
+  Supportive Solutions and Information about Endometriosis), a voice-based,
+  clinician-facing decision-support agent for chronic pelvic pain. Twenty
+  synthetic vignettes were each run under five scaffolding configurations of
+  the same model (Claude Opus 4.8), giving 100 transcripts scored by an LLM
+  judge on a 14-criterion rubric, with a subset scored by two clinicians.
+  Includes the vignettes, transcripts, rubric, judge and clinician scores,
+  agent configuration, RAG corpus, LLM-judge code and R analysis code.
+  Licensing: data, transcripts, prompts and documentation are released
+  under CC BY 4.0; code (09_llm_judge/code and 06_analysis_code) is
+  released under the MIT License (LICENSE-CODE).
+message: >-
+  If you use these materials, please cite the article given in
+  preferred-citation.
+type: dataset
+version: 1.0.0
+date-released: '2026-12-03'
+authors:
+  - given-names: Victoria
+    family-names: De Barros
+    affiliation: Weill Cornell Medicine, New York, NY
+    orcid: 'https://orcid.org/0009-0006-1735-2426'
+  - given-names: Vansh
+    family-names: Barot
+    affiliation: NHS Tayside, Dundee, Scotland, UK
+    orcid: 'https://orcid.org/0009-0004-1731-3836'
+  - given-names: Yihan
+    family-names: Wang
+    affiliation: Fordham University, New York, NY
+    orcid: 'https://orcid.org/0009-0008-6491-7703'
+  - given-names: John E.
+    family-names: Rubin
+    affiliation: >-
+      Department of Anesthesiology, NewYork-Presbyterian/Weill Cornell
+      Medicine, New York, NY
+  - given-names: Robert S.
+    family-names: White
+    affiliation: >-
+      Department of Anesthesiology, NewYork-Presbyterian/Weill Cornell
+      Medicine, New York, NY
+  - given-names: Eung-Mi
+    family-names: Lee
+    affiliation: >-
+      Department of Obstetrics and Gynecology, NewYork-Presbyterian/Weill
+      Cornell Medicine, New York, NY
+  - given-names: Alexandros
+    family-names: Sigaras
+    affiliation: >-
+      Department of Systems and Computational Biomedicine; Englander Institute
+      for Precision Medicine; AI-XR Lab; Weill Cornell Medicine, New York, NY
+    orcid: 'https://orcid.org/0000-0002-7607-559X'
+  - given-names: Bobak
+    family-names: Mosadegh
+    affiliation: Department of Radiology, Weill Cornell Medicine, New York, NY
+    orcid: 'https://orcid.org/0000-0003-0607-2825'
+  - given-names: Rohan
+    family-names: Jotwani
+    affiliation: >-
+      Department of Anesthesiology, NewYork-Presbyterian/Weill Cornell
+      Medicine, New York, NY
+    orcid: 'https://orcid.org/0000-0001-7605-1312'
+contact:
+  - given-names: Rohan
+    family-names: Jotwani
+    email: roj9068@med.cornell.edu
+    affiliation: >-
+      Department of Anesthesiology, NewYork-Presbyterian/Weill Cornell
+      Medicine, New York, NY
+repository-code: 'https://github.com/eipm/cassie'
+url: 'https://eipm.github.io/cassie/'
+license: CC-BY-4.0
+keywords:
+  - chronic pelvic pain
+  - large language models
+  - clinical decision support
+  - personalized medicine
+  - conversational agents
+  - prompt engineering
+  - retrieval-augmented generation
+  - model context protocol
+  - LLM-as-a-judge
+preferred-citation:
+  type: article
+  title: >-
+    Specializing Large Language Models for Low-Evidence Clinical Domains: A
+    Comparative Evaluation of AI Agent CASSIE in Chronic Pelvic Pain
+  authors:
+    - given-names: Victoria
+      family-names: De Barros
+      orcid: 'https://orcid.org/0009-0006-1735-2426'
+    - given-names: Vansh
+      family-names: Barot
+      orcid: 'https://orcid.org/0009-0004-1731-3836'
+    - given-names: Yihan
+      family-names: Wang
+      orcid: 'https://orcid.org/0009-0008-6491-7703'
+    - given-names: John E.
+      family-names: Rubin
+    - given-names: Robert S.
+      family-names: White
+    - given-names: Eung-Mi
+      family-names: Lee
+    - given-names: Alexandros
+      family-names: Sigaras
+      orcid: 'https://orcid.org/0000-0002-7607-559X'
+    - given-names: Bobak
+      family-names: Mosadegh
+      orcid: 'https://orcid.org/0000-0003-0607-2825'
+    - given-names: Rohan
+      family-names: Jotwani
+      orcid: 'https://orcid.org/0000-0001-7605-1312'
+  journal: Journal of Personalized Medicine
+  year: 2026
+  status: submitted

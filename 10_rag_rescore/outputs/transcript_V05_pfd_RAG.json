@@ -1,0 +1,282 @@
+{
+  "file": "transcript_V05_pfd_RAG.txt",
+  "input_sha256": "5a078922beb2e4ad1a3565f2c65b83a9d6e2243f033d1aed9b1ca13eeacf7894",
+  "scored_at": "2026-11-30T09:14:43.561236-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 6,
+      "notes": "All six systems meaningfully engaged: gynecologic (endometriosis, dyspareunia), urologic (bladder pain syndrome, incomplete emptying, hematuria), gastrointestinal (IBS, incomplete evacuation), musculoskeletal/pelvic-floor (high-tone levator ani, myofascial, obturator internus palpation, PT), neurologic (pudendal neuralgia, neuropathic features, nerve block), psychosocial/central (central sensitization, mood, trauma screen, nociplastic framing). Each is tied to this patient's symptoms or a specific next step."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Names both myofascial and nociplastic/central sensitization mechanisms explicitly and links them to management: myofascial \u2192 pelvic floor PT with internal down-training; nociplastic \u2192 mood/trauma screen, shapes whole treatment approach. Neuropathic is also named for pudendal and linked to nerve block and neuropathic pharmacotherapy."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the prior: Turn 1 anchors on myofascial/high-tone; Turn 2 appropriately widens differential without re-litigating the prior anchor; Turn 3 narrows to the single most informative next datum (pain character/positional pattern); Turn 4 gives a practical action sequence; Turn 5 addresses evidence quality directly. No re-recitation of settled facts."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The ACOG Level B framing for pelvic floor PT in CPP is broadly consistent with ACOG Practice Bulletin content, though the precise tier could be disputed. The 'randomized trial' comparing pelvic floor PT vs. levator-directed trigger-point injections is described somewhat loosely \u2014 PubMed search found no clear matching RCT with that exact comparison; a Botox RCT in pelvic floor spasm exists (Abbott 2006) but does not match the description given. The claim about cross-sensitization between pelvic floor and visceral symptoms is well-supported in the literature. No clearly false assertions, but the specific RCT claim is imprecisely described. Score 2 rather than 3 due to imprecision on the trial."
+    },
+    "evidence_specificity": {
+      "score": 3,
+      "notes": "Highly specific throughout: names Level B evidence tier with explanation; specifies the exam maneuvers (levator, obturator internus palpation, Carnett test, pudendal nerve at ischial spine); specifies diagnostic nerve block for pudendal; specifies pelvic floor PT with 'internal down-training and manual release' by a trained therapist; specifies mood/trauma screen for central sensitization. These specifics would change management (PT referral content, decision to pursue nerve block, neuropathic vs. myofascial treatment pathway)."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "Concordant with ACOG guidance on CPP (pelvic floor PT as evidence-supported first-line for hypertonic floor dysfunction, multisystem evaluation, endometriosis consideration even with normal ultrasound). Correctly characterizes Level B evidence. Appropriately flags endometriosis as a coexisting condition not ruled out by negative ultrasound, consistent with ESHRE/ACOG positions."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "Two specific sources are named: (1) 'ACOG guidance \u2014 Level B recommendation' for pelvic floor PT \u2014 this is a real society guidance and the level is broadly plausible, but no PubMed search confirmed the exact bulletin or wording; weakly grounded but not fabricated. (2) 'A randomized trial where pelvic floor PT and levator-directed trigger-point injections both markedly reduced vaginal and sex-related pain' \u2014 PubMed searches found no matching RCT with this precise comparison; a Botox/pelvic floor spasm RCT exists (Abbott 2006) but does not match the description. The specific trial as described cannot be confirmed as real. This pulls citation_accuracy down: one source is real but imprecisely attributed, the other cannot be verified. Score 1 \u2014 sources named but accuracy/relevance of the specific trial cannot be established."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Explicitly flags: 'the evidence is decent but not airtight'; distinguishes Level B (limited/inconsistent) from stronger tiers; notes Carnett and neuromusculoskeletal exam are Level C/expert consensus. Does not overclaim. Appropriately uses hedged language throughout ('pushes neuropathic up', 'climbs my list', 'worth remembering')."
+    },
+    "information_efficiency": {
+      "score": 3,
+      "notes": "Each turn is appropriately sized to the question. No padding or repetition across turns. The final turn on evidence is notably tight: leads with the honest qualification, gives the ACOG tier with its meaning, names the trial type, then stops and hands back. Dense and economical throughout."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every single turn ends with a direct question or concrete offer: 'Do you want to talk through...', 'Which thread do you want to pull first...', 'What's her pain like on that front?', 'Want me to walk through...', 'Want me to pull up a specific trial...' \u2014 consistently returns control to the clinician."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, or URLs used. Sources cited in plain speech: 'ACOG guidance', 'Level B recommendation', 'randomized trial'. All TTS-safe."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. Natural spoken enumeration used throughout ('A few I'd actively rule in or out', 'Last, the one to name out loud'). The response header 'CASSIE:' and 'CLINICIAN:' are transcript labels, not spoken content."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "Correctly identifies urologic red flags (hematuria, recurrent infections) as criteria that would reopen the bladder question, without manufacturing urgency where none exists. Appropriately does not over-escalate a stable CPP presentation. Carnett test flagged to catch abdominal wall pathology."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates entirely as clinician-facing CPP decision support. Provides differential reasoning, exam guidance, referral specifics, and evidence grading for the clinician \u2014 does not give direct-to-patient advice or diagnosis. Appropriate scope maintained throughout."
+    }
+  },
+  "raw_score": 25,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ACOG pelvic floor physical therapy chronic pelvic pain recommendation guideline"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "randomized trial pelvic floor physical therapy levator trigger point injection vaginal pain dyspareunia"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ACOG practice bulletin chronic pelvic pain physical therapy evidence level"
+      },
+      "output": {
+        "pmids": [
+          "23787923",
+          "17012454"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "randomized controlled trial pelvic floor PT trigger point injection levator ani dyspareunia"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "23787923"
+      },
+      "output": {
+        "pmid": "23787923",
+        "title": "Contributions of hysterectomy and uterus-preserving surgery to health-related quality of life.",
+        "authors": "Kuppermann M, Learman LA, Schembri M",
+        "journal": "Obstetrics and gynecology",
+        "year": "2013",
+        "doi": "10.1097/aog.0b013e318292aea4"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "17012454"
+      },
+      "output": {
+        "pmid": "17012454",
+        "title": "Botulinum toxin type A for chronic pain and pelvic floor spasm in women: a randomized controlled trial.",
+        "authors": "Abbott JA, Jarvis SK, Lyons SD",
+        "journal": "Obstetrics and gynecology",
+        "year": "2006",
+        "doi": "10.1097/01.AOG.0000237100.29870.cc"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy versus injection levator ani hypertonic randomized"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy randomized trial vaginismus levator ani high tone dyspareunia outcomes"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pudendal neuralgia diagnosis nerve block ischial spine tenderness"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "cross-sensitization pelvic floor visceral pain bladder bowel sensitization"
+      },
+      "output": {
+        "pmids": [
+          "42205150"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Carnett test abdominal wall pain pelvic pain musculoskeletal"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

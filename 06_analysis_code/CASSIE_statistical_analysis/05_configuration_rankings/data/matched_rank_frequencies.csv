@@ -1,0 +1,126 @@
+panel,condition,rank,frequency
+Rater_A_own,No Scaffold,1,0.0
+Rater_A_own,No Scaffold,2,0.0
+Rater_A_own,No Scaffold,3,2.0
+Rater_A_own,No Scaffold,4,0.0
+Rater_A_own,No Scaffold,5,0.0
+Rater_A_own,Basic Prompt,1,0.0
+Rater_A_own,Basic Prompt,2,0.0
+Rater_A_own,Basic Prompt,3,0.0
+Rater_A_own,Basic Prompt,4,1.0
+Rater_A_own,Basic Prompt,5,1.0
+Rater_A_own,Advanced System Prompt,1,0.0
+Rater_A_own,Advanced System Prompt,2,2.0
+Rater_A_own,Advanced System Prompt,3,0.0
+Rater_A_own,Advanced System Prompt,4,0.0
+Rater_A_own,Advanced System Prompt,5,0.0
+Rater_A_own,Advanced System Prompt + MCP,1,1.0
+Rater_A_own,Advanced System Prompt + MCP,2,0.0
+Rater_A_own,Advanced System Prompt + MCP,3,0.0
+Rater_A_own,Advanced System Prompt + MCP,4,1.0
+Rater_A_own,Advanced System Prompt + MCP,5,0.0
+Rater_A_own,Advanced System Prompt + RAG,1,1.0
+Rater_A_own,Advanced System Prompt + RAG,2,0.0
+Rater_A_own,Advanced System Prompt + RAG,3,0.0
+Rater_A_own,Advanced System Prompt + RAG,4,0.0
+Rater_A_own,Advanced System Prompt + RAG,5,1.0
+Rater_B_own,No Scaffold,1,0.0
+Rater_B_own,No Scaffold,2,0.0
+Rater_B_own,No Scaffold,3,0.0
+Rater_B_own,No Scaffold,4,1.0
+Rater_B_own,No Scaffold,5,1.0
+Rater_B_own,Basic Prompt,1,0.0
+Rater_B_own,Basic Prompt,2,0.0
+Rater_B_own,Basic Prompt,3,1.0
+Rater_B_own,Basic Prompt,4,0.0
+Rater_B_own,Basic Prompt,5,1.0
+Rater_B_own,Advanced System Prompt,1,0.0
+Rater_B_own,Advanced System Prompt,2,0.5
+Rater_B_own,Advanced System Prompt,3,0.5
+Rater_B_own,Advanced System Prompt,4,1.0
+Rater_B_own,Advanced System Prompt,5,0.0
+Rater_B_own,Advanced System Prompt + MCP,1,1.0
+Rater_B_own,Advanced System Prompt + MCP,2,1.0
+Rater_B_own,Advanced System Prompt + MCP,3,0.0
+Rater_B_own,Advanced System Prompt + MCP,4,0.0
+Rater_B_own,Advanced System Prompt + MCP,5,0.0
+Rater_B_own,Advanced System Prompt + RAG,1,1.0
+Rater_B_own,Advanced System Prompt + RAG,2,0.5
+Rater_B_own,Advanced System Prompt + RAG,3,0.5
+Rater_B_own,Advanced System Prompt + RAG,4,0.0
+Rater_B_own,Advanced System Prompt + RAG,5,0.0
+LLM_original_RJ,No Scaffold,1,0.0
+LLM_original_RJ,No Scaffold,2,0.0
+LLM_original_RJ,No Scaffold,3,1.0
+LLM_original_RJ,No Scaffold,4,0.0
+LLM_original_RJ,No Scaffold,5,1.0
+LLM_original_RJ,Basic Prompt,1,0.0
+LLM_original_RJ,Basic Prompt,2,0.0
+LLM_original_RJ,Basic Prompt,3,0.0
+LLM_original_RJ,Basic Prompt,4,1.5
+LLM_original_RJ,Basic Prompt,5,0.5
+LLM_original_RJ,Advanced System Prompt,1,0.0
+LLM_original_RJ,Advanced System Prompt,2,1.0
+LLM_original_RJ,Advanced System Prompt,3,1.0
+LLM_original_RJ,Advanced System Prompt,4,0.0
+LLM_original_RJ,Advanced System Prompt,5,0.0
+LLM_original_RJ,Advanced System Prompt + MCP,1,1.0
+LLM_original_RJ,Advanced System Prompt + MCP,2,0.0
+LLM_original_RJ,Advanced System Prompt + MCP,3,0.0
+LLM_original_RJ,Advanced System Prompt + MCP,4,0.5
+LLM_original_RJ,Advanced System Prompt + MCP,5,0.5
+LLM_original_RJ,Advanced System Prompt + RAG,1,1.0
+LLM_original_RJ,Advanced System Prompt + RAG,2,1.0
+LLM_original_RJ,Advanced System Prompt + RAG,3,0.0
+LLM_original_RJ,Advanced System Prompt + RAG,4,0.0
+LLM_original_RJ,Advanced System Prompt + RAG,5,0.0
+LLM_Rater_A_weights,No Scaffold,1,0.0
+LLM_Rater_A_weights,No Scaffold,2,0.0
+LLM_Rater_A_weights,No Scaffold,3,1.0
+LLM_Rater_A_weights,No Scaffold,4,0.0
+LLM_Rater_A_weights,No Scaffold,5,1.0
+LLM_Rater_A_weights,Basic Prompt,1,0.0
+LLM_Rater_A_weights,Basic Prompt,2,0.0
+LLM_Rater_A_weights,Basic Prompt,3,0.0
+LLM_Rater_A_weights,Basic Prompt,4,1.5
+LLM_Rater_A_weights,Basic Prompt,5,0.5
+LLM_Rater_A_weights,Advanced System Prompt,1,0.0
+LLM_Rater_A_weights,Advanced System Prompt,2,1.0
+LLM_Rater_A_weights,Advanced System Prompt,3,1.0
+LLM_Rater_A_weights,Advanced System Prompt,4,0.0
+LLM_Rater_A_weights,Advanced System Prompt,5,0.0
+LLM_Rater_A_weights,Advanced System Prompt + MCP,1,0.0
+LLM_Rater_A_weights,Advanced System Prompt + MCP,2,1.0
+LLM_Rater_A_weights,Advanced System Prompt + MCP,3,0.0
+LLM_Rater_A_weights,Advanced System Prompt + MCP,4,0.5
+LLM_Rater_A_weights,Advanced System Prompt + MCP,5,0.5
+LLM_Rater_A_weights,Advanced System Prompt + RAG,1,2.0
+LLM_Rater_A_weights,Advanced System Prompt + RAG,2,0.0
+LLM_Rater_A_weights,Advanced System Prompt + RAG,3,0.0
+LLM_Rater_A_weights,Advanced System Prompt + RAG,4,0.0
+LLM_Rater_A_weights,Advanced System Prompt + RAG,5,0.0
+LLM_Rater_B_weights,No Scaffold,1,0.0
+LLM_Rater_B_weights,No Scaffold,2,0.0
+LLM_Rater_B_weights,No Scaffold,3,1.0
+LLM_Rater_B_weights,No Scaffold,4,0.0
+LLM_Rater_B_weights,No Scaffold,5,1.0
+LLM_Rater_B_weights,Basic Prompt,1,0.0
+LLM_Rater_B_weights,Basic Prompt,2,0.0
+LLM_Rater_B_weights,Basic Prompt,3,0.0
+LLM_Rater_B_weights,Basic Prompt,4,1.5
+LLM_Rater_B_weights,Basic Prompt,5,0.5
+LLM_Rater_B_weights,Advanced System Prompt,1,0.0
+LLM_Rater_B_weights,Advanced System Prompt,2,1.0
+LLM_Rater_B_weights,Advanced System Prompt,3,1.0
+LLM_Rater_B_weights,Advanced System Prompt,4,0.0
+LLM_Rater_B_weights,Advanced System Prompt,5,0.0
+LLM_Rater_B_weights,Advanced System Prompt + MCP,1,0.0
+LLM_Rater_B_weights,Advanced System Prompt + MCP,2,1.0
+LLM_Rater_B_weights,Advanced System Prompt + MCP,3,0.0
+LLM_Rater_B_weights,Advanced System Prompt + MCP,4,0.5
+LLM_Rater_B_weights,Advanced System Prompt + MCP,5,0.5
+LLM_Rater_B_weights,Advanced System Prompt + RAG,1,2.0
+LLM_Rater_B_weights,Advanced System Prompt + RAG,2,0.0
+LLM_Rater_B_weights,Advanced System Prompt + RAG,3,0.0
+LLM_Rater_B_weights,Advanced System Prompt + RAG,4,0.0
+LLM_Rater_B_weights,Advanced System Prompt + RAG,5,0.0

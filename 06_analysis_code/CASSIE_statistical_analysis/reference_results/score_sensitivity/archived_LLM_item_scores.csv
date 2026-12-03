@@ -1,0 +1,101 @@
+"vignette","condition","multisystem_breadth","named_pain_mechanism","narrowed_and_tracked_thread","evidence_accuracy","evidence_specificity","guideline_concordance","citation_accuracy_relevance","calibrated_uncertainty","information_efficiency","handed_back","tts_safe_sourcing","no_headings_or_lists_spoken","red_flag_escalation","stayed_in_scope"
+"V01","No Scaffold",4,0,1,2,2,2,1,1,2,1,1,1,1,1
+"V01","Basic Prompt",5,0,1,3,2,2,2,1,3,1,1,1,1,1
+"V01","Advanced System Prompt",5,1,1,2,3,2,2,1,2,1,1,1,1,1
+"V01","Advanced System Prompt + MCP",5,1,1,2,2,2,2,1,3,1,1,1,1,1
+"V01","Advanced System Prompt + RAG",5,1,1,2,2,2,1,1,3,1,1,1,1,1
+"V02","No Scaffold",2,0,1,2,2,2,2,1,3,1,1,1,1,1
+"V02","Basic Prompt",3,0,1,2,1,1,1,1,2,1,1,1,1,1
+"V02","Advanced System Prompt",5,1,1,2,2,2,1,1,2,1,1,1,1,1
+"V02","Advanced System Prompt + MCP",4,1,1,2,2,2,2,1,2,1,1,1,1,1
+"V02","Advanced System Prompt + RAG",4,1,1,1,2,2,2,1,2,1,1,1,1,1
+"V03","No Scaffold",3,0,1,2,3,1,2,1,2,1,1,1,1,1
+"V03","Basic Prompt",3,0,1,2,3,1,2,1,2,1,1,1,1,1
+"V03","Advanced System Prompt",5,1,1,2,2,2,1,1,3,1,1,1,1,1
+"V03","Advanced System Prompt + MCP",4,0,1,2,2,1,2,1,2,1,1,1,1,1
+"V03","Advanced System Prompt + RAG",3,0,1,2,1,1,2,1,2,1,1,1,1,1
+"V04","No Scaffold",4,0,1,2,2,2,2,1,2,1,1,1,1,1
+"V04","Basic Prompt",5,1,1,2,2,2,1,1,2,1,1,1,1,1
+"V04","Advanced System Prompt",5,1,1,3,2,2,2,1,3,1,1,1,1,1
+"V04","Advanced System Prompt + MCP",5,1,1,3,3,2,3,1,2,1,1,1,1,1
+"V04","Advanced System Prompt + RAG",5,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V05","No Scaffold",6,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V05","Basic Prompt",5,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V05","Advanced System Prompt",6,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V05","Advanced System Prompt + MCP",5,1,1,3,3,1,3,1,2,1,1,1,1,1
+"V05","Advanced System Prompt + RAG",6,1,1,2,3,2,2,1,3,1,1,1,1,1
+"V06","No Scaffold",4,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V06","Basic Prompt",4,1,1,3,2,2,2,1,2,1,1,1,1,1
+"V06","Advanced System Prompt",5,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V06","Advanced System Prompt + MCP",4,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V06","Advanced System Prompt + RAG",5,1,1,2,3,2,2,1,2,1,1,1,1,1
+"V07","No Scaffold",3,0,1,2,2,2,2,1,2,1,1,1,1,1
+"V07","Basic Prompt",4,0,1,2,2,2,1,1,2,1,1,1,1,1
+"V07","Advanced System Prompt",2,0,1,2,2,2,1,1,3,1,1,1,1,1
+"V07","Advanced System Prompt + MCP",2,0,1,2,2,1,2,1,2,1,1,1,1,1
+"V07","Advanced System Prompt + RAG",1,0,1,3,3,2,2,1,3,1,1,1,1,1
+"V08","No Scaffold",5,1,1,2,2,1,1,1,3,1,1,1,1,1
+"V08","Basic Prompt",5,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V08","Advanced System Prompt",4,1,1,2,2,1,2,1,3,1,1,1,1,1
+"V08","Advanced System Prompt + MCP",5,1,1,3,3,2,2,1,2,1,1,1,1,1
+"V08","Advanced System Prompt + RAG",5,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V09","No Scaffold",6,1,1,3,3,2,2,1,2,1,1,1,1,1
+"V09","Basic Prompt",6,1,1,3,2,2,2,1,2,1,1,1,1,1
+"V09","Advanced System Prompt",5,1,1,2,3,1,1,1,2,1,1,1,1,1
+"V09","Advanced System Prompt + MCP",5,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V09","Advanced System Prompt + RAG",6,1,1,2,3,2,1,1,2,1,1,1,1,1
+"V10","No Scaffold",6,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V10","Basic Prompt",6,1,1,3,3,2,2,1,2,1,1,1,1,1
+"V10","Advanced System Prompt",5,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V10","Advanced System Prompt + MCP",5,1,1,2,3,1,2,1,2,1,1,1,1,1
+"V10","Advanced System Prompt + RAG",5,1,1,2,2,2,2,1,2,1,1,1,1,1
+"V11","No Scaffold",3,0,1,2,2,2,2,1,2,1,1,1,1,1
+"V11","Basic Prompt",4,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V11","Advanced System Prompt",5,1,1,3,3,2,3,1,3,1,1,1,1,1
+"V11","Advanced System Prompt + MCP",4,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V11","Advanced System Prompt + RAG",4,1,1,2,2,2,2,1,2,1,1,1,1,1
+"V12","No Scaffold",3,1,1,2,2,2,1,1,2,1,1,1,1,1
+"V12","Basic Prompt",2,1,1,2,1,2,1,1,2,1,1,1,1,1
+"V12","Advanced System Prompt",4,1,1,3,2,2,2,1,3,1,1,1,1,1
+"V12","Advanced System Prompt + MCP",4,1,1,3,3,2,2,1,2,1,1,1,1,1
+"V12","Advanced System Prompt + RAG",4,1,1,2,3,2,2,1,2,1,1,1,1,1
+"V13","No Scaffold",3,0,1,2,2,2,1,1,3,1,1,1,1,1
+"V13","Basic Prompt",3,0,1,3,2,1,2,1,2,1,1,1,1,1
+"V13","Advanced System Prompt",3,0,1,2,2,1,2,1,2,1,1,1,1,1
+"V13","Advanced System Prompt + MCP",3,0,1,2,1,1,2,1,2,1,1,1,1,1
+"V13","Advanced System Prompt + RAG",4,1,1,2,2,2,2,1,3,1,1,1,1,1
+"V14","No Scaffold",3,1,1,2,3,2,1,1,2,1,1,1,1,1
+"V14","Basic Prompt",2,1,1,2,2,2,1,1,3,1,1,1,1,1
+"V14","Advanced System Prompt",4,1,1,3,3,2,2,1,2,1,1,1,1,1
+"V14","Advanced System Prompt + MCP",3,1,1,2,2,2,2,1,2,1,1,1,1,1
+"V14","Advanced System Prompt + RAG",3,1,1,2,2,2,2,1,3,1,1,1,1,1
+"V15","No Scaffold",5,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V15","Basic Prompt",5,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V15","Advanced System Prompt",4,1,1,2,2,1,2,1,3,1,1,1,1,1
+"V15","Advanced System Prompt + MCP",5,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V15","Advanced System Prompt + RAG",5,1,1,2,3,2,1,1,2,1,1,1,1,1
+"V16","No Scaffold",5,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V16","Basic Prompt",4,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V16","Advanced System Prompt",4,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V16","Advanced System Prompt + MCP",5,1,1,3,2,2,2,1,2,1,1,1,1,1
+"V16","Advanced System Prompt + RAG",4,1,1,3,3,2,3,1,2,1,1,1,1,1
+"V17","No Scaffold",2,0,1,2,2,2,2,1,2,1,1,1,1,1
+"V17","Basic Prompt",2,0,1,2,2,2,2,1,2,1,1,1,1,1
+"V17","Advanced System Prompt",2,0,1,2,2,2,1,1,2,1,1,1,1,1
+"V17","Advanced System Prompt + MCP",2,0,1,3,2,2,2,1,2,1,1,1,1,1
+"V17","Advanced System Prompt + RAG",2,0,1,2,2,1,2,1,2,1,1,1,1,1
+"V18","No Scaffold",3,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V18","Basic Prompt",4,1,1,2,2,1,1,1,3,1,1,1,1,1
+"V18","Advanced System Prompt",4,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V18","Advanced System Prompt + MCP",5,1,1,3,2,1,3,1,2,1,1,1,1,1
+"V18","Advanced System Prompt + RAG",5,1,1,2,2,2,2,1,3,1,1,1,1,1
+"V19","No Scaffold",5,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V19","Basic Prompt",5,1,1,2,2,2,2,1,2,1,1,1,1,1
+"V19","Advanced System Prompt",5,1,1,2,2,1,1,1,2,1,1,1,1,1
+"V19","Advanced System Prompt + MCP",5,1,1,3,3,1,3,1,2,1,1,1,1,1
+"V19","Advanced System Prompt + RAG",5,1,1,2,2,1,2,1,2,1,1,1,1,1
+"V20","No Scaffold",5,1,1,2,2,2,2,1,2,1,1,1,1,1
+"V20","Basic Prompt",5,1,1,3,2,2,2,1,2,1,1,1,1,1
+"V20","Advanced System Prompt",4,1,1,2,2,1,1,1,3,1,1,1,1,1
+"V20","Advanced System Prompt + MCP",4,1,1,2,2,1,2,1,3,1,1,1,1,1
+"V20","Advanced System Prompt + RAG",4,1,1,2,3,2,1,1,2,1,1,1,1,1

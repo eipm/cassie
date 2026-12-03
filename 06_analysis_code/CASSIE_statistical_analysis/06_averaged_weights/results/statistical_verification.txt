@@ -1,0 +1,5 @@
+Original archived omnibus statistics and tie-corrected exact contrasts reproduced.
+All new clinical comparisons use the same 20 paired case blocks.
+Holm corrections are separate six-comparison and ten-comparison families within each weight scheme; no adjustment across selection of weight schemes.
+Averaged-weight analyses are post hoc exploratory sensitivity analyses, not a replacement primary endpoint.
+Matched agreement still comprises two clinicians and two case clusters; RJ contributed weights only.

@@ -1,0 +1,4 @@
+Outcome,Summary measure,No Scaffold,Basic Prompt,Advanced System Prompt,Advanced System Prompt + MCP,Advanced System Prompt + RAG,Omnibus test and effect size
+Flesch–Kincaid Grade Level,Mean (SD),17.09 (0.84),15.38 (1.27),12.40 (0.91),12.62 (1.25),13.05 (1.12),"F(4, 76)=159.80; p<0.001; ges=0.747"
+SMOG grade level,Mean (SD),18.23 (0.83),16.68 (1.03),14.41 (0.76),14.54 (0.97),14.99 (0.93),"F(4, 76)=165.99; p<0.001; ges=0.736"
+GPT-2 perplexity,Median [IQR],33.92 [30.24–37.63],35.36 [31.48–38.86],45.68 [41.70–48.91],45.09 [38.08–48.20],41.85 [33.97–45.30],Friedman chi-squared(4)=41.48; p<0.001; Kendall's W=0.518

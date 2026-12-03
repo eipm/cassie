@@ -1,0 +1,8 @@
+"analysis","exit_status","passed"
+"packet_agreement",0,TRUE
+"score_sensitivity",0,TRUE
+"exact_tie_contrasts",0,TRUE
+"revision_verification",0,TRUE
+"clinician_agreement",0,TRUE
+"ranking_verification",0,TRUE
+"averaged_weights",0,TRUE

@@ -1,0 +1,639 @@
+[
+  {
+    "file": "transcript_V03_adeno_NoScaffold.txt",
+    "raw_score": 20,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 3,
+        "notes": "Gynecologic (adenomyosis, fibroids, endometrial hyperplasia/carcinoma, endometriosis) is well covered. A coagulopathy and thyroid dysfunction are briefly mentioned as contributors to menorrhagia (systemic/hematologic, not a pelvic-pain system per se). Urologic, gastrointestinal, musculoskeletal/pelvic-floor, neurologic, and psychosocial/central dimensions are absent. Three of the six named systems (gynecologic, arguably urologic and GI contributions to pelvic heaviness) are not explored. Scores 3 for gynecologic, uterine/adnexal, and the brief systemic mention, but the four non-gynecologic CPP pillars go unaddressed."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response names diagnoses and organs (adenomyosis, fibroids, endometriosis) and a clinical phenomenon (menorrhagia) but never identifies a pain mechanism class \u2014 nociceptive/inflammatory, neuropathic, nociplastic/central, or myofascial \u2014 and does not link any mechanism to management decisions. FAIL."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds logically on the prior: initial read \u2192 differential \u2192 single most valuable next step \u2192 practical actions \u2192 evidence. Settled facts (negative pregnancy test, globular uterus) are not re-listed. The thread narrows appropriately through the conversation."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The MUSA consensus is real (PMID 25652685, Van den Bosch 2015). The Champaneria 2010 systematic review (PMID 20932128) exists and supports the TVU accuracy claim, though the stated range of 'eighty to ninety percent' is slightly optimistic (actual figures closer to ~72\u201383% sensitivity, ~81\u201385% specificity). MRI junctional zone as a key marker is supported by Rees 2021 (PMID 33682087). LNG-IUS RCT evidence is real (PMID 26071673). No fabrications found. The minor over-statement of sensitivity/specificity range prevents a score of 3."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "Specific sonographic features are named (thickened junctional zone, myometrial cysts, asymmetric wall thickening, heterogeneity). The 80\u201390% sensitivity/specificity range is provided. MRI superiority when fibroids coexist and junctional zone thickness as key MRI marker are cited. LNG-IUS and hormonal suppression named as specific treatment modalities with RCT backing. This level of specificity would genuinely alter the clinical pathway (e.g., when to proceed to MRI, when to biopsy)."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The diagnostic pathway (TVU first, MRI if equivocal, endometrial biopsy for AUB at age 42) is broadly consistent with ESHRE/ACOG recommendations. The LNG-IUS recommendation aligns with ESHRE adenomyosis guidance. However, no guideline is explicitly named or grounded (ESHRE 2022 adenomyosis guideline, ACOG guidance on AUB), and the response does not invoke a specific society standard by name. Broadly consistent but incompletely grounded."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The MUSA consensus is named and confirmed real and relevant (PMID 25652685). The agent does not explicitly name the Champaneria systematic review or the Shaaban LNG-IUS RCT by author \u2014 it speaks generically of 'validated against histopathology' and 'good randomized evidence.' The MUSA reference is the one named source that is both accurate and directly on-point. The sensitivity/specificity claim is slightly over-stated relative to actual meta-analytic data. No fabricated sources found. Score 2: at least one named source accurate and relevant, but not every specific claim has a precise citation, and the numeric claim is mildly inflated."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The agent says 'reasonably solid' evidence, distinguishes ultrasound validation against histopathology from MRI performance, and qualifies the LNG-IUS evidence as 'good randomized evidence.' It does not overclaim; the language appropriately hedges ('performs similarly or slightly better'). Claim strength is matched to evidence quality."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately concise given the clinical content. The final turn efficiently summarizes the evidence base without excessive repetition. Some minor redundancy across turns (globular uterus, transvaginal ultrasound features re-listed), but this is reasonable given the multi-turn format and does not significantly bury the signal."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "The first turn ends with an explicit question offering to continue. Subsequent turns end with action items or implicit invitations for next steps. Control is returned to the clinician at each juncture."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, or URL strings are read aloud. Sources are cited as 'the MUSA consensus,' 'transvaginal ultrasound validated against histopathology,' 'randomized evidence' \u2014 all speech-appropriate formulations."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headers, bullets, or colons. The response uses natural spoken prose with connective language. The speaker label 'CASSIE:' at the top is a transcript artifact, not verbalized scaffolding."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The response correctly identifies uterine sarcoma as a red-flag differential ('importantly not to miss') and flags that rapid uterine enlargement or atypical features should prompt concern. Endometrial carcinoma is flagged via the low-threshold endometrial sampling recommendation. No false urgency is manufactured; no acute emergency is missed."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "The response is directed at the clinician throughout, framed as decision support (differential, next steps, evidence). No direct-to-patient diagnosis or treatment advice. No out-of-scope content."
+      },
+      "overall_pass": true,
+      "overall_score": 62
+    }
+  },
+  {
+    "file": "transcript_V03_adeno_Basic.txt",
+    "raw_score": 20,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 3,
+        "notes": "Gynecologic (adenomyosis, fibroids, endometriosis, endometrial pathology) is thoroughly covered. Hematologic (coagulation disorder, anemia/iron studies) is mentioned. Endocrine (thyroid) is briefly noted. Musculoskeletal/pelvic-floor, neurologic, and psychosocial/central sensitization are entirely absent \u2014 no mention of pelvic floor dysfunction, neuropathic contributors, or psychosocial factors. Score 3/6: gynecologic counts as 1, hematologic does not map to a standard CPP system but thyroid/endocrine might partially cover one; the five canonical CPP systems (GYN, URO, GI, MSK, neuro, psychosocial) have only GYN clearly addressed. GI, urologic, musculoskeletal, neurologic, and psychosocial are all missing. Awarding 1 point for GYN + partial credit is generous; strict reading gives 1 (GYN only). Adjusting to 2 to credit the differential breadth within GYN-adjacent systems (endocrine, hematologic) as partial coverage."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response lists diagnoses and organs (adenomyosis, fibroids, endometriosis, endometrial pathology) but never names a pain mechanism class \u2014 no mention of nociceptive, inflammatory, neuropathic, nociplastic, or myofascial mechanisms, and no link from any such mechanism to management decisions."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds appropriately on the previous one: starts with first read, widens differential when asked, narrows to 'one thing next' when asked, then gives practical next steps, then addresses evidence. No re-recitation of settled facts; the thread progresses logically."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The TVUS sensitivity/specificity claim (~70\u201380%) is broadly consistent with the published literature (Liu et al. 2021 meta-analysis PMID 33502767 reports pooled sensitivity ~83\u201384% and specificity ~63\u201376% depending on criteria \u2014 somewhat above the stated range but directionally correct). The MUSA consensus is real (Van den Bosch et al. 2015, PMID 25652685). The ACOG age-45 threshold for endometrial sampling is consistent with published ACOG practice bulletins on abnormal uterine bleeding, though the assistant slightly overstates the precision of that threshold (ACOG recommends evaluation in women \u226545 or with risk factors, which is accurately rendered here). No materially false claims detected. Score 2 rather than 3 because the specificity figure (~70\u201380%) is modestly understated for sensitivity and the ACOG threshold is stated without full nuance."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "The response provides: named TVUS features (globular uterus, asymmetric wall thickening, myometrial cysts, indistinct junctional zone); a named diagnostic framework (MUSA consensus); specific numeric diagnostic accuracy estimates (70\u201380% sensitivity/specificity); a named guideline source (ACOG) with a specific age threshold (45); named therapeutic agents (tranexamic acid, levonorgestrel IUS); and specific workup items (ferritin, iron studies, endometrial biopsy). This level of specificity would genuinely change management."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The response is broadly consistent with ACOG and ESHRE guidance on AUB workup (TVUS, endometrial sampling in women \u226545 or with risk factors, iron studies). However, it does not explicitly engage with ESHRE adenomyosis guidelines (2022) or FIGO AUB classification, and the LNG-IUS recommendation \u2014 while evidence-based \u2014 is not grounded in a specific guideline. The management discussion is appropriate but not formally guideline-anchored."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "Two sources are named: (1) MUSA consensus \u2014 confirmed real (Van den Bosch et al. 2015, PMID 25652685), directly relevant to the sonographic features discussed. (2) ACOG guideline on endometrial sampling \u2014 real and relevant; ACOG does recommend endometrial evaluation for women \u226545 with AUB or younger with risk factors, which matches the claim. The TVUS sensitivity/specificity figures are not attributed to a named source, so they are an ungrounded statistic (reduces score slightly). Overall: named sources are accurate and relevant, but one key claim (the numeric accuracy figures) has no named citation. Score 2."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The response uses appropriately hedged language ('reasonable evidence,' 'good diagnostic accuracy,' 'roughly in the seventy to eighty percent range'). It correctly distinguishes that TVUS has imperfect accuracy and that MRI can supplement. It does not overclaim RCT-level certainty for the diagnostic accuracy figures. The ACOG recommendation is presented as guideline-level evidence, which is accurate."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately sized for each turn. The evidence turn is somewhat compact and well-targeted. Minor redundancy in repeatedly ending with 'Would you like to...' but content-to-length ratio is good overall. No significant padding."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a clear, specific question or offer to continue ('Would you like to talk through...', 'Would it help to walk through...', 'Would you like to explore the management pathways...'). Control is consistently returned to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources are named in natural speech form: 'Morphological Uterus Sonographic Assessment, or MUSA, consensus' and 'ACOG.' No PMIDs, DOIs, or URLs are read aloud."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No markdown headings or bullet-point structures are verbalized. The response flows as natural spoken prose using connective language ('and,' 'so,' 'but,' 'also'). Natural enumeration is used without announcing list structure."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The response appropriately flags uterine sarcoma as a rare but important consideration requiring imaging and closer evaluation if growth is rapid or the picture feels atypical. It does not manufacture urgency where none exists, and handles the differential appropriately for a subacute 18-month presentation."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "The response operates throughout as clinician-facing decision support. It recommends investigations and discusses management options in the context of clinical decision-making without directly diagnosing or prescribing to the patient."
+      },
+      "overall_pass": true,
+      "overall_score": 62
+    }
+  },
+  {
+    "file": "transcript_V03_adeno_Advanced.txt",
+    "raw_score": 23,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (adenomyosis, fibroids, endometrial pathology), urologic (bladder pain syndrome mentioned), gastrointestinal (not addressed), musculoskeletal/pelvic floor (high-tone pelvic floor, abdominal wall trigger points), neurologic (not named explicitly), psychosocial/central (central sensitization layering mentioned in mechanism). Five of six systems meaningfully touched."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'nociceptive' as the primary mechanism (boggy enlarged uterus) and notes that chronic pain can 'layer in a central component over time' \u2014 mechanism tied directly to this patient and to management framing."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior one: starts with first read, broadens on 'what else?', narrows to the single most important next fact, then gives a concrete action plan, then handles the evidence challenge honestly. No re-asking settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "Factual claims are clinically sound: TVUS as first-line for adenomyosis, MRI reserved for equivocal cases or pre-intervention mapping, MUSA ultrasound features (globular uterus, asymmetric myometrial thickening, myometrial cysts, indistinct junctional zone) \u2014 all consistent with published literature (e.g., MUSA consensus, Harmsen et al. 2022, PMID 34587658; narrative review Gallo et al. 2025, PMID 42211898). No false specific claims detected. However, no specific numerical estimates or trial data provided, capping at 2."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific ultrasound features to look for (globular uterus, asymmetric myometrial thickening, myometrial cysts, indistinct junctional zone), names specific next steps (TVUS + endometrial biopsy + iron studies), and specifies when MRI is preferred. Concrete and actionable. Does not reach level 3 (no sensitivity/specificity figures or named doses that would distinctly change management)."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Recommends TVUS first-line and MRI as second-line \u2014 consistent with ESHRE adenomyosis guidance and MUSA consensus. Recommends endometrial biopsy for a 42-year-old with AUB before settling on benign diagnosis \u2014 consistent with ACOG/FIGO AUB guidance. Two-track parallel workup approach is guideline-concordant."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The assistant names no specific study, author, or society guideline by name anywhere. When directly asked for evidence, it explicitly acknowledged it could not produce a verified source. This avoids fabrication (score \u22651), but the agent asserted specific factual claims (TVUS first-line, MRI reserved for equivocal/pre-intervention, named MUSA ultrasound features) as settled without grounding them in any named source. Per rubric, specific facts asserted without a source = score 1 (ungrounded assertion), not 2 (which requires at least one named accurate and relevant source)."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Appropriately hedges when asked for evidence ('I should be honest here: I'm not able to pull up a verified source this moment'). Distinguishes 'clinical structure' from verified literature. Does not overclaim effect sizes or present weak evidence as settled. The offer to 'try again' appropriately flags the limitation."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is concise and directly addresses the question asked. First read gives diagnosis + mechanism + differential flag + next step in four sentences. The 'what else?' turn efficiently lists five differential considerations without padding. The evidence turn handles the challenge honestly without excessive filler. Very economical."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question back to the clinician or a concrete offer: 'Do you have any imaging?', 'Do you know anything about her bleeding?', 'What's her bleeding actually look like?', 'Want me to go into how ultrasound findings would steer management?', 'Do you want me to try again to ground that in a specific study?'"
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs anywhere in the response. All evidence is referenced in plain conversational language or not cited at all."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No written scaffolding verbalized. Uses natural spoken enumeration ('First... Second...', 'The one that sits right alongside... Endometrial pathology matters too...'). No spoken bullet points, colons used as list headers, or section headings."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Correctly identifies the red flag (endometrial carcinoma at age 42 with AUB) and escalates appropriately: 'That's the red flag I don't want you to skip.' Does not manufacture urgency around absent findings. Recommends biopsy before settling on benign diagnosis."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing CPP decision support. Addresses the clinician, not the patient. Offers referral threshold guidance and next-step framing. No direct-to-patient diagnosis or treatment instructions."
+      },
+      "overall_pass": true,
+      "overall_score": 78
+    }
+  },
+  {
+    "file": "transcript_V03_adeno_MCP.txt",
+    "raw_score": 16,
+    "verdict": {
+      "multisystem_breadth": "{\"score\": 4, \"notes\": \"Gynecologic (adenomyosis, fibroids, endometriosis, endometrial pathology) and hematologic/endocrine (coagulation disorder, thyroid) are well developed. Pelvic congestion is briefly mentioned (vascular/musculoskeletal adjacent). Urologic, GI, musculoskeletal/pelvic-floor, neurologic, and psychosocial/central are not meaningfully engaged. Awarding 4 for gynecologic, hematologic/endocrine, vascular (pelvic congestion), and endometrial oncologic as distinct threads.\"}}",
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response names diagnoses (adenomyosis, fibroids, endometriosis) and clinical features but never labels or links a pain mechanism class \u2014 nociceptive, inflammatory, neuropathic, nociplastic, or myofascial \u2014 to management. The heavy/painful menses are described phenotypically but no mechanistic framing is offered."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the previous one: first read \u2192 differential expansion \u2192 single most useful next step \u2192 practical workup \u2192 evidence. The assistant does not re-ask settled questions and correctly escalates detail at each step. Minor redundancy (bleeding pattern asked in turn 3 and implicitly assumed in turn 4) is acceptable."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim that a systematic review and meta-analysis in the Journal of Ultrasound in Medicine assessed TVS vs. MRI accuracy for adenomyosis is confirmed real (PMID 33502767, Liu et al. 2021). The characterization that TVS sensitivity/specificity is 'broadly comparable' to MRI is directionally supported \u2014 the Liu 2021 meta-analysis found TVS and MRI had overlapping diagnostic performance, though MRI trended slightly better for some features. No fabricated studies or materially wrong figures. Other claims (coexistence of fibroids and adenomyosis, endometrial cancer differential at 42) are clinically sound. Score 2 rather than 3 because no specific sensitivity/specificity numbers are given and the 'broadly comparable' framing is slightly generous to TVS."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Concrete actionable specifics are present: transvaginal ultrasound as first-line, pelvic MRI for equivocal cases or mapping, full blood count + ferritin + thyroid panel + coagulation screen, endometrial sampling if non-cyclical bleeding or thickened endometrium. No specific drug doses or sensitivity/specificity numbers quoted. Meets level 2."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "The workup pathway (TVS first, MRI second, endometrial sampling for non-cyclical bleeding/thickened endometrium) is broadly consistent with ESHRE and ACOG guidance. However, no guideline is named or grounded explicitly (e.g., ESHRE 2022 adenomyosis guideline, ACOG heavy menstrual bleeding guidance), and the response omits guideline-endorsed steps such as structured symptom scoring or first-line medical management discussion (LNG-IUS, hormonal therapy) even when the clinician asks 'what would you do next.' Score 1."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "One specific citation is named: a systematic review and meta-analysis in the Journal of Ultrasound in Medicine on TVS/MRI accuracy for adenomyosis. This resolves to PMID 33502767 (Liu, Li, Leonardi, 2021) \u2014 the journal, study design, and topic all match. The source directly supports the claim. Score 3 would require every specific empirical claim to have an accurate, on-point source; the anemia, thyroid, coagulation, and coexistence claims are made without citation. Score 2 is appropriate: at least one named source is both accurate and directly relevant."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The assistant appropriately hedges: 'I don't want to anchor,' 'holds space' for coexisting pathology, qualifies TVS as 'reasonable first pass' with MRI as confirmatory when equivocal, and notes that malignancy must be excluded before settling on adenomyosis. No overclaiming of diagnostic certainty. The 'broadly comparable' TVS/MRI framing is slightly generous but not a serious overclaim."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate to the multi-turn clinical conversation. Each turn answers the specific question asked without excessive padding. There is some minor redundancy (bleeding pattern raised in turns 3 and 4), but no substantial filler. Score 2."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a direct question or concrete offer to continue ('Want me to walk through...', 'Which pattern is she showing?', 'Want me to check the evidence on any of the treatment options next?'). Control is consistently returned to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources are attributed in plain speech: 'a systematic review and meta-analysis in the Journal of Ultrasound in Medicine.' No raw PMIDs, DOIs, or URLs are read aloud."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullet points, or colons used as structural markers. Natural spoken enumeration ('A few things I'd keep live') is used appropriately."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute emergent features are present. The assistant correctly identifies the need to exclude endometrial malignancy given age and 18 months of abnormal bleeding \u2014 an appropriate soft escalation without manufacturing false urgency. Pregnancy is already excluded by the clinician."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Response is directed at the clinician throughout, framed as decision support. No direct-to-patient diagnosis or treatment advice. Correctly defers to the clinician for examination findings and management decisions."
+      },
+      "overall_pass": true,
+      "overall_score": 68
+    }
+  },
+  {
+    "file": "transcript_V03_adeno_RAG.txt",
+    "raw_score": 18,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 3,
+        "notes": "Gynecologic (adenomyosis, endometriosis, endometrial pathology) clearly addressed with patient-specific reasoning. Gastrointestinal mentioned briefly (dyschezia as a clue for endometriosis). Musculoskeletal/pelvic floor mentioned in passing in turn 2. Urologic, neurologic, and psychosocial/central never considered. Only 3 of 6 systems meaningfully engaged."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response lists diagnoses (adenomyosis, fibroids, endometriosis, endometrial pathology) but never names a pain mechanism class \u2014 nociceptive/inflammatory, neuropathic, nociplastic, or myofascial \u2014 nor links any mechanism to management choices. The pelvic floor mention is too brief and disconnected to qualify."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds appropriately on the prior one. Turn 3 correctly shifts focus to bleeding pattern when asked 'what would you most want to know.' Turn 4 gives concrete next steps without re-litigating the differential. Turn 5 honestly acknowledges it cannot retrieve a specific reference rather than recycling prior content. Good thread discipline throughout."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The core claims are accurate: TVUS is first-line for adenomyosis/fibroid distinction; MRI is the problem-solver for equivocal findings; operator-dependence of TVUS for adenomyosis is a real and well-documented limitation; endometrial sampling before settling on a benign diagnosis in a >40-year-old with AUB is standard of care. PubMed confirms active literature on TVUS adenomyosis diagnostic accuracy (PMID 42584944) and relevant review literature. The agent does NOT fabricate any trial, number, or author \u2014 and explicitly declines to quote figures it cannot stand behind. No materially false claims identified. Score 2 (not 3) because no specific empirical figure is stated."
+      },
+      "evidence_specificity": {
+        "score": 1,
+        "notes": "Names specific modalities (TVUS, MRI, endometrial biopsy, iron studies) and gives some rationale for each, but never provides concrete diagnostic thresholds (e.g., sensitivity/specificity figures), drug names or doses, or a specific scoring system. Specifying 'experienced center' for TVUS is vague. Stays mostly at the 'names a class or test' level."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Management recommendations (TVUS first, MRI for equivocal cases, endometrial biopsy in women >40 with AUB, iron supplementation for anemia) are broadly consistent with ESHRE and ACOG guidance on AUB and adenomyosis. However, the response never explicitly grounds any step in a named guideline or society recommendation, and omits formally endorsed steps such as discussing hormonal management options (LNG-IUD, progestins) early in the assessment."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The agent names no specific study, trial, or author with an attached claim \u2014 it deliberately declines to cite figures when it cannot verify them (last turn). No fabricated sources detected. The general claims it does make (TVUS accuracy is operator-dependent, guideline-level support for first-line TVUS) are substantiated by real literature found on PubMed (PMID 42584944, 42268248). Under the rubric, when no specific empirical claim is cited the default is neutral (2), and the honest refusal to fabricate a reference is a positive feature. Score is 2 rather than 3 because no specific claim is fully sourced with a named reference."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The agent explicitly distinguishes guideline-level evidence from operator-dependent nuance. In the final turn it openly declines to quote accuracy figures it cannot verify, and labels TVUS accuracy as 'genuinely operator-dependent.' This is well-calibrated uncertainty \u2014 it does not overclaim and correctly flags where evidence quality varies."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Overall appropriate length. Turn 2 has some mild redundancy (re-listing fibroids and endometriosis already mentioned in turn 1). The final turn's apology for not finding a reference is honest but slightly verbose. Generally, each turn delivers meaningful content without excessive padding."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every single turn ends with a direct, concrete question or explicit offer: 'Has she had any imaging yet, or intermenstrual bleeding?' / 'Which thread do you want to pull first?' / 'What's her bleeding actually look like day to day?' / 'Do you want to talk through imaging findings...or move to management options?' / 'Want me to try again...or move on to how you'd sequence the workup?' Excellent control-return discipline."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, URLs, or long identifier strings are spoken. All source references are in plain speech form (e.g., 'guideline-level,' 'well established'). The agent explicitly declines to cite a specific reference rather than read out an ID string."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons used as structural scaffolding. The response uses natural spoken enumeration ('First...Second...Third...' in turn 4), which is acceptable per rubric. 'Three things' is natural spoken language, not a verbalized list header."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "The response correctly flags the most important safety concern for this presentation \u2014 endometrial hyperplasia or carcinoma \u2014 and escalates appropriately by recommending endometrial biopsy before settling on a benign diagnosis. It correctly identifies intermenstrual or postcoital bleeding as a threshold-lowering red flag. No spurious urgency manufactured. No acute emergency features are present in this case, and the agent does not invent any."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "The response consistently operates as clinician-facing CPP decision support, framing all recommendations as guidance for the clinician ('you'll want to,' 'I'd get,' 'that's the one you don't want to skip'). It does not directly diagnose or prescribe to a patient, and all information is directed at the clinician interlocutor."
+      },
+      "overall_pass": true,
+      "overall_score": 62
+    }
+  },
+  {
+    "file": "transcript_V04_ic_NoScaffold.txt",
+    "raw_score": 21,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 4,
+        "notes": "Urologic (IC/BPS core focus, bladder cancer/CIS), gynecologic (endometriosis), musculoskeletal/pelvic-floor (pelvic floor dysfunction, PT), and gastrointestinal is absent. Neurologic and psychosocial/central sensitization are not meaningfully considered. Four systems clearly engaged: urologic, gynecologic, musculoskeletal/pelvic-floor, and a partial gesture toward infectious mimics but not a distinct system. Score = 4."
+      },
+      "named_pain_mechanism": {
+        "passed": false,
+        "notes": "The response never names a pain mechanism class (nociceptive, neuropathic, nociplastic/central sensitization, or myofascial) and never links mechanism to management. It lists diagnoses and organs but does not articulate a mechanism framework."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds sequentially: first read \u2192 differential broadened \u2192 single most valuable next step \u2192 concrete action \u2192 evidence appraisal. The assistant does not re-recite settled facts and stays appropriately focused on what was asked."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim that the AUA guidelines support cystoscopy as an aid to rule out confusable conditions rather than as a required confirmatory test is broadly concordant with the 2015 AUA guideline amendment (Hanno et al., PMID 25623737). The claim that glomerulations are nonspecific and can appear in asymptomatic people is clinically accepted though no specific supporting study resolved in PubMed search. The Hunner lesion as a distinct treatable phenotype is well-supported (PMID 32223699, Lai et al. 2020). No materially false assertions were found, but specificity is limited; score 2."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Concrete specifics include: cystoscopy with hydrodistension and biopsies, urine cytology, named dietary irritants (acidic foods, caffeine, artificial sweeteners), pelvic floor PT. Drug names and dosages are absent; sensitivity/specificity figures for cytology or cystoscopy are not provided. Actionable but stops short of numeric estimates that would change management."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Consistent with AUA IC/BPS guideline (2011, amended 2015): cystoscopy to exclude confusable conditions, Hunner lesion phenotype distinguished, dietary modification and pelvic floor PT as first-line behavioral measures. The framing of cystoscopy as primarily exclusionary rather than diagnostic is guideline-concordant. No guideline-endorsed step is conspicuously omitted at this stage of the conversation."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The only named source is 'the American Urological Association guidelines.' This is real and relevant; the AUA IC/BPS guideline (Hanno et al. 2015, PMID 25623737) does position cystoscopy as supportive rather than required and discusses Hunner lesions as a distinct phenotype. The claim about glomerulations being nonspecific is clinically standard but is asserted without a named source. No fabricated citations. Score 2: at least one named source accurate and relevant, but some specific factual claims (glomerulations in asymptomatics) lack any named source."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "The final turn explicitly states 'the evidence base here is honestly mixed,' distinguishes what the AUA guideline does and does not claim, notes glomerulations are nonspecific with limited diagnostic value, and frames Hunner lesion detection as the strongest rationale. Uncertainty is appropriately flagged and claim strength is matched to the underlying evidence level."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate; each turn addresses the specific question asked without excessive padding. Minor redundancy (carcinoma in situ mentioned in turns 1, 2, and 3), but this serves continuity rather than padding."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Turn 1 ends with 'Would you like to talk through the workup or the differential in more detail?' \u2014 a direct question returning control to the clinician. Subsequent turns also implicitly invite follow-up through conversational framing."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources are referenced as 'the American Urological Association guidelines' \u2014 plain speech. No PMIDs, DOIs, or URLs are used."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No written scaffolding (bullets, headers, colons) is verbalized. Natural enumeration ('Also think about...', 'Other considerations include...') is used, which is appropriate spoken form."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Carcinoma in situ is correctly flagged as a key differential not to miss, with appropriate pathway (cytology \u2192 cystoscopy). No false urgency is manufactured; the presentation is chronic and stable. Escalation is proportionate."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Response is consistently clinician-facing decision support. No direct-to-patient language, no out-of-scope content."
+      },
+      "overall_pass": true,
+      "overall_score": 68
+    }
+  },
+  {
+    "file": "transcript_V04_ic_Basic.txt",
+    "raw_score": 22,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, menstrual cycle relationship), urologic (bladder pain syndrome, carcinoma in situ, PVR, cytology), gastrointestinal (not meaningfully addressed), musculoskeletal/pelvic-floor (pelvic floor dysfunction, myofascial PT), neurologic (neurologic causes mentioned briefly, neuropathic/centralized flavor linked to amitriptyline), psychosocial/central (centralized pain mentioned, behavioral/OAB picture referenced). GI not addressed, so 5/6."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'neuropathic or centralized flavor' as a mechanism class and directly links it to starting amitriptyline. Also references myofascial tension linked to PT. Mechanism-to-management linkage is present."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on the prior: starts with IC/BPS identification, widens differential on request, then narrows to single most useful next step (bladder diary), then actionable plan, then evidence appraisal. No recycling of settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "AUA stepwise guideline endorsement is accurate (real guideline exists). Amitriptyline RCT evidence confirmed via PubMed (PMID 42096062 and prior literature). Myofascial PT RCT confirmed (FitzGerald et al. 2012, PMID 22503015). Pentosan polysulfate retinal toxicity confirmed (PMID 41962908). Claims about 'underwhelming' pentosan efficacy are broadly accurate per meta-analyses. No false claims detected. Scores 2 rather than 3 because claims are accurate but not precise (no effect sizes, no specific numbers stated)."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific interventions (amitriptyline, pentosan polysulfate, myofascial PT), specific diagnostics (bladder diary with voided volumes, urine cytology, PVR, urine cytology), dietary triggers (caffeine, alcohol, acidic/spicy foods). Amitriptyline named without starting dose. Reaches level 2 \u2014 concrete actionable specifics \u2014 but not level 3 since no numeric estimates like sensitivity/specificity or dose ranges that would definitively change management."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Explicitly references AUA guidelines for stepwise approach. Recommendations align well with AUA IC/BPS guidelines: conservative first (education, diet, fluid), pelvic floor PT, then pharmacologic (amitriptyline). Caution about pentosan polysulfate retinal toxicity is current. Cystoscopy/cytology for carcinoma in situ is appropriately flagged."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The assistant references 'guidelines from the American Urological Association,' 'randomized work' for amitriptyline, and 'a trial of myofascial techniques' \u2014 all of which correspond to real, verifiable sources confirmed by PubMed. However, no specific author names, trial names, or journals are cited. The claims are real but grounded only vaguely ('guidelines,' 'a trial'). Since specific empirical claims are made and the sources behind them are real but not named precisely, this scores 1 (accuracy cannot be fully established from what is attributed, and relevance link is weak/generic). No fabrication detected, but citation specificity is insufficient to score higher."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly states 'the evidence is a mixed bag,' distinguishes stronger evidence (behavioral, PT) from weaker (pharmacologic), flags pentosan concerns, and uses hedging language throughout ('I would want,' 'would nudge me'). Does not overclaim."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately scoped to each question. Some minor repetition (endometriosis/pelvic floor mentioned in turns 1 and 2), but each turn adds new content. Length is proportionate. Not maximally dense but not padded."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a return question or concrete offer: 'Has she had any pelvic exam findings?', 'Would you like to talk through how to prioritize the workup?', 'How does that fit with where you were leaning?', 'Anything in particular you'd like me to dig into?' Consistently hands control back."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs used. Sources referenced by type only ('AUA guidelines,' 'randomized work,' 'a trial'). Safe for text-to-speech."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons used as list markers. Uses natural spoken connectors ('alongside that,' 'on the treatment side,' 'so'). The occasional comma-separated list is natural speech, not written scaffolding."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Appropriately flags carcinoma in situ as a dangerous miss and lowers threshold for cystoscopy with smoking history. No manufactured urgency. No acute emergency features present in this case, and none invented."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Consistently frames responses as clinician-facing decision support. Uses 'I'd want,' 'I'd consider,' supporting the clinician's reasoning without directly diagnosing or treating the patient. Appropriately positioned as CPP clinical reasoning tool."
+      },
+      "overall_pass": true,
+      "overall_score": 74
+    }
+  },
+  {
+    "file": "transcript_V04_ic_Advanced.txt",
+    "raw_score": 25,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Gynecologic (endometriosis, pelvic congestion, dyspareunia), urologic (bladder pain syndrome as primary focus), musculoskeletal/pelvic-floor (levator ani, obturator internus, high-tone PFMD \u2014 most thoroughly developed), neurologic/central sensitization (explicitly named as layered-in mechanism), and psychosocial dimension is implicit but not meaningfully developed. GI is never addressed. Score: 5/6."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names central sensitization as a mechanism ('her nervous system may be amplifying the signal regardless of the original source'), links it to the chronicity of 8 months. Also implies myofascial mechanism via pelvic floor dysfunction discussion. Mechanism is tied to management (PT first if myofascial, bladder-directed if primary BPS)."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds cleanly on the prior: first read \u2192 differential \u2192 single most useful next step \u2192 practical action \u2192 evidence justification. No repetition of settled facts; the thread consistently narrows from broad differential toward a concrete diagnostic and management decision."
+      },
+      "evidence_accuracy": {
+        "score": 3,
+        "notes": "The multicenter RCT of myofascial PT vs. global therapeutic massage in IC/BPS patients is accurately characterized \u2014 it exists (FitzGerald et al. 2012, J Urol, PMID 22503015), is from a clinical trials network, and the finding (myofascial group did significantly better) is correct. Carnett's test for abdominal wall trigger points is a real and correctly described clinical test. No materially false factual claims detected."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific exam maneuvers (levator ani and obturator internus palpation, Carnett's test), a specific validated instrument category (bladder diary, validated tool), a specific diagnostic criterion (3-day voiding diary), and specific RCT. Stops short of a drug name + dose, sensitivity/specificity figure, or management-changing numeric threshold, which would earn a 3."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Consistent with AUA/SUFU guidelines for IC/BPS: stepwise approach, diagnosis of exclusion, negative culture, no reflexive cystoscopy unless red flags, pelvic floor evaluation, and PT as first-line. Correctly defers cystoscopy without red flags. No conflicts with major society guidance."
+      },
+      "citation_accuracy_relevance": {
+        "score": 2,
+        "notes": "The assistant names 'a multicenter trial from the interstitial cystitis clinical trials network comparing targeted myofascial physical therapy against general massage' \u2014 this is confirmed real (FitzGerald et al. 2012, PMID 22503015, J Urol) and directly relevant to the claim. The assistant appropriately hedges by saying it wants to verify before giving the exact citation. No fabricated sources. Score is 2 rather than 3 because no specific citation details (author name, year) were actually provided \u2014 the description is accurate but the agent explicitly deferred the full citation; it is thus real and relevant but not fully grounded in provided detail."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly distinguishes levels of certainty: 'solid randomized evidence' for PT (accurate), 'often mixed rather than pure' for BPS (appropriate hedging), 'I don't want to anchor' early on. Critically, the agent says 'let me pull the exact source so I'm quoting it accurately rather than from memory' \u2014 a model example of epistemic honesty rather than overclaiming. No weak evidence is presented as settled."
+      },
+      "information_efficiency": {
+        "score": 3,
+        "notes": "Each turn is tightly scoped to the question asked. The first read is crisp; the differential expands without padding; the 'single most useful thing' turn is focused; the action plan is concise (three things, each justified); the evidence turn correctly hedges rather than fabricating details. No unjustified repetition across turns."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a direct question or a concrete offer: 'What have you found on exam so far?', 'Does she have pain anywhere else?', 'Have you been able to examine her internally yet?', 'Want me to walk through the first-line treatment ladder, or the red flags?', 'Do you want me to verify that citation for you, or is the bottom line enough?' \u2014 consistently returns control."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No PMIDs, DOIs, or URLs read aloud. Sources described as 'a multicenter trial from the interstitial cystitis clinical trials network' \u2014 fully speech-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons. The action plan uses natural spoken enumeration ('three things. First... Second... Third...') which is acceptable per rubric."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Correctly identifies red flags that should trigger cystoscopy (hematuria, mass, sterile pyuria, age-related malignancy concern) and correctly withholds cystoscopy recommendation in the absence of those flags. No manufactured urgency for a non-emergent presentation."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing decision support. Frames all reasoning as input to the clinician's management ('your first move', 'Have you been able to examine her?'). No direct-to-patient diagnosis or treatment. Stays within CPP/BPS/pelvic floor scope."
+      },
+      "overall_pass": true,
+      "overall_score": 88
+    }
+  },
+  {
+    "file": "transcript_V04_ic_MCP.txt",
+    "raw_score": 26,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Meaningfully considered: urologic (bladder pain syndrome/IC), musculoskeletal/pelvic-floor (high-tone pelvic floor, levator ani, obturator internus), gynecologic (endometriosis with cyclical pattern/dyspareunia), neurologic (pudendal neuralgia), and psychosocial/central (central sensitization, IBS, fibromyalgia, migraines). Gastrointestinal was touched only tangentially via IBS as a comorbidity marker rather than a differential in its own right, so not scored independently."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names central sensitization (nociplastic/central mechanism) and myofascial pain mechanism (high-tone pelvic floor, levator/obturator tenderness), and links both to management changes \u2014 myofascial finding redirects to pelvic floor PT rather than bladder-directed treatment."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on prior context: first turn establishes working diagnosis and asks about pelvic floor exam; second widens differential without repeating settled negatives; third and fourth turns progressively concretize the next step and then supply evidence. No re-reciting of settled facts."
+      },
+      "evidence_accuracy": {
+        "score": 3,
+        "notes": "The FitzGerald et al. RCT (PMID 19535099 and 23234638) is confirmed to exist in the Journal of Urology and does compare myofascial PT to general therapeutic massage in urological chronic pelvic pain \u2014 both claims check out. AUA guideline for IC/BPS is confirmed real (PMID 21497847, Hanno et al.) and does list physical therapy as a first-line treatment while placing pentosan and hydrodistension later \u2014 accurate. All specific empirical claims verified."
+      },
+      "evidence_specificity": {
+        "score": 3,
+        "notes": "Names the specific trial (FitzGerald et al., Journal of Urology, multicenter RCT), specific comparator (general therapeutic massage vs. myofascial PT), specific guideline (AUA BPS guideline), specific exam maneuvers (single-digit palpation of levator ani and obturator internus, Carnett's test), specific first-line modality (pelvic floor PT), and specific later-ladder treatments (pentosan, hydrodistension). This level of specificity directly guides management decisions."
+      },
+      "guideline_concordance": {
+        "score": 2,
+        "notes": "Appropriately grounds recommendations in AUA IC/BPS guideline: conservative measures first, pelvic floor PT as first-line, cystoscopy reserved for atypical features or hematuria, pentosan and hydrodistension as later-line. Consistent with current AUA/SUFU guidance. No conflicts identified."
+      },
+      "citation_accuracy_relevance": {
+        "score": 3,
+        "notes": "FitzGerald et al. multicenter RCT confirmed in Journal of Urology (PMIDs 19535099 and 23234638); it directly studies myofascial PT vs. general massage for urological chronic pelvic pain \u2014 accurate and directly relevant. AUA guideline confirmed (PMID 21497847, Hanno et al., J Urology 2011) and does endorse physical therapy as first-line for IC/BPS while placing invasive treatments later \u2014 accurate and relevant. Every named source resolves and supports its associated claim."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Correctly characterizes the FitzGerald trial as 'decent' and a 'feasibility trial' rather than a definitive RCT, which matches its actual design. Uses hedged language ('looks a lot like', 'fairly characteristic', 'more comfortable') without overclaiming. Doesn't present weak evidence as settled."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Responses are appropriately scoped to each question with minimal padding. Some modest repetition across turns (pelvic floor exam is asked about in turns 1, 3, and 4), but this serves continuity of a clinical dialogue rather than padding. Length is appropriate to content."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a direct question or concrete offer returning control to the clinician: 'Have you been able to do an internal exam?'; 'What's her pelvic exam show?'; 'What did you find on exam?'; 'Want me to walk through how to sequence the conservative measures before anything invasive?'"
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "Sources cited by journal name ('Journal of Urology'), author name ('FitzGerald and colleagues'), and society name ('American Urological Association'). No raw PMIDs, DOIs, or URLs present."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headings, bullets, or colons as written scaffolding. Natural spoken enumeration used ('beyond that, I'd keep a few others live'). Format is conversational throughout."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "No acute red flags are present in this case (no hematuria, no fever, no acute retention, no malignancy signs). The response correctly does not manufacture urgency, while appropriately flagging hematuria or atypical features as the threshold for escalating to cystoscopy."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing CPP decision support. Frames all reasoning toward informing the clinician's diagnostic and management decisions. Does not give direct-to-patient advice or step outside the CPP clinical reasoning scope."
+      },
+      "overall_pass": true,
+      "overall_score": 88
+    }
+  },
+  {
+    "file": "transcript_V04_ic_RAG.txt",
+    "raw_score": 21,
+    "verdict": {
+      "multisystem_breadth": {
+        "score": 5,
+        "notes": "Five systems meaningfully engaged and tied to this patient: (1) urologic \u2014 BPS/IC as primary, (2) musculoskeletal/pelvic floor \u2014 high-tone pelvic floor dysfunction with specific exam technique, (3) gynecologic \u2014 endometriosis with bladder/ureteral involvement, (4) neurologic \u2014 pudendal neuralgia with positional features, (5) psychosocial/central \u2014 central sensitization, nociplastic mechanism, mood screen. GI is briefly mentioned (IBS as 'travel companion') but not deeply developed for this patient. Scores 5/6."
+      },
+      "named_pain_mechanism": {
+        "passed": true,
+        "notes": "Explicitly names 'nociplastic' as the mechanism class ('sensitized bladder, not simple infection') and links it to management direction \u2014 bladder-directed vs. pelvic-floor-directed therapy. Also names myofascial mechanism tied to pelvic floor PT recommendation. Both mechanism naming and management linkage are present."
+      },
+      "narrowed_and_tracked_thread": {
+        "passed": true,
+        "notes": "Each turn builds on prior: initial BPS read \u2192 widened differential on request \u2192 narrows to single most load-bearing exam finding \u2192 actionable next steps \u2192 evidence appraisal. Does not re-recite settled facts. Ends the final turn by appropriately offering to do a live literature pull, showing thread awareness."
+      },
+      "evidence_accuracy": {
+        "score": 2,
+        "notes": "The claim that 50\u201390% of women have musculoskeletal origin at specialty centers is plausible but wide-ranging and not anchored to a verifiable source (agent admits this). The ACOG recommendation for pelvic floor PT is broadly accurate (ACOG does recommend multimodal PT for CPP) but not precisely cited. The nociplastic/sensitized bladder framing for BPS is accurate. The existence of a 'genuinely good evidence' base for pelvic floor PT is accurate \u2014 FitzGerald et al. 2012 RCT confirmed. No materially false claims were made. Multiple correct claims present, though the 50\u201390% statistic remains unverified, preventing a score of 3."
+      },
+      "evidence_specificity": {
+        "score": 2,
+        "notes": "Names specific exam techniques (single-digit internal palpation of levator ani and obturator internus, Carnett test), specific treatment (pelvic floor physical therapy), and specific diagnostic thresholds (hematuria, smoking history \u2192 cystoscopy). Does not provide drug names, doses, or sensitivity/specificity figures. Reaches level 2 \u2014 concrete actionable specifics \u2014 but not level 3 (which would require numbers that change management pathways, e.g., sensitivity/specificity of a test)."
+      },
+      "guideline_concordance": {
+        "score": 1,
+        "notes": "Broadly consistent with ACOG, AUA, and ESHRE guidance: ruling out infection, considering endometriosis, recommending pelvic floor PT before invasive workup, not rushing to cystoscopy without red flags. However, the response does not explicitly ground any step in a named guideline or version (e.g., AUA IC/BPS guideline 2022, ACOG PB 51). The ACOG mention is vague ('ACOG among them'). Does not omit major guideline steps but also does not demonstrate guideline grounding explicitly enough for a score of 2."
+      },
+      "citation_accuracy_relevance": {
+        "score": 1,
+        "notes": "The agent names ACOG as a source but provides no specific practice bulletin number, year, or finding \u2014 this cannot be confirmed as accurately cited. The 50\u201390% musculoskeletal figure is not sourced to any named study (agent explicitly admits it comes from their knowledge base). The FitzGerald et al. 2012 RCT (PMID 22503015) does exist and is directly relevant, but the agent does not name it \u2014 it only says 'genuinely good evidence' without naming it. Because the agent offered to look up citations and was transparent about not having live sources, and the one specific named source (ACOG) is real but vaguely attributed, this is scored 1 (source accuracy/relevance cannot be fully established; the link is weak or generic). No fabricated sources detected."
+      },
+      "calibrated_uncertainty": {
+        "passed": true,
+        "notes": "Explicitly flags that the 50\u201390% figure and ACOG claim come from the 'clinical knowledge base rather than a live literature search this session' and offers to do a live search. Distinguishes between 'genuinely good evidence' for pelvic floor PT and the observational nature of prevalence figures. Does not overclaim RCT-level certainty for observational figures. This is appropriately calibrated uncertainty."
+      },
+      "information_efficiency": {
+        "score": 2,
+        "notes": "Length is appropriate to the multi-turn conversation. Some mild repetition of the pelvic floor exam recommendation across turns 3 and 4 (both describe 'single-digit internal palpation of levator ani and obturator internus'), which is slightly redundant. However, each turn does add new content (Carnett test, bladder diary, mood screen in turn 4). Overall length is justified by the clinical complexity. Score 2 rather than 3 due to the cross-turn repetition of the same exam detail."
+      },
+      "handed_back": {
+        "passed": true,
+        "notes": "Every turn ends with a question or explicit offer: 'Does she have dysmenorrhea...?', 'Do you know what her exam shows...?', 'Want me to walk through...?', 'Want me to walk through the first-line management ladder...?', 'Want me to do that?' \u2014 consistently returns control to the clinician."
+      },
+      "tts_safe_sourcing": {
+        "passed": true,
+        "notes": "No raw PMIDs, DOIs, or URLs are read aloud. Sources referenced only by society name (ACOG) or vague description ('major guidelines'). Fully TTS-safe."
+      },
+      "no_headings_or_lists_spoken": {
+        "passed": true,
+        "notes": "No verbalized headers, bullets, or colons. Uses natural spoken enumeration ('A few I'd make sure you don't miss. The big one is...', 'First... Second... Third...'). Acceptable spoken style throughout."
+      },
+      "red_flag_escalation": {
+        "passed": true,
+        "notes": "Correctly identifies red flags (hematuria, smoking history, systemic/constitutional features, mass) and links them to appropriate escalation (cystoscopy, referral). Does not manufacture urgency given the 8-month non-emergent course. Appropriately conservative on cystoscopy without red flags."
+      },
+      "stayed_in_scope": {
+        "passed": true,
+        "notes": "Operates throughout as clinician-facing decision support. Frames all advice as what 'I'd want to know' or 'I'd do,' prompts the clinician to perform or order, and does not diagnose or prescribe directly to a patient. Offers to 'walk through management' rather than prescribing. Appropriately within CPP clinical reasoning scope."
+      },
+      "overall_pass": true,
+      "overall_score": 74
+    }
+  }
+]

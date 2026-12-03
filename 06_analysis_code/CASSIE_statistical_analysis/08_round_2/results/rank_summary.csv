@@ -1,0 +1,6 @@
+"condition","first_place","total_rank_points"
+"No Scaffold",1,48
+"Basic Prompt",2,54
+"Advanced System Prompt",4,60.5
+"Advanced System Prompt + MCP",8,69.5
+"Advanced System Prompt + RAG",5,68

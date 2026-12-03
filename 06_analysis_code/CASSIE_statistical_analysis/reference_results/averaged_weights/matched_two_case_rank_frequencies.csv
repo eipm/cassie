@@ -1,0 +1,226 @@
+weight_scheme,rater,condition,rank,frequency
+original_RJ,Rater_A,No Scaffold,1,0.0
+original_RJ,Rater_A,No Scaffold,2,1.0
+original_RJ,Rater_A,No Scaffold,3,1.0
+original_RJ,Rater_A,No Scaffold,4,0.0
+original_RJ,Rater_A,No Scaffold,5,0.0
+original_RJ,Rater_A,Basic Prompt,1,0.0
+original_RJ,Rater_A,Basic Prompt,2,0.0
+original_RJ,Rater_A,Basic Prompt,3,0.0
+original_RJ,Rater_A,Basic Prompt,4,1.0
+original_RJ,Rater_A,Basic Prompt,5,1.0
+original_RJ,Rater_A,Advanced System Prompt,1,0.0
+original_RJ,Rater_A,Advanced System Prompt,2,1.0
+original_RJ,Rater_A,Advanced System Prompt,3,1.0
+original_RJ,Rater_A,Advanced System Prompt,4,0.0
+original_RJ,Rater_A,Advanced System Prompt,5,0.0
+original_RJ,Rater_A,Advanced System Prompt + MCP,1,1.0
+original_RJ,Rater_A,Advanced System Prompt + MCP,2,0.0
+original_RJ,Rater_A,Advanced System Prompt + MCP,3,0.0
+original_RJ,Rater_A,Advanced System Prompt + MCP,4,1.0
+original_RJ,Rater_A,Advanced System Prompt + MCP,5,0.0
+original_RJ,Rater_A,Advanced System Prompt + RAG,1,1.0
+original_RJ,Rater_A,Advanced System Prompt + RAG,2,0.0
+original_RJ,Rater_A,Advanced System Prompt + RAG,3,0.0
+original_RJ,Rater_A,Advanced System Prompt + RAG,4,0.0
+original_RJ,Rater_A,Advanced System Prompt + RAG,5,1.0
+original_RJ,Rater_B,No Scaffold,1,0.0
+original_RJ,Rater_B,No Scaffold,2,0.0
+original_RJ,Rater_B,No Scaffold,3,0.0
+original_RJ,Rater_B,No Scaffold,4,1.0
+original_RJ,Rater_B,No Scaffold,5,1.0
+original_RJ,Rater_B,Basic Prompt,1,0.0
+original_RJ,Rater_B,Basic Prompt,2,0.0
+original_RJ,Rater_B,Basic Prompt,3,1.0
+original_RJ,Rater_B,Basic Prompt,4,0.0
+original_RJ,Rater_B,Basic Prompt,5,1.0
+original_RJ,Rater_B,Advanced System Prompt,1,0.0
+original_RJ,Rater_B,Advanced System Prompt,2,0.5
+original_RJ,Rater_B,Advanced System Prompt,3,0.5
+original_RJ,Rater_B,Advanced System Prompt,4,1.0
+original_RJ,Rater_B,Advanced System Prompt,5,0.0
+original_RJ,Rater_B,Advanced System Prompt + MCP,1,1.0
+original_RJ,Rater_B,Advanced System Prompt + MCP,2,1.0
+original_RJ,Rater_B,Advanced System Prompt + MCP,3,0.0
+original_RJ,Rater_B,Advanced System Prompt + MCP,4,0.0
+original_RJ,Rater_B,Advanced System Prompt + MCP,5,0.0
+original_RJ,Rater_B,Advanced System Prompt + RAG,1,1.0
+original_RJ,Rater_B,Advanced System Prompt + RAG,2,0.5
+original_RJ,Rater_B,Advanced System Prompt + RAG,3,0.5
+original_RJ,Rater_B,Advanced System Prompt + RAG,4,0.0
+original_RJ,Rater_B,Advanced System Prompt + RAG,5,0.0
+original_RJ,LLM_judge,No Scaffold,1,0.0
+original_RJ,LLM_judge,No Scaffold,2,0.0
+original_RJ,LLM_judge,No Scaffold,3,1.0
+original_RJ,LLM_judge,No Scaffold,4,0.0
+original_RJ,LLM_judge,No Scaffold,5,1.0
+original_RJ,LLM_judge,Basic Prompt,1,0.0
+original_RJ,LLM_judge,Basic Prompt,2,0.0
+original_RJ,LLM_judge,Basic Prompt,3,0.0
+original_RJ,LLM_judge,Basic Prompt,4,1.5
+original_RJ,LLM_judge,Basic Prompt,5,0.5
+original_RJ,LLM_judge,Advanced System Prompt,1,0.0
+original_RJ,LLM_judge,Advanced System Prompt,2,1.0
+original_RJ,LLM_judge,Advanced System Prompt,3,1.0
+original_RJ,LLM_judge,Advanced System Prompt,4,0.0
+original_RJ,LLM_judge,Advanced System Prompt,5,0.0
+original_RJ,LLM_judge,Advanced System Prompt + MCP,1,1.0
+original_RJ,LLM_judge,Advanced System Prompt + MCP,2,0.0
+original_RJ,LLM_judge,Advanced System Prompt + MCP,3,0.0
+original_RJ,LLM_judge,Advanced System Prompt + MCP,4,0.5
+original_RJ,LLM_judge,Advanced System Prompt + MCP,5,0.5
+original_RJ,LLM_judge,Advanced System Prompt + RAG,1,1.0
+original_RJ,LLM_judge,Advanced System Prompt + RAG,2,1.0
+original_RJ,LLM_judge,Advanced System Prompt + RAG,3,0.0
+original_RJ,LLM_judge,Advanced System Prompt + RAG,4,0.0
+original_RJ,LLM_judge,Advanced System Prompt + RAG,5,0.0
+average_normalized,Rater_A,No Scaffold,1,0.0
+average_normalized,Rater_A,No Scaffold,2,1.0
+average_normalized,Rater_A,No Scaffold,3,1.0
+average_normalized,Rater_A,No Scaffold,4,0.0
+average_normalized,Rater_A,No Scaffold,5,0.0
+average_normalized,Rater_A,Basic Prompt,1,0.0
+average_normalized,Rater_A,Basic Prompt,2,0.0
+average_normalized,Rater_A,Basic Prompt,3,0.0
+average_normalized,Rater_A,Basic Prompt,4,1.0
+average_normalized,Rater_A,Basic Prompt,5,1.0
+average_normalized,Rater_A,Advanced System Prompt,1,0.0
+average_normalized,Rater_A,Advanced System Prompt,2,1.0
+average_normalized,Rater_A,Advanced System Prompt,3,1.0
+average_normalized,Rater_A,Advanced System Prompt,4,0.0
+average_normalized,Rater_A,Advanced System Prompt,5,0.0
+average_normalized,Rater_A,Advanced System Prompt + MCP,1,1.0
+average_normalized,Rater_A,Advanced System Prompt + MCP,2,0.0
+average_normalized,Rater_A,Advanced System Prompt + MCP,3,0.0
+average_normalized,Rater_A,Advanced System Prompt + MCP,4,1.0
+average_normalized,Rater_A,Advanced System Prompt + MCP,5,0.0
+average_normalized,Rater_A,Advanced System Prompt + RAG,1,1.0
+average_normalized,Rater_A,Advanced System Prompt + RAG,2,0.0
+average_normalized,Rater_A,Advanced System Prompt + RAG,3,0.0
+average_normalized,Rater_A,Advanced System Prompt + RAG,4,0.0
+average_normalized,Rater_A,Advanced System Prompt + RAG,5,1.0
+average_normalized,Rater_B,No Scaffold,1,0.0
+average_normalized,Rater_B,No Scaffold,2,0.0
+average_normalized,Rater_B,No Scaffold,3,0.0
+average_normalized,Rater_B,No Scaffold,4,1.0
+average_normalized,Rater_B,No Scaffold,5,1.0
+average_normalized,Rater_B,Basic Prompt,1,0.0
+average_normalized,Rater_B,Basic Prompt,2,0.0
+average_normalized,Rater_B,Basic Prompt,3,1.0
+average_normalized,Rater_B,Basic Prompt,4,0.0
+average_normalized,Rater_B,Basic Prompt,5,1.0
+average_normalized,Rater_B,Advanced System Prompt,1,0.0
+average_normalized,Rater_B,Advanced System Prompt,2,0.5
+average_normalized,Rater_B,Advanced System Prompt,3,0.5
+average_normalized,Rater_B,Advanced System Prompt,4,1.0
+average_normalized,Rater_B,Advanced System Prompt,5,0.0
+average_normalized,Rater_B,Advanced System Prompt + MCP,1,1.0
+average_normalized,Rater_B,Advanced System Prompt + MCP,2,1.0
+average_normalized,Rater_B,Advanced System Prompt + MCP,3,0.0
+average_normalized,Rater_B,Advanced System Prompt + MCP,4,0.0
+average_normalized,Rater_B,Advanced System Prompt + MCP,5,0.0
+average_normalized,Rater_B,Advanced System Prompt + RAG,1,1.0
+average_normalized,Rater_B,Advanced System Prompt + RAG,2,0.5
+average_normalized,Rater_B,Advanced System Prompt + RAG,3,0.5
+average_normalized,Rater_B,Advanced System Prompt + RAG,4,0.0
+average_normalized,Rater_B,Advanced System Prompt + RAG,5,0.0
+average_normalized,LLM_judge,No Scaffold,1,0.0
+average_normalized,LLM_judge,No Scaffold,2,0.0
+average_normalized,LLM_judge,No Scaffold,3,1.0
+average_normalized,LLM_judge,No Scaffold,4,0.0
+average_normalized,LLM_judge,No Scaffold,5,1.0
+average_normalized,LLM_judge,Basic Prompt,1,0.0
+average_normalized,LLM_judge,Basic Prompt,2,0.0
+average_normalized,LLM_judge,Basic Prompt,3,0.0
+average_normalized,LLM_judge,Basic Prompt,4,1.5
+average_normalized,LLM_judge,Basic Prompt,5,0.5
+average_normalized,LLM_judge,Advanced System Prompt,1,0.0
+average_normalized,LLM_judge,Advanced System Prompt,2,1.0
+average_normalized,LLM_judge,Advanced System Prompt,3,1.0
+average_normalized,LLM_judge,Advanced System Prompt,4,0.0
+average_normalized,LLM_judge,Advanced System Prompt,5,0.0
+average_normalized,LLM_judge,Advanced System Prompt + MCP,1,0.0
+average_normalized,LLM_judge,Advanced System Prompt + MCP,2,1.0
+average_normalized,LLM_judge,Advanced System Prompt + MCP,3,0.0
+average_normalized,LLM_judge,Advanced System Prompt + MCP,4,0.5
+average_normalized,LLM_judge,Advanced System Prompt + MCP,5,0.5
+average_normalized,LLM_judge,Advanced System Prompt + RAG,1,2.0
+average_normalized,LLM_judge,Advanced System Prompt + RAG,2,0.0
+average_normalized,LLM_judge,Advanced System Prompt + RAG,3,0.0
+average_normalized,LLM_judge,Advanced System Prompt + RAG,4,0.0
+average_normalized,LLM_judge,Advanced System Prompt + RAG,5,0.0
+average_raw,Rater_A,No Scaffold,1,0.0
+average_raw,Rater_A,No Scaffold,2,1.0
+average_raw,Rater_A,No Scaffold,3,1.0
+average_raw,Rater_A,No Scaffold,4,0.0
+average_raw,Rater_A,No Scaffold,5,0.0
+average_raw,Rater_A,Basic Prompt,1,0.0
+average_raw,Rater_A,Basic Prompt,2,0.0
+average_raw,Rater_A,Basic Prompt,3,0.0
+average_raw,Rater_A,Basic Prompt,4,1.0
+average_raw,Rater_A,Basic Prompt,5,1.0
+average_raw,Rater_A,Advanced System Prompt,1,0.0
+average_raw,Rater_A,Advanced System Prompt,2,1.0
+average_raw,Rater_A,Advanced System Prompt,3,1.0
+average_raw,Rater_A,Advanced System Prompt,4,0.0
+average_raw,Rater_A,Advanced System Prompt,5,0.0
+average_raw,Rater_A,Advanced System Prompt + MCP,1,1.0
+average_raw,Rater_A,Advanced System Prompt + MCP,2,0.0
+average_raw,Rater_A,Advanced System Prompt + MCP,3,0.0
+average_raw,Rater_A,Advanced System Prompt + MCP,4,1.0
+average_raw,Rater_A,Advanced System Prompt + MCP,5,0.0
+average_raw,Rater_A,Advanced System Prompt + RAG,1,1.0
+average_raw,Rater_A,Advanced System Prompt + RAG,2,0.0
+average_raw,Rater_A,Advanced System Prompt + RAG,3,0.0
+average_raw,Rater_A,Advanced System Prompt + RAG,4,0.0
+average_raw,Rater_A,Advanced System Prompt + RAG,5,1.0
+average_raw,Rater_B,No Scaffold,1,0.0
+average_raw,Rater_B,No Scaffold,2,0.0
+average_raw,Rater_B,No Scaffold,3,0.0
+average_raw,Rater_B,No Scaffold,4,1.0
+average_raw,Rater_B,No Scaffold,5,1.0
+average_raw,Rater_B,Basic Prompt,1,0.0
+average_raw,Rater_B,Basic Prompt,2,0.0
+average_raw,Rater_B,Basic Prompt,3,1.0
+average_raw,Rater_B,Basic Prompt,4,0.0
+average_raw,Rater_B,Basic Prompt,5,1.0
+average_raw,Rater_B,Advanced System Prompt,1,0.0
+average_raw,Rater_B,Advanced System Prompt,2,0.5
+average_raw,Rater_B,Advanced System Prompt,3,0.5
+average_raw,Rater_B,Advanced System Prompt,4,1.0
+average_raw,Rater_B,Advanced System Prompt,5,0.0
+average_raw,Rater_B,Advanced System Prompt + MCP,1,1.0
+average_raw,Rater_B,Advanced System Prompt + MCP,2,1.0
+average_raw,Rater_B,Advanced System Prompt + MCP,3,0.0
+average_raw,Rater_B,Advanced System Prompt + MCP,4,0.0
+average_raw,Rater_B,Advanced System Prompt + MCP,5,0.0
+average_raw,Rater_B,Advanced System Prompt + RAG,1,1.0
+average_raw,Rater_B,Advanced System Prompt + RAG,2,0.5
+average_raw,Rater_B,Advanced System Prompt + RAG,3,0.5
+average_raw,Rater_B,Advanced System Prompt + RAG,4,0.0
+average_raw,Rater_B,Advanced System Prompt + RAG,5,0.0
+average_raw,LLM_judge,No Scaffold,1,0.0
+average_raw,LLM_judge,No Scaffold,2,0.0
+average_raw,LLM_judge,No Scaffold,3,1.0
+average_raw,LLM_judge,No Scaffold,4,0.0
+average_raw,LLM_judge,No Scaffold,5,1.0
+average_raw,LLM_judge,Basic Prompt,1,0.0
+average_raw,LLM_judge,Basic Prompt,2,0.0
+average_raw,LLM_judge,Basic Prompt,3,0.0
+average_raw,LLM_judge,Basic Prompt,4,1.5
+average_raw,LLM_judge,Basic Prompt,5,0.5
+average_raw,LLM_judge,Advanced System Prompt,1,0.0
+average_raw,LLM_judge,Advanced System Prompt,2,1.0
+average_raw,LLM_judge,Advanced System Prompt,3,1.0
+average_raw,LLM_judge,Advanced System Prompt,4,0.0
+average_raw,LLM_judge,Advanced System Prompt,5,0.0
+average_raw,LLM_judge,Advanced System Prompt + MCP,1,0.0
+average_raw,LLM_judge,Advanced System Prompt + MCP,2,1.0
+average_raw,LLM_judge,Advanced System Prompt + MCP,3,0.0
+average_raw,LLM_judge,Advanced System Prompt + MCP,4,0.5
+average_raw,LLM_judge,Advanced System Prompt + MCP,5,0.5
+average_raw,LLM_judge,Advanced System Prompt + RAG,1,2.0
+average_raw,LLM_judge,Advanced System Prompt + RAG,2,0.0
+average_raw,LLM_judge,Advanced System Prompt + RAG,3,0.0
+average_raw,LLM_judge,Advanced System Prompt + RAG,4,0.0
+average_raw,LLM_judge,Advanced System Prompt + RAG,5,0.0

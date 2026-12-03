@@ -1,0 +1,373 @@
+{
+  "file": "transcript_V08_pvd_RAG.txt",
+  "input_sha256": "7a1b2c8db46032c1a3db12ff8e17c0df63ecc70d2e22b0526e6ff480d5de28ae",
+  "scored_at": "2026-11-30T09:17:46.511875-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 5,
+      "notes": "Gynecologic (endometriosis/adenomyosis mentioned), musculoskeletal/pelvic-floor (levator ani, abdominal wall, Carnett's test, high-tone floor), neurologic/nociplastic (central sensitization overlay named), vascular/venous (congestion syndrome as primary), and psychosocial (mood screening, overlap conditions). Urologic and GI are not meaningfully engaged. Five systems genuinely tied to this patient."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Names nociceptive (venous distension), nociplastic/central sensitization overlay, and myofascial \u2014 all three linked to management direction (treat veins vs. pelvic floor PT vs. central sensitization screening). Mechanism-to-management link is explicit."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds directly on the prior: initial read \u2192 differential exploration \u2192 single next step \u2192 practical action sequence \u2192 evidence appraisal. Avoids re-asking settled facts and updates focus appropriately across all five turns."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The claim that venography is the definitive diagnostic investigation for PCS and that standard supine ultrasound misses dilated veins is accurate and consistent with published literature (PMID 37076700 and 38929881 support the venous imaging approach). The acknowledgment that RCT evidence for embolization is limited is honest and correct \u2014 no true RCT was found in PubMed. The 'multimodal physical therapy can improve pelvic floor muscle function and morphometry' claim is vague and no source is cited; 'morphometry' is an unusual framing that is not clearly verifiable. No materially false assertions, but the morphometry claim is imprecise. Scores 2 for at least one correct specific claim (venography), no outright false claims."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Names specific maneuvers (Carnett's test, levator palpation, standing-position Doppler, cross-sectional venography), names ovarian vein embolization as the intervention and interventional radiology as the referral. These are concrete and actionable. Does not reach level 3 \u2014 no sensitivity/specificity figures, no drug names or doses, no numeric thresholds that would change management uniquely for this patient."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "The sequence (physical exam \u2192 dedicated venous imaging \u2192 embolization if confirmed) is broadly consistent with CPP management principles and with what ESHRE/ACOG/AUGS guidance supports. The recommendation for pelvic floor PT and multidisciplinary approach aligns with guideline principles. However, no specific guideline is named or grounded (ESHRE 2022 endometriosis guideline, ACOG Practice Bulletin, etc.), and the evidence appraisal turn misses the opportunity to cite actual guideline-endorsed steps. Scores 1 for broadly consistent but not explicitly grounded."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "No specific citation, author, trial name, or PMID is named anywhere in the response. The assistant makes several specific empirical claims (venography as definitive investigation, PT improving morphometry, guidelines 'strongly advocating' early PT) without attaching any named source. Under the rubric: specific facts asserted as settled but grounded in no named source \u2192 score 1. The explicit disclaimer about lacking RCT data is appropriately honest, but the other ungrounded claims prevent a higher score. No fabricated sources, but no accurate and relevant citations provided either."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Explicitly states 'the knowledge base doesn't have specific RCT data on ovarian vein embolization' and labels it 'widely accepted' rather than evidence-based. Distinguishes the venography claim as 'considered the definitive investigation' (expert consensus framing) from the PT claim. Flags the multisystem coexistence rationale as mechanism-based reasoning. Uncertainty is appropriately calibrated throughout the conversation \u2014 does not overclaim any of the evidence."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "The final 'evidence' turn is slightly padded \u2014 the opening 'That's a great question, and it highlights the complexity of chronic pelvic pain' is filler. The substance is appropriately dense in earlier turns. The last turn's structure (venography \u2192 embolization \u2192 PT \u2192 multi-system reasoning) is logical but slightly repetitive of prior turns. Overall length is appropriate to content across the conversation; minor inefficiency in turn 5."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a concrete question or offer: 'Do you want to talk through...?', 'Want to go through the focused maneuvers...?', 'Want to talk through how to confirm the congestion side next?', 'Want me to go into what would make embolization worth pursuing...?', 'What else would you like to discuss?' Control is consistently returned."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No PMIDs, DOIs, URLs, or long ID strings appear anywhere in the response. References are made in plain clinical language ('interventional radiology', 'multimodal physical therapy', 'guidelines'). Fully TTS-safe."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons. Uses natural spoken enumeration: 'First... Second... Third...', 'A few I'd genuinely keep on the table.' Appropriate for a conversational clinical reasoning format."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute red flags are present in this case (chronic 2-year history, no fever, no acute bleeding, no neurologic compromise mentioned). The assistant correctly does not manufacture urgency. The focus remains on appropriate workup sequencing rather than emergency escalation."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates entirely as clinician-facing CPP decision support. Addresses clinician questions about differential, next steps, exam maneuvers, imaging, referral, and evidence quality. Does not diagnose or treat the patient directly, and does not go outside the CPP domain."
+    }
+  },
+  "raw_score": 21,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic congestion syndrome venography diagnosis gold standard"
+      },
+      "output": {
+        "pmids": [
+          "41753340",
+          "40299981",
+          "32809625",
+          "37284115",
+          "37190955"
+        ],
+        "total_found": "14"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ovarian vein embolization randomized controlled trial pelvic congestion syndrome"
+      },
+      "output": {
+        "pmids": [
+          "42142850"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy chronic pelvic pain randomized trial"
+      },
+      "output": {
+        "pmids": [
+          "42893217",
+          "42807926",
+          "42770318",
+          "42604487",
+          "42471678"
+        ],
+        "total_found": "55"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor muscle physical therapy morphometry function improvement evidence"
+      },
+      "output": {
+        "pmids": [
+          "41194089",
+          "39142363"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42142850"
+      },
+      "output": {
+        "pmid": "42142850",
+        "title": "Comparative study between foam sclerotherapy and sandwich technique for management of ovarian vein reflux.",
+        "authors": "Zaied MM, Sharaf El-Din MK, Ismail TA",
+        "journal": "Journal of vascular surgery. Venous and lymphatic disorders",
+        "year": "2026",
+        "doi": "10.1016/j.jvsv.2026.102527"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ACOG ESHRE chronic pelvic pain guidelines pelvic floor physiotherapy recommendation"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Carnett test abdominal wall pain myofascial pelvic pain"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ESHRE endometriosis guideline 2022 chronic pelvic pain management"
+      },
+      "output": {
+        "pmids": [
+          "38243752",
+          "36514039",
+          "36375827",
+          "35350465"
+        ],
+        "total_found": "4"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic congestion syndrome standing Doppler ultrasound diagnosis ovarian vein dilation"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "nociplastic central sensitization chronic pelvic pain women"
+      },
+      "output": {
+        "pmids": [
+          "42941690",
+          "42782526",
+          "42365867",
+          "41899332",
+          "41890200"
+        ],
+        "total_found": "16"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "38243752"
+      },
+      "output": {
+        "pmid": "38243752",
+        "title": "Two-year efficacy and safety of relugolix combination therapy in women with endometriosis-associated pain: SPIRIT open-label extension study.",
+        "authors": "Becker CM, Johnson NP, As-Sanie S",
+        "journal": "Human reproduction (Oxford, England)",
+        "year": "2024",
+        "doi": "10.1093/humrep/dead263"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy multimodal morphometry tone normalization"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ovarian vein embolization pelvic congestion pain outcomes evidence"
+      },
+      "output": {
+        "pmids": [
+          "42119721",
+          "38929881",
+          "37076700",
+          "35414262",
+          "32283303"
+        ],
+        "total_found": "8"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42119721"
+      },
+      "output": {
+        "pmid": "42119721",
+        "title": "Pelvic Congestion Syndrome: Retrospective Analysis Single-Institution Series Reported in Latin America (2019-2023).",
+        "authors": "Garc\u00eda Valencia LF, Bernal AF, Bautista C",
+        "journal": "Annals of vascular surgery",
+        "year": "2026",
+        "doi": "10.1016/j.avsg.2026.04.060"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "38929881"
+      },
+      "output": {
+        "pmid": "38929881",
+        "title": "Chronic Pelvic Pain in Congestion Pelvic Syndrome: Clinical Impact and Electromyography Pelvic Floor Activity Prior to and after Endovascular Treatment.",
+        "authors": "Corvino F, Giurazza F, Coppola M",
+        "journal": "Journal of personalized medicine",
+        "year": "2024",
+        "doi": "10.3390/jpm14060661"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "37076700"
+      },
+      "output": {
+        "pmid": "37076700",
+        "title": "Pelvic venous congestion syndrome: female venous congestive syndromes and endovascular treatment options.",
+        "authors": "Kashef E, Evans E, Patel N",
+        "journal": "CVIR endovascular",
+        "year": "2023",
+        "doi": "10.1186/s42155-023-00365-y"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

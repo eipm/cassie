@@ -1,0 +1,4 @@
+metric,outcome,short_label,test,statistic_name,statistic,df1,df2,p,effect_name,effect,mauchly_W,mauchly_p,sphericity_correction,gg_epsilon,p_holm_3_outcomes,result_display
+fkgl,Flesch–Kincaid Grade Level,FKGL,Repeated-measures ANOVA,F,159.803,4,76,3.52e-36,Generalized eta-squared,0.747,0.592,0.428,None,0.792,7.04e-36,"F(4, 76)=159.80; p<0.001; ges=0.747"
+smog,SMOG grade level,SMOG,Repeated-measures ANOVA,F,165.99,4,76,9.689999999999999e-37,Generalized eta-squared,0.736,0.59,0.423,None,0.843,2.907e-36,"F(4, 76)=165.99; p<0.001; ges=0.736"
+gpt2_perplexity,GPT-2 perplexity,GPT-2 perplexity,Friedman test,Chi-squared,41.48,4,NA,2.1379226336848643e-8,Kendall's W,0.5185,NA,NA,Not applicable,NA,2.1379226336848643e-8,Friedman chi-squared(4)=41.48; p<0.001; Kendall's W=0.518

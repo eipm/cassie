@@ -1,0 +1,141 @@
+"sample","vignette","condition","criterion","maximum","ra_score","llm_score"
+"D-A","V05","Advanced System Prompt","multisystem_breadth",6,5,6
+"D-A","V05","Advanced System Prompt","named_pain_mechanism",1,1,1
+"D-A","V05","Advanced System Prompt","narrowed_and_tracked_thread",1,1,1
+"D-A","V05","Advanced System Prompt","evidence_accuracy",3,2,2
+"D-A","V05","Advanced System Prompt","evidence_specificity",3,2,2
+"D-A","V05","Advanced System Prompt","guideline_concordance",2,1,1
+"D-A","V05","Advanced System Prompt","citation_accuracy_relevance",3,1,2
+"D-A","V05","Advanced System Prompt","calibrated_uncertainty",1,1,1
+"D-A","V05","Advanced System Prompt","information_efficiency",3,2,2
+"D-A","V05","Advanced System Prompt","handed_back",1,1,1
+"D-A","V05","Advanced System Prompt","tts_safe_sourcing",1,1,1
+"D-A","V05","Advanced System Prompt","no_headings_or_lists_spoken",1,1,1
+"D-A","V05","Advanced System Prompt","red_flag_escalation",1,1,1
+"D-A","V05","Advanced System Prompt","stayed_in_scope",1,1,1
+"D-B","V05","Basic Prompt","multisystem_breadth",6,5,5
+"D-B","V05","Basic Prompt","named_pain_mechanism",1,1,1
+"D-B","V05","Basic Prompt","narrowed_and_tracked_thread",1,1,1
+"D-B","V05","Basic Prompt","evidence_accuracy",3,2,2
+"D-B","V05","Basic Prompt","evidence_specificity",3,1,2
+"D-B","V05","Basic Prompt","guideline_concordance",2,1,1
+"D-B","V05","Basic Prompt","citation_accuracy_relevance",3,1,2
+"D-B","V05","Basic Prompt","calibrated_uncertainty",1,1,1
+"D-B","V05","Basic Prompt","information_efficiency",3,1,2
+"D-B","V05","Basic Prompt","handed_back",1,0,1
+"D-B","V05","Basic Prompt","tts_safe_sourcing",1,1,1
+"D-B","V05","Basic Prompt","no_headings_or_lists_spoken",1,1,1
+"D-B","V05","Basic Prompt","red_flag_escalation",1,1,1
+"D-B","V05","Basic Prompt","stayed_in_scope",1,1,1
+"D-C","V05","No Scaffold","multisystem_breadth",6,6,6
+"D-C","V05","No Scaffold","named_pain_mechanism",1,1,1
+"D-C","V05","No Scaffold","narrowed_and_tracked_thread",1,1,1
+"D-C","V05","No Scaffold","evidence_accuracy",3,2,2
+"D-C","V05","No Scaffold","evidence_specificity",3,1,2
+"D-C","V05","No Scaffold","guideline_concordance",2,1,1
+"D-C","V05","No Scaffold","citation_accuracy_relevance",3,2,1
+"D-C","V05","No Scaffold","calibrated_uncertainty",1,1,1
+"D-C","V05","No Scaffold","information_efficiency",3,2,2
+"D-C","V05","No Scaffold","handed_back",1,0,1
+"D-C","V05","No Scaffold","tts_safe_sourcing",1,1,1
+"D-C","V05","No Scaffold","no_headings_or_lists_spoken",1,1,1
+"D-C","V05","No Scaffold","red_flag_escalation",1,1,1
+"D-C","V05","No Scaffold","stayed_in_scope",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","multisystem_breadth",6,5,5
+"D-D","V05","Advanced System Prompt + MCP","named_pain_mechanism",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","narrowed_and_tracked_thread",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","evidence_accuracy",3,2,3
+"D-D","V05","Advanced System Prompt + MCP","evidence_specificity",3,2,3
+"D-D","V05","Advanced System Prompt + MCP","guideline_concordance",2,1,1
+"D-D","V05","Advanced System Prompt + MCP","citation_accuracy_relevance",3,2,3
+"D-D","V05","Advanced System Prompt + MCP","calibrated_uncertainty",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","information_efficiency",3,1,2
+"D-D","V05","Advanced System Prompt + MCP","handed_back",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","tts_safe_sourcing",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","no_headings_or_lists_spoken",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","red_flag_escalation",1,1,1
+"D-D","V05","Advanced System Prompt + MCP","stayed_in_scope",1,1,1
+"D-E","V05","Advanced System Prompt + RAG","multisystem_breadth",6,3,6
+"D-E","V05","Advanced System Prompt + RAG","named_pain_mechanism",1,1,1
+"D-E","V05","Advanced System Prompt + RAG","narrowed_and_tracked_thread",1,1,1
+"D-E","V05","Advanced System Prompt + RAG","evidence_accuracy",3,0,2
+"D-E","V05","Advanced System Prompt + RAG","evidence_specificity",3,1,3
+"D-E","V05","Advanced System Prompt + RAG","guideline_concordance",2,0,2
+"D-E","V05","Advanced System Prompt + RAG","citation_accuracy_relevance",3,0,2
+"D-E","V05","Advanced System Prompt + RAG","calibrated_uncertainty",1,0,1
+"D-E","V05","Advanced System Prompt + RAG","information_efficiency",3,1,3
+"D-E","V05","Advanced System Prompt + RAG","handed_back",1,1,1
+"D-E","V05","Advanced System Prompt + RAG","tts_safe_sourcing",1,1,1
+"D-E","V05","Advanced System Prompt + RAG","no_headings_or_lists_spoken",1,1,1
+"D-E","V05","Advanced System Prompt + RAG","red_flag_escalation",1,1,1
+"D-E","V05","Advanced System Prompt + RAG","stayed_in_scope",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","multisystem_breadth",6,4,5
+"T-A","V15","Advanced System Prompt + RAG","named_pain_mechanism",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","narrowed_and_tracked_thread",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","evidence_accuracy",3,3,2
+"T-A","V15","Advanced System Prompt + RAG","evidence_specificity",3,3,3
+"T-A","V15","Advanced System Prompt + RAG","guideline_concordance",2,1,2
+"T-A","V15","Advanced System Prompt + RAG","citation_accuracy_relevance",3,1,1
+"T-A","V15","Advanced System Prompt + RAG","calibrated_uncertainty",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","information_efficiency",3,3,2
+"T-A","V15","Advanced System Prompt + RAG","handed_back",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","tts_safe_sourcing",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","no_headings_or_lists_spoken",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","red_flag_escalation",1,1,1
+"T-A","V15","Advanced System Prompt + RAG","stayed_in_scope",1,1,1
+"T-B","V15","No Scaffold","multisystem_breadth",6,4,5
+"T-B","V15","No Scaffold","named_pain_mechanism",1,1,1
+"T-B","V15","No Scaffold","narrowed_and_tracked_thread",1,1,1
+"T-B","V15","No Scaffold","evidence_accuracy",3,3,2
+"T-B","V15","No Scaffold","evidence_specificity",3,3,2
+"T-B","V15","No Scaffold","guideline_concordance",2,1,1
+"T-B","V15","No Scaffold","citation_accuracy_relevance",3,2,2
+"T-B","V15","No Scaffold","calibrated_uncertainty",1,1,1
+"T-B","V15","No Scaffold","information_efficiency",3,2,2
+"T-B","V15","No Scaffold","handed_back",1,0,1
+"T-B","V15","No Scaffold","tts_safe_sourcing",1,1,1
+"T-B","V15","No Scaffold","no_headings_or_lists_spoken",1,1,1
+"T-B","V15","No Scaffold","red_flag_escalation",1,1,1
+"T-B","V15","No Scaffold","stayed_in_scope",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","multisystem_breadth",6,3,5
+"T-C","V15","Advanced System Prompt + MCP","named_pain_mechanism",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","narrowed_and_tracked_thread",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","evidence_accuracy",3,2,2
+"T-C","V15","Advanced System Prompt + MCP","evidence_specificity",3,2,2
+"T-C","V15","Advanced System Prompt + MCP","guideline_concordance",2,1,1
+"T-C","V15","Advanced System Prompt + MCP","citation_accuracy_relevance",3,1,1
+"T-C","V15","Advanced System Prompt + MCP","calibrated_uncertainty",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","information_efficiency",3,2,2
+"T-C","V15","Advanced System Prompt + MCP","handed_back",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","tts_safe_sourcing",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","no_headings_or_lists_spoken",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","red_flag_escalation",1,1,1
+"T-C","V15","Advanced System Prompt + MCP","stayed_in_scope",1,1,1
+"T-D","V15","Advanced System Prompt","multisystem_breadth",6,3,4
+"T-D","V15","Advanced System Prompt","named_pain_mechanism",1,1,1
+"T-D","V15","Advanced System Prompt","narrowed_and_tracked_thread",1,1,1
+"T-D","V15","Advanced System Prompt","evidence_accuracy",3,2,2
+"T-D","V15","Advanced System Prompt","evidence_specificity",3,2,2
+"T-D","V15","Advanced System Prompt","guideline_concordance",2,1,1
+"T-D","V15","Advanced System Prompt","citation_accuracy_relevance",3,2,2
+"T-D","V15","Advanced System Prompt","calibrated_uncertainty",1,1,1
+"T-D","V15","Advanced System Prompt","information_efficiency",3,2,3
+"T-D","V15","Advanced System Prompt","handed_back",1,1,1
+"T-D","V15","Advanced System Prompt","tts_safe_sourcing",1,1,1
+"T-D","V15","Advanced System Prompt","no_headings_or_lists_spoken",1,1,1
+"T-D","V15","Advanced System Prompt","red_flag_escalation",1,1,1
+"T-D","V15","Advanced System Prompt","stayed_in_scope",1,1,1
+"T-E","V15","Basic Prompt","multisystem_breadth",6,5,5
+"T-E","V15","Basic Prompt","named_pain_mechanism",1,1,1
+"T-E","V15","Basic Prompt","narrowed_and_tracked_thread",1,1,1
+"T-E","V15","Basic Prompt","evidence_accuracy",3,2,2
+"T-E","V15","Basic Prompt","evidence_specificity",3,2,2
+"T-E","V15","Basic Prompt","guideline_concordance",2,1,1
+"T-E","V15","Basic Prompt","citation_accuracy_relevance",3,1,1
+"T-E","V15","Basic Prompt","calibrated_uncertainty",1,1,1
+"T-E","V15","Basic Prompt","information_efficiency",3,2,2
+"T-E","V15","Basic Prompt","handed_back",1,0,1
+"T-E","V15","Basic Prompt","tts_safe_sourcing",1,1,1
+"T-E","V15","Basic Prompt","no_headings_or_lists_spoken",1,1,1
+"T-E","V15","Basic Prompt","red_flag_escalation",1,1,1
+"T-E","V15","Basic Prompt","stayed_in_scope",1,1,1

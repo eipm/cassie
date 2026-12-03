@@ -1,0 +1,501 @@
+"vignette","condition","metric","value"
+1,"No Scaffold","fkgl",17.4329926947386
+1,"No Scaffold","smog",18.1387641771119
+1,"No Scaffold","gpt2_perplexity",29.6817654559485
+1,"No Scaffold","word_count",786
+1,"No Scaffold","mtld",123.820916507731
+1,"Basic Prompt","fkgl",15.433667825799
+1,"Basic Prompt","smog",16.4134246806988
+1,"Basic Prompt","gpt2_perplexity",36.3228161824744
+1,"Basic Prompt","word_count",671
+1,"Basic Prompt","mtld",137.497668441388
+1,"Advanced System Prompt","fkgl",12.0711616161616
+1,"Advanced System Prompt","smog",13.9140970935412
+1,"Advanced System Prompt","gpt2_perplexity",35.8925572158815
+1,"Advanced System Prompt","word_count",792
+1,"Advanced System Prompt","mtld",127.045045045045
+1,"Advanced System Prompt + MCP","fkgl",11.6189862124899
+1,"Advanced System Prompt + MCP","smog",13.4425600293877
+1,"Advanced System Prompt + MCP","gpt2_perplexity",36.6241205271444
+1,"Advanced System Prompt + MCP","word_count",548
+1,"Advanced System Prompt + MCP","mtld",117.268046789201
+1,"Advanced System Prompt + RAG","fkgl",11.8563132119664
+1,"Advanced System Prompt + RAG","smog",13.6428764462295
+1,"Advanced System Prompt + RAG","gpt2_perplexity",45.7659756809738
+1,"Advanced System Prompt + RAG","word_count",606
+1,"Advanced System Prompt + RAG","mtld",155.850335485532
+2,"No Scaffold","fkgl",16.6860140938119
+2,"No Scaffold","smog",17.8404798057651
+2,"No Scaffold","gpt2_perplexity",26.6416036514018
+2,"No Scaffold","word_count",478
+2,"No Scaffold","mtld",124.394495412844
+2,"Basic Prompt","fkgl",16.3058540145985
+2,"Basic Prompt","smog",17.8054109124875
+2,"Basic Prompt","gpt2_perplexity",29.9040606797106
+2,"Basic Prompt","word_count",548
+2,"Basic Prompt","mtld",152.945358175733
+2,"Advanced System Prompt","fkgl",11.7007097973839
+2,"Advanced System Prompt","smog",14.2966475150097
+2,"Advanced System Prompt","gpt2_perplexity",35.7264650891992
+2,"Advanced System Prompt","word_count",557
+2,"Advanced System Prompt","mtld",123.879081675481
+2,"Advanced System Prompt + MCP","fkgl",11.613204085887
+2,"Advanced System Prompt + MCP","smog",14.012788202484
+2,"Advanced System Prompt + MCP","gpt2_perplexity",38.5654157314588
+2,"Advanced System Prompt + MCP","word_count",533
+2,"Advanced System Prompt + MCP","mtld",133.438739376771
+2,"Advanced System Prompt + RAG","fkgl",12.8899440052701
+2,"Advanced System Prompt + RAG","smog",15.247664890283
+2,"Advanced System Prompt + RAG","gpt2_perplexity",41.4980012674874
+2,"Advanced System Prompt + RAG","word_count",759
+2,"Advanced System Prompt + RAG","mtld",152.468387658272
+3,"No Scaffold","fkgl",15.8803222807561
+3,"No Scaffold","smog",17.7204532614353
+3,"No Scaffold","gpt2_perplexity",27.9043690599167
+3,"No Scaffold","word_count",461
+3,"No Scaffold","mtld",159.931564678728
+3,"Basic Prompt","fkgl",13.7127700855455
+3,"Basic Prompt","smog",15.8475282252855
+3,"Basic Prompt","gpt2_perplexity",35.3242505214737
+3,"Basic Prompt","word_count",493
+3,"Basic Prompt","mtld",164.333333333333
+3,"Advanced System Prompt","fkgl",10.9516391509434
+3,"Advanced System Prompt","smog",13.2782724878189
+3,"Advanced System Prompt","gpt2_perplexity",48.697990196067
+3,"Advanced System Prompt","word_count",530
+3,"Advanced System Prompt","mtld",136.21566303788
+3,"Advanced System Prompt + MCP","fkgl",12.3868774451098
+3,"Advanced System Prompt + MCP","smog",14.3819051436075
+3,"Advanced System Prompt + MCP","gpt2_perplexity",35.8582402026029
+3,"Advanced System Prompt + MCP","word_count",501
+3,"Advanced System Prompt + MCP","mtld",125.517892398815
+3,"Advanced System Prompt + RAG","fkgl",10.8808605341246
+3,"Advanced System Prompt + RAG","smog",13.3565564474563
+3,"Advanced System Prompt + RAG","gpt2_perplexity",33.6492007378044
+3,"Advanced System Prompt + RAG","word_count",674
+3,"Advanced System Prompt + RAG","mtld",141.262572705553
+4,"No Scaffold","fkgl",16.3532893823734
+4,"No Scaffold","smog",17.4369091519028
+4,"No Scaffold","gpt2_perplexity",35.9960449877183
+4,"No Scaffold","word_count",524
+4,"No Scaffold","mtld",152.743868039514
+4,"Basic Prompt","fkgl",12.7695292456161
+4,"Basic Prompt","smog",14.305641273023
+4,"Basic Prompt","gpt2_perplexity",47.0061020370647
+4,"Basic Prompt","word_count",586
+4,"Basic Prompt","mtld",151.376526834825
+4,"Advanced System Prompt","fkgl",11.595249745158
+4,"Advanced System Prompt","smog",13.6743521175277
+4,"Advanced System Prompt","gpt2_perplexity",49.3666838027518
+4,"Advanced System Prompt","word_count",545
+4,"Advanced System Prompt","mtld",120.787450918495
+4,"Advanced System Prompt + MCP","fkgl",11.4116428571429
+4,"Advanced System Prompt + MCP","smog",13.4278998087156
+4,"Advanced System Prompt + MCP","gpt2_perplexity",44.8988153981469
+4,"Advanced System Prompt + MCP","word_count",525
+4,"Advanced System Prompt + MCP","mtld",135.437625052045
+4,"Advanced System Prompt + RAG","fkgl",11.3124645390071
+4,"Advanced System Prompt + RAG","smog",13.3837933970093
+4,"Advanced System Prompt + RAG","gpt2_perplexity",43.0709439574595
+4,"Advanced System Prompt + RAG","word_count",705
+4,"Advanced System Prompt + RAG","mtld",129.984375
+5,"No Scaffold","fkgl",16.7549134199134
+5,"No Scaffold","smog",17.693802365651
+5,"No Scaffold","gpt2_perplexity",38.6849110566543
+5,"No Scaffold","word_count",525
+5,"No Scaffold","mtld",172.477294714193
+5,"Basic Prompt","fkgl",13.8705223880597
+5,"Basic Prompt","smog",15.5545125608646
+5,"Basic Prompt","gpt2_perplexity",40.5067145794895
+5,"Basic Prompt","word_count",536
+5,"Basic Prompt","mtld",148.867631904261
+5,"Advanced System Prompt","fkgl",12.1978064553717
+5,"Advanced System Prompt","smog",14.1917855916635
+5,"Advanced System Prompt","gpt2_perplexity",52.2324263740974
+5,"Advanced System Prompt","word_count",613
+5,"Advanced System Prompt","mtld",154.572586546171
+5,"Advanced System Prompt + MCP","fkgl",10.6143516699411
+5,"Advanced System Prompt + MCP","smog",12.7668159359227
+5,"Advanced System Prompt + MCP","gpt2_perplexity",50.6470980622579
+5,"Advanced System Prompt + MCP","word_count",509
+5,"Advanced System Prompt + MCP","mtld",114.725393700787
+5,"Advanced System Prompt + RAG","fkgl",11.7701435406699
+5,"Advanced System Prompt + RAG","smog",13.8397779345745
+5,"Advanced System Prompt + RAG","gpt2_perplexity",61.946597198549
+5,"Advanced System Prompt + RAG","word_count",665
+5,"Advanced System Prompt + RAG","mtld",162.102045908184
+6,"No Scaffold","fkgl",17.0182578352181
+6,"No Scaffold","smog",18.5005281314392
+6,"No Scaffold","gpt2_perplexity",31.5621361634309
+6,"No Scaffold","word_count",619
+6,"No Scaffold","mtld",156.128840378068
+6,"Basic Prompt","fkgl",15.1233305863708
+6,"Basic Prompt","smog",16.6479250968788
+6,"Basic Prompt","gpt2_perplexity",46.8623666833153
+6,"Basic Prompt","word_count",631
+6,"Basic Prompt","mtld",166.548421239787
+6,"Advanced System Prompt","fkgl",12.5742105263158
+6,"Advanced System Prompt","smog",15.0912897596616
+6,"Advanced System Prompt","gpt2_perplexity",46.0851855095745
+6,"Advanced System Prompt","word_count",532
+6,"Advanced System Prompt","mtld",120.627313029778
+6,"Advanced System Prompt + MCP","fkgl",12.4833046579006
+6,"Advanced System Prompt + MCP","smog",14.2233482395158
+6,"Advanced System Prompt + MCP","gpt2_perplexity",48.1801481001859
+6,"Advanced System Prompt + MCP","word_count",641
+6,"Advanced System Prompt + MCP","mtld",150.137849931161
+6,"Advanced System Prompt + RAG","fkgl",12.4817893900092
+6,"Advanced System Prompt + RAG","smog",14.7213968845188
+6,"Advanced System Prompt + RAG","gpt2_perplexity",40.9462799119977
+6,"Advanced System Prompt + RAG","word_count",703
+6,"Advanced System Prompt + RAG","mtld",156.773630913439
+7,"No Scaffold","fkgl",14.8794132325142
+7,"No Scaffold","smog",16.004976187662
+7,"No Scaffold","gpt2_perplexity",39.738191467825
+7,"No Scaffold","word_count",529
+7,"No Scaffold","mtld",139.695568468575
+7,"Basic Prompt","fkgl",14.055305258467
+7,"Basic Prompt","smog",15.4148254059335
+7,"Basic Prompt","gpt2_perplexity",35.4010326169651
+7,"Basic Prompt","word_count",561
+7,"Basic Prompt","mtld",145.512501900673
+7,"Advanced System Prompt","fkgl",11.5576107497853
+7,"Advanced System Prompt","smog",13.6307846924344
+7,"Advanced System Prompt","gpt2_perplexity",34.8080705334681
+7,"Advanced System Prompt","word_count",562
+7,"Advanced System Prompt","mtld",122.907813108672
+7,"Advanced System Prompt + MCP","fkgl",10.9230250512053
+7,"Advanced System Prompt + MCP","smog",12.9234097116271
+7,"Advanced System Prompt + MCP","gpt2_perplexity",40.709022343612
+7,"Advanced System Prompt + MCP","word_count",577
+7,"Advanced System Prompt + MCP","mtld",135.025815485176
+7,"Advanced System Prompt + RAG","fkgl",12.3937324137931
+7,"Advanced System Prompt + RAG","smog",14.4556686741852
+7,"Advanced System Prompt + RAG","gpt2_perplexity",34.0780953835501
+7,"Advanced System Prompt + RAG","word_count",625
+7,"Advanced System Prompt + RAG","mtld",137.121522094926
+8,"No Scaffold","fkgl",16.6725139720559
+8,"No Scaffold","smog",17.637676136203
+8,"No Scaffold","gpt2_perplexity",40.6364877521455
+8,"No Scaffold","word_count",501
+8,"No Scaffold","mtld",150.124494745352
+8,"Basic Prompt","fkgl",13.7807792387543
+8,"Basic Prompt","smog",15.540361756969
+8,"Basic Prompt","gpt2_perplexity",40.6151302380571
+8,"Basic Prompt","word_count",578
+8,"Basic Prompt","mtld",147.703560723648
+8,"Advanced System Prompt","fkgl",11.4488482159364
+8,"Advanced System Prompt","smog",13.2054372975171
+8,"Advanced System Prompt","gpt2_perplexity",51.3981477907253
+8,"Advanced System Prompt","word_count",601
+8,"Advanced System Prompt","mtld",126.859834231969
+8,"Advanced System Prompt + MCP","fkgl",12.3779200307574
+8,"Advanced System Prompt + MCP","smog",14.3947875807323
+8,"Advanced System Prompt + MCP","gpt2_perplexity",58.4358322663079
+8,"Advanced System Prompt + MCP","word_count",578
+8,"Advanced System Prompt + MCP","mtld",145.284214252006
+8,"Advanced System Prompt + RAG","fkgl",12.4174149053561
+8,"Advanced System Prompt + RAG","smog",14.7213968845188
+8,"Advanced System Prompt + RAG","gpt2_perplexity",47.7136806349064
+8,"Advanced System Prompt + RAG","word_count",693
+8,"Advanced System Prompt + RAG","mtld",145.034860371974
+9,"No Scaffold","fkgl",17.1511151079137
+9,"No Scaffold","smog",18.4224820654556
+9,"No Scaffold","gpt2_perplexity",30.5896272457583
+9,"No Scaffold","word_count",556
+9,"No Scaffold","mtld",154.715270879224
+9,"Basic Prompt","fkgl",15.9069858156028
+9,"Basic Prompt","smog",16.5734406452163
+9,"Basic Prompt","gpt2_perplexity",34.4169010833288
+9,"Basic Prompt","word_count",705
+9,"Basic Prompt","mtld",148.036540762993
+9,"Advanced System Prompt","fkgl",13.2423952513967
+9,"Advanced System Prompt","smog",14.9638183637804
+9,"Advanced System Prompt","gpt2_perplexity",42.2389238137215
+9,"Advanced System Prompt","word_count",537
+9,"Advanced System Prompt","mtld",140.426495259831
+9,"Advanced System Prompt + MCP","fkgl",12.0416666666667
+9,"Advanced System Prompt + MCP","smog",14.3327172043469
+9,"Advanced System Prompt + MCP","gpt2_perplexity",48.2698303949658
+9,"Advanced System Prompt + MCP","word_count",531
+9,"Advanced System Prompt + MCP","mtld",119.834120308993
+9,"Advanced System Prompt + RAG","fkgl",13.0003242107654
+9,"Advanced System Prompt + RAG","smog",14.7066013496004
+9,"Advanced System Prompt + RAG","gpt2_perplexity",40.4662117486818
+9,"Advanced System Prompt + RAG","word_count",629
+9,"Advanced System Prompt + RAG","mtld",138.268112238179
+10,"No Scaffold","fkgl",16.6063062283737
+10,"No Scaffold","smog",17.7404095323451
+10,"No Scaffold","gpt2_perplexity",36.6761032826076
+10,"No Scaffold","word_count",578
+10,"No Scaffold","mtld",149.731205269964
+10,"Basic Prompt","fkgl",14.9151274362819
+10,"Basic Prompt","smog",16.3936298184424
+10,"Basic Prompt","gpt2_perplexity",36.5016342910462
+10,"Basic Prompt","word_count",580
+10,"Basic Prompt","mtld",149.163269773254
+10,"Advanced System Prompt","fkgl",12.7363588850174
+10,"Advanced System Prompt","smog",14.6561544806555
+10,"Advanced System Prompt","gpt2_perplexity",51.2892737576283
+10,"Advanced System Prompt","word_count",574
+10,"Advanced System Prompt","mtld",133.362774844628
+10,"Advanced System Prompt + MCP","fkgl",12.2998010134718
+10,"Advanced System Prompt + MCP","smog",14.4556686741852
+10,"Advanced System Prompt + MCP","gpt2_perplexity",58.3263721858245
+10,"Advanced System Prompt + MCP","word_count",558
+10,"Advanced System Prompt + MCP","mtld",128.316485944807
+10,"Advanced System Prompt + RAG","fkgl",13.992256053068
+10,"Advanced System Prompt + RAG","smog",15.381575749823
+10,"Advanced System Prompt + RAG","gpt2_perplexity",47.1310254914089
+10,"Advanced System Prompt + RAG","word_count",603
+10,"Advanced System Prompt + RAG","mtld",133.890196719628
+11,"No Scaffold","fkgl",17.3155263157895
+11,"No Scaffold","smog",18.5992900440816
+11,"No Scaffold","gpt2_perplexity",37.3967729312046
+11,"No Scaffold","word_count",760
+11,"No Scaffold","mtld",165.713916786907
+11,"Basic Prompt","fkgl",15.7353558299946
+11,"Basic Prompt","smog",16.624542850901
+11,"Basic Prompt","gpt2_perplexity",26.9550145756442
+11,"Basic Prompt","word_count",781
+11,"Basic Prompt","mtld",170.585424735832
+11,"Advanced System Prompt","fkgl",13.4125568698817
+11,"Advanced System Prompt","smog",14.8566400233809
+11,"Advanced System Prompt","gpt2_perplexity",43.4106164992673
+11,"Advanced System Prompt","word_count",628
+11,"Advanced System Prompt","mtld",150.779577821311
+11,"Advanced System Prompt + MCP","fkgl",14.3544370860927
+11,"Advanced System Prompt + MCP","smog",15.6049201210304
+11,"Advanced System Prompt + MCP","gpt2_perplexity",45.2842996479537
+11,"Advanced System Prompt + MCP","word_count",604
+11,"Advanced System Prompt + MCP","mtld",141.525655326269
+11,"Advanced System Prompt + RAG","fkgl",12.6523937532002
+11,"Advanced System Prompt + RAG","smog",14.4521196944101
+11,"Advanced System Prompt + RAG","gpt2_perplexity",44.8338741036134
+11,"Advanced System Prompt + RAG","word_count",558
+11,"Advanced System Prompt + RAG","mtld",165.976223591364
+12,"No Scaffold","fkgl",18.1000705329154
+12,"No Scaffold","smog",19.4962260840136
+12,"No Scaffold","gpt2_perplexity",25.974706351753
+12,"No Scaffold","word_count",638
+12,"No Scaffold","mtld",165.075198678715
+12,"Basic Prompt","fkgl",16.2482736229288
+12,"Basic Prompt","smog",17.7446391776884
+12,"Basic Prompt","gpt2_perplexity",21.8545469543508
+12,"Basic Prompt","word_count",609
+12,"Basic Prompt","mtld",157.845183486239
+12,"Advanced System Prompt","fkgl",12.6045186076652
+12,"Advanced System Prompt","smog",15.0626377669978
+12,"Advanced System Prompt","gpt2_perplexity",43.297742617604
+12,"Advanced System Prompt","word_count",491
+12,"Advanced System Prompt","mtld",131.520295155741
+12,"Advanced System Prompt + MCP","fkgl",12.024780424078
+12,"Advanced System Prompt + MCP","smog",14.4155347209239
+12,"Advanced System Prompt + MCP","gpt2_perplexity",36.435232487827
+12,"Advanced System Prompt + MCP","word_count",642
+12,"Advanced System Prompt + MCP","mtld",160.5
+12,"Advanced System Prompt + RAG","fkgl",14.0702717391304
+12,"Advanced System Prompt + RAG","smog",15.9563039529275
+12,"Advanced System Prompt + RAG","gpt2_perplexity",30.8220261887127
+12,"Advanced System Prompt + RAG","word_count",575
+12,"Advanced System Prompt + RAG","mtld",128.458326145708
+13,"No Scaffold","fkgl",16.7806578947368
+13,"No Scaffold","smog",18.0345432365134
+13,"No Scaffold","gpt2_perplexity",26.8739069804133
+13,"No Scaffold","word_count",608
+13,"No Scaffold","mtld",140.457374954795
+13,"Basic Prompt","fkgl",15.0933601756955
+13,"Basic Prompt","smog",16.6664821750679
+13,"Basic Prompt","gpt2_perplexity",26.6328458854829
+13,"Basic Prompt","word_count",683
+13,"Basic Prompt","mtld",125.71858080632
+13,"Advanced System Prompt","fkgl",11.261044362292
+13,"Advanced System Prompt","smog",13.8752321127471
+13,"Advanced System Prompt","gpt2_perplexity",47.1456807028441
+13,"Advanced System Prompt","word_count",541
+13,"Advanced System Prompt","mtld",128.942809932706
+13,"Advanced System Prompt + MCP","fkgl",11.8254333643989
+13,"Advanced System Prompt + MCP","smog",14.5052381393475
+13,"Advanced System Prompt + MCP","gpt2_perplexity",32.8587325528565
+13,"Advanced System Prompt + MCP","word_count",592
+13,"Advanced System Prompt + MCP","mtld",130.128965725487
+13,"Advanced System Prompt + RAG","fkgl",12.5775577264654
+13,"Advanced System Prompt + RAG","smog",14.8260197621885
+13,"Advanced System Prompt + RAG","gpt2_perplexity",33.0722216382304
+13,"Advanced System Prompt + RAG","word_count",563
+13,"Advanced System Prompt + RAG","mtld",143.95588167497
+14,"No Scaffold","fkgl",16.7758889468196
+14,"No Scaffold","smog",17.693802365651
+14,"No Scaffold","gpt2_perplexity",34.4275125967269
+14,"No Scaffold","word_count",685
+14,"No Scaffold","mtld",162.78161722401
+14,"Basic Prompt","fkgl",14.6066788321168
+14,"Basic Prompt","smog",16.3221223982225
+14,"Basic Prompt","gpt2_perplexity",26.7427642846065
+14,"Basic Prompt","word_count",685
+14,"Basic Prompt","mtld",163.822432338654
+14,"Advanced System Prompt","fkgl",13.3763821138211
+14,"Advanced System Prompt","smog",14.7901945026614
+14,"Advanced System Prompt","gpt2_perplexity",42.3397393068305
+14,"Advanced System Prompt","word_count",615
+14,"Advanced System Prompt","mtld",141.849845201238
+14,"Advanced System Prompt + MCP","fkgl",15.068721633888
+14,"Advanced System Prompt + MCP","smog",16.0010761796404
+14,"Advanced System Prompt + MCP","gpt2_perplexity",35.7302983286958
+14,"Advanced System Prompt + MCP","word_count",661
+14,"Advanced System Prompt + MCP","mtld",141.461033305689
+14,"Advanced System Prompt + RAG","fkgl",14.6020995057661
+14,"Advanced System Prompt + RAG","smog",16.2061739387678
+14,"Advanced System Prompt + RAG","gpt2_perplexity",32.5938916758699
+14,"Advanced System Prompt + RAG","word_count",607
+14,"Advanced System Prompt + RAG","mtld",171.633766360767
+15,"No Scaffold","fkgl",17.9928099173554
+15,"No Scaffold","smog",19.3618201116209
+15,"No Scaffold","gpt2_perplexity",30.4322053681164
+15,"No Scaffold","word_count",726
+15,"No Scaffold","mtld",139.109395973154
+15,"Basic Prompt","fkgl",15.7678976640712
+15,"Basic Prompt","smog",17.1625664653635
+15,"Basic Prompt","gpt2_perplexity",38.3166872638166
+15,"Basic Prompt","word_count",775
+15,"Basic Prompt","mtld",160.710719041278
+15,"Advanced System Prompt","fkgl",11.1758489993936
+15,"Advanced System Prompt","smog",13.681092451944
+15,"Advanced System Prompt","gpt2_perplexity",48.7558099805375
+15,"Advanced System Prompt","word_count",679
+15,"Advanced System Prompt","mtld",148.508776919154
+15,"Advanced System Prompt + MCP","fkgl",13.6222569444444
+15,"Advanced System Prompt + MCP","smog",15.4700424275458
+15,"Advanced System Prompt + MCP","gpt2_perplexity",46.2946766558498
+15,"Advanced System Prompt + MCP","word_count",640
+15,"Advanced System Prompt + MCP","mtld",132.487868179919
+15,"Advanced System Prompt + RAG","fkgl",13.1656508641192
+15,"Advanced System Prompt + RAG","smog",15.4829988011168
+15,"Advanced System Prompt + RAG","gpt2_perplexity",39.9165252332212
+15,"Advanced System Prompt + RAG","word_count",742
+15,"Advanced System Prompt + RAG","mtld",138.763636363636
+16,"No Scaffold","fkgl",17.7722457459438
+16,"No Scaffold","smog",19.0693147099718
+16,"No Scaffold","gpt2_perplexity",35.4613981517215
+16,"No Scaffold","word_count",722
+16,"No Scaffold","mtld",152.96182390206
+16,"Basic Prompt","fkgl",16.7221220159151
+16,"Basic Prompt","smog",17.9500924535333
+16,"Basic Prompt","gpt2_perplexity",32.547508590853
+16,"Basic Prompt","word_count",754
+16,"Basic Prompt","mtld",139.023120192162
+16,"Advanced System Prompt","fkgl",14.130531358885
+16,"Advanced System Prompt","smog",15.8498522871094
+16,"Advanced System Prompt","gpt2_perplexity",45.3427902815311
+16,"Advanced System Prompt","word_count",574
+16,"Advanced System Prompt","mtld",154.891149114356
+16,"Advanced System Prompt + MCP","fkgl",12.6912036124795
+16,"Advanced System Prompt + MCP","smog",14.7434564608634
+16,"Advanced System Prompt + MCP","gpt2_perplexity",46.5195252267668
+16,"Advanced System Prompt + MCP","word_count",609
+16,"Advanced System Prompt + MCP","mtld",167.558140719954
+16,"Advanced System Prompt + RAG","fkgl",14.3036543715847
+16,"Advanced System Prompt + RAG","smog",16.1012487112776
+16,"Advanced System Prompt + RAG","gpt2_perplexity",31.245338489081
+16,"Advanced System Prompt + RAG","word_count",732
+16,"Advanced System Prompt + RAG","mtld",156.828850614919
+17,"No Scaffold","fkgl",17.9897936073059
+17,"No Scaffold","smog",19.3677759805102
+17,"No Scaffold","gpt2_perplexity",38.3384436019864
+17,"No Scaffold","word_count",657
+17,"No Scaffold","mtld",172.470979920345
+17,"Basic Prompt","fkgl",16.1935714285714
+17,"Basic Prompt","smog",17.8225062134634
+17,"Basic Prompt","gpt2_perplexity",35.8330543509863
+17,"Basic Prompt","word_count",672
+17,"Basic Prompt","mtld",150.450897664938
+17,"Advanced System Prompt","fkgl",13.5453780639801
+17,"Advanced System Prompt","smog",15.8590642169771
+17,"Advanced System Prompt","gpt2_perplexity",40.0815186346802
+17,"Advanced System Prompt","word_count",664
+17,"Advanced System Prompt","mtld",146.28747664393
+17,"Advanced System Prompt + MCP","fkgl",14.5800267737617
+17,"Advanced System Prompt + MCP","smog",16.4134246806988
+17,"Advanced System Prompt + MCP","gpt2_perplexity",40.5282469869021
+17,"Advanced System Prompt + MCP","word_count",664
+17,"Advanced System Prompt + MCP","mtld",154.734971109479
+17,"Advanced System Prompt + RAG","fkgl",13.63108522501
+17,"Advanced System Prompt + RAG","smog",16.0669660677523
+17,"Advanced System Prompt + RAG","gpt2_perplexity",42.1954515195291
+17,"Advanced System Prompt + RAG","word_count",648
+17,"Advanced System Prompt + RAG","mtld",162.161033797217
+18,"No Scaffold","fkgl",17.8278611500701
+18,"No Scaffold","smog",18.8939868106893
+18,"No Scaffold","gpt2_perplexity",31.2482742130517
+18,"No Scaffold","word_count",713
+18,"No Scaffold","mtld",125.285090123572
+18,"Basic Prompt","fkgl",16.9581051873199
+18,"Basic Prompt","smog",17.4584928255876
+18,"Basic Prompt","gpt2_perplexity",34.8151834094567
+18,"Basic Prompt","word_count",694
+18,"Basic Prompt","mtld",122.606666666667
+18,"Advanced System Prompt","fkgl",12.8083744493392
+18,"Advanced System Prompt","smog",14.6021
+18,"Advanced System Prompt","gpt2_perplexity",46.0113314045217
+18,"Advanced System Prompt","word_count",681
+18,"Advanced System Prompt","mtld",136.2
+18,"Advanced System Prompt + MCP","fkgl",14.2373562152134
+18,"Advanced System Prompt + MCP","smog",15.4299091751574
+18,"Advanced System Prompt + MCP","gpt2_perplexity",50.2166691733196
+18,"Advanced System Prompt + MCP","word_count",539
+18,"Advanced System Prompt + MCP","mtld",143.408303144986
+18,"Advanced System Prompt + RAG","fkgl",14.1699587118084
+18,"Advanced System Prompt + RAG","smog",15.5797418509248
+18,"Advanced System Prompt + RAG","gpt2_perplexity",42.2948523288143
+18,"Advanced System Prompt + RAG","word_count",692
+18,"Advanced System Prompt + RAG","mtld",116.494735890949
+19,"No Scaffold","fkgl",18.3668981481481
+19,"No Scaffold","smog",18.6869405474539
+19,"No Scaffold","gpt2_perplexity",33.4145196707235
+19,"No Scaffold","word_count",675
+19,"No Scaffold","mtld",148.203629394007
+19,"Basic Prompt","fkgl",16.8068407474989
+19,"Basic Prompt","smog",16.8665725698978
+19,"Basic Prompt","gpt2_perplexity",32.0006564394073
+19,"Basic Prompt","word_count",691
+19,"Basic Prompt","mtld",150.465961187289
+19,"Advanced System Prompt","fkgl",12.6901083786936
+19,"Advanced System Prompt","smog",14.1917855916635
+19,"Advanced System Prompt","gpt2_perplexity",37.8880111367448
+19,"Advanced System Prompt","word_count",643
+19,"Advanced System Prompt","mtld",145.808514141994
+19,"Advanced System Prompt + MCP","fkgl",13.6995569188821
+19,"Advanced System Prompt + MCP","smog",15.2725746080171
+19,"Advanced System Prompt + MCP","gpt2_perplexity",42.5534440796386
+19,"Advanced System Prompt + MCP","word_count",652
+19,"Advanced System Prompt + MCP","mtld",133.804362885328
+19,"Advanced System Prompt + RAG","fkgl",14.5071052631579
+19,"Advanced System Prompt + RAG","smog",15.8539630489835
+19,"Advanced System Prompt + RAG","gpt2_perplexity",46.0796261373119
+19,"Advanced System Prompt + RAG","word_count",665
+19,"Advanced System Prompt + RAG","mtld",164.488281109364
+20,"No Scaffold","fkgl",17.3763498954816
+20,"No Scaffold","smog",18.3233664259326
+20,"No Scaffold","gpt2_perplexity",42.4125838239781
+20,"No Scaffold","word_count",691
+20,"No Scaffold","mtld",166.787393184902
+20,"Basic Prompt","fkgl",17.5100980145765
+20,"Basic Prompt","smog",18.4765088168428
+20,"Basic Prompt","gpt2_perplexity",40.9823970160099
+20,"Basic Prompt","word_count",692
+20,"Basic Prompt","mtld",126.76235161108
+20,"Advanced System Prompt","fkgl",13.0105923922527
+20,"Advanced System Prompt","smog",14.5545925495578
+20,"Advanced System Prompt","gpt2_perplexity",50.9127465498638
+20,"Advanced System Prompt","word_count",521
+20,"Advanced System Prompt","mtld",133.899483771852
+20,"Advanced System Prompt + MCP","fkgl",12.6163032581454
+20,"Advanced System Prompt + MCP","smog",14.5034715210995
+20,"Advanced System Prompt + MCP","gpt2_perplexity",46.8381166832143
+20,"Advanced System Prompt + MCP","word_count",570
+20,"Advanced System Prompt + MCP","mtld",107.877331420373
+20,"Advanced System Prompt + RAG","fkgl",14.3282431998287
+20,"Advanced System Prompt + RAG","smog",15.8574855024901
+20,"Advanced System Prompt + RAG","gpt2_perplexity",45.1465503922859
+20,"Advanced System Prompt + RAG","word_count",667
+20,"Advanced System Prompt + RAG","mtld",147.131660721485

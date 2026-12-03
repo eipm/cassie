@@ -1,0 +1,4 @@
+"comparison","n","identical_n","mean_absolute_weight_difference","spearman","mean_absolute_normalized_weight_difference_pct"
+"RJ_original_vs_Rater_A",14,4,1.78571428571429,0.337192407423011,1.79358689996988
+"RJ_original_vs_Rater_B",14,1,2.07142857142857,0.498358947920112,1.55551582335062
+"Rater_A_vs_Rater_B",14,4,1,0.48953488372093,0.879270627169787

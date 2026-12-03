@@ -1,0 +1,6 @@
+"condition","sole_first","tied_first","any_first","percent_any_first","fractional_first_credit","total_rank_points","mean_rank","median_rank","minimum_rank","maximum_rank"
+"No Scaffold",1,0,1,5,1,48.5,3.575,3.75,1,5
+"Basic Prompt",2,0,2,10,2,53,3.35,4,1,5
+"Advanced System Prompt",4,0,4,20,4,59,3.05,3,1,5
+"Advanced System Prompt + MCP",8,0,8,40,8,71,2.45,2.25,1,5
+"Advanced System Prompt + RAG",5,0,5,25,5,68.5,2.575,2.75,1,5

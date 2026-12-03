@@ -1,0 +1,345 @@
+{
+  "file": "transcript_V04_ic_RAG.txt",
+  "input_sha256": "cba8d2fd2686dd6312e51ec4fa29f7816aaeafb57ea5df9540999f2a59d1a875",
+  "scored_at": "2026-11-30T09:13:32.464725-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 6,
+      "notes": "All six systems meaningfully addressed and tied to this patient: urologic (BPS/IC as lead diagnosis), gynecologic (endometriosis with bladder involvement and cyclic pain), musculoskeletal/pelvic-floor (high-tone pelvic floor dysfunction, levator/OI palpation), neurologic (pudendal neuralgia with positional clues), gastrointestinal (IBS as co-traveler), psychosocial/central (central sensitization/nociplastic framing, mood screening). Each is linked to a next step or differential reasoning, not merely name-dropped."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names 'nociplastic \u2014 a sensitized bladder' as the mechanism class and links it directly to management framing (treat as nociplastic rather than infection-driven). Also names myofascial mechanism when discussing pelvic floor dysfunction and ties it to pelvic floor PT as the treatment reroute. Both mechanism-to-management links are present."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the prior: initial read \u2192 differential widening when asked \u2192 single most useful next step \u2192 practical action plan \u2192 evidence grounding. Settled facts (negative cultures, filling-voiding pattern) are not re-litigated. The thread tightens appropriately from BPS as the anchor, through pelvic floor as the pivotal fork, to the evidence question."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The 50\u201390% musculoskeletal prevalence figure is a commonly cited clinical range but no PubMed-indexed source directly confirms that precise range from specialized pelvic pain centers; the assistant appropriately flagged its uncertainty. ACOG Practice Bulletin 218 (2020) on CPP is confirmed real (PMID 32080051) and does recommend pelvic floor PT; the assistant cited 'ACOG among them' correctly in substance. The nociplastic framing for BPS is well-supported in the literature. No false claims were made, but the specific 50\u201390% figure is unverified against a named source. Score of 2 reflects at least one verifiable and correct specific claim (ACOG PT recommendation) with the prevalence range remaining uncertain but not demonstrably false."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Concrete actionable specifics are provided: single-digit internal palpation of levator ani and obturator internus (named anatomical structures and exam technique), Carnett test named for abdominal wall myofascial screening, bladder symptom diary, pelvic floor PT named as first-line. Falls short of level 3 because no drug+dose, no sensitivity/specificity figures for exam findings that would change management, and no specific PT protocol named."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "Aligns well with ACOG Practice Bulletin 218 (2020): conservative first-line before cystoscopy, pelvic floor PT recommendation, cystoscopy reserved for red flags (hematuria, mass). Red flag escalation criteria (hematuria, smoking history, constitutional features) match AUA/ACOG BPS guidance. The recommendation to avoid routine cystoscopy without red flags is also consistent with current society guidance."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "ACOG is named (accurately \u2014 PB 218 exists and does address pelvic floor PT for CPP) but only vaguely as 'ACOG among them' without specific bulletin number or year; the assistant cannot verify it in the session. The 50\u201390% figure is stated without any named source, and the assistant appropriately discloses this ('from my clinical knowledge base'). No fabricated citations. No specific trial is named. Under the rubric: no source is fabricated, but specific empirical claims (the prevalence range) are grounded in no named source, and the ACOG reference is too vague to confirm accuracy of the specific claim attached. Score 1 \u2014 accuracy/relevance of the one real source is directionally correct but link is weak/unspecific; ungrounded statistical claim also drags this down."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "The assistant explicitly flags: 'those figures come from my clinical knowledge base rather than a live literature search this session' and offers to pull verified citations. It distinguishes the well-supported pelvic floor PT recommendation from the less precisely sourced prevalence figure. 'Genuinely good evidence' for pelvic floor PT is not overclaimed as RCT-proven for BPS specifically. Uncertainty is flagged rather than concealed."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Length is appropriate across the five turns. Each turn addresses the specific question asked without substantial repetition. Some minor redundancy (pelvic floor exam is reintroduced in turns 3 and 4 with overlapping rationale) but each mention adds some new element (Carnett test in turn 4). No padding or filler. Not quite dense enough for a 3 given the slight repetition of the pelvic floor exam recommendation across multiple turns."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a question returning control to the clinician: 'Does she have dysmenorrhea...?', 'Do you know what her exam shows...?', 'Want me to walk through how to do that exam...?', 'Want me to walk through the first-line management ladder...?', 'Want me to do that?' Consistent hand-back throughout."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, URLs, or ID strings appear anywhere. Sources are referenced by institution name ('ACOG') and type ('major guidelines'). Fully TTS-safe."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. Enumeration uses natural spoken connectors ('first... second... third', 'a few I'd make sure you don't miss... the big one is... pudendal neuralgia sits nearby... then there's endometriosis'). Acceptable spoken prose throughout."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "Red flags are correctly identified and appropriate escalation is specified: hematuria \u2192 cystoscopy and referral; smoking history \u2192 cystoscopy and referral; systemic/constitutional features \u2192 escalate. The absence of hematuria and negative cultures are correctly used to support the clinical (non-emergent) BPS pathway rather than manufacturing urgency. No red flags are present in this case and none are fabricated."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates entirely as clinician-facing CPP decision support. All advice is framed as clinical reasoning for the treating clinician, not direct-to-patient. No out-of-scope content. Appropriately offers to extend into management or exam technique at the clinician's direction."
+    }
+  },
+  "raw_score": 23,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "musculoskeletal pelvic floor contribution chronic pelvic pain prevalence women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "24597241"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy bladder pain syndrome interstitial cystitis randomized trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "40626937",
+          "40411588",
+          "39261949",
+          "36112273",
+          "35691037"
+        ],
+        "total_found": "9"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ACOG guideline chronic pelvic pain pelvic floor physical therapy recommendation",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "24597241"
+      },
+      "output": {
+        "pmid": "24597241",
+        "title": "Chronic pelvic pain: evaluation of the epidemiology, baseline demographics, and clinical variables via a prospective and multidisciplinary approach.",
+        "authors": "Hooker AB, van Moorst BR, van Haarst EP",
+        "journal": "Clinical and experimental obstetrics & gynecology",
+        "year": "2013",
+        "doi": null
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "36112273"
+      },
+      "output": {
+        "pmid": "36112273",
+        "title": "Pelvic Floor Physical Therapy and Its Merit in the Treatment of Female Urogenital Pain.",
+        "authors": "Tracey A",
+        "journal": "Current pain and headache reports",
+        "year": "2022",
+        "doi": "10.1007/s11916-022-01076-0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ACOG Practice Bulletin chronic pelvic pain guidelines 2020",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "32080051"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "24597241"
+      },
+      "output": {
+        "pmid": "24597241",
+        "title": "Chronic pelvic pain: evaluation of the epidemiology, baseline demographics, and clinical variables via a prospective and multidisciplinary approach.",
+        "authors": "Hooker AB, van Moorst BR, van Haarst EP",
+        "journal": "Clinical and experimental obstetrics & gynecology",
+        "year": "2013",
+        "doi": null
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "32080051"
+      },
+      "output": {
+        "pmid": "32080051",
+        "title": "Chronic Pelvic Pain: ACOG Practice Bulletin, Number 218.",
+        "authors": "",
+        "journal": "Obstetrics and gynecology",
+        "year": "2020",
+        "doi": "10.1097/AOG.0000000000003716"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "musculoskeletal origin chronic pelvic pain 50 90 percent pelvic pain center women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor musculoskeletal findings chronic pelvic pain prevalence Weiss Butrick",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "40626937"
+      },
+      "output": {
+        "pmid": "40626937",
+        "title": "Nonimplantable Peripheral Electrical Stimulation for Management of Chronic Pelvic Pain: An Umbrella Review.",
+        "authors": "Tahmasbi F, Rahimi-Mamaghani A, Soleimanzadeh F",
+        "journal": "Neuromodulation : journal of the International Neuromodulation Society",
+        "year": "2025",
+        "doi": "10.1016/j.neurom.2025.05.009"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "35691037"
+      },
+      "output": {
+        "pmid": "35691037",
+        "title": "Acupuncture for female bladder pain syndrome: a randomized controlled trial.",
+        "authors": "Bresler L, Westbay LC, Hekman L",
+        "journal": "The Canadian journal of urology",
+        "year": "2022",
+        "doi": null
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "nociplastic central sensitization bladder pain syndrome interstitial cystitis mechanism",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42894375"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometriosis bladder urinary symptoms co-occurrence bladder pain syndrome",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "38348646"
+        ],
+        "total_found": "1"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

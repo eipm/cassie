@@ -1,0 +1,6 @@
+All 420 scores complete and within rubric ranges.
+Both human raters and judge share the identical ten transcript targets.
+Original kappa and ICC(A,1) functions reused without changes.
+Original Rater_A result reproduced exactly.
+No p-values or independence-based item proportion confidence intervals calculated.
+Nominal ICC intervals assume independent transcripts; only two case clusters are present.

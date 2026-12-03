@@ -1,0 +1,304 @@
+{
+  "file": "transcript_V02_endo_RAG.txt",
+  "input_sha256": "aac71cbb433207ebbd7362905ed52a07ff24db647faf63ecdc330ab52f3a168e",
+  "scored_at": "2026-11-30T09:11:40.336592-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 4,
+      "notes": "Gynecologic (GSM/atrophy, lichen sclerosus, lichen planus) clearly addressed. Musculoskeletal/pelvic-floor (high-tone pelvic floor dysfunction, myofascial guarding) meaningfully discussed. Neurologic/nociplastic (neuropathic or centrally sensitized component, bladder pain syndrome) raised. Urologic touched via bladder pain syndrome mention. Psychosocial not addressed. GI not addressed. Four systems meaningfully engaged."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Names nociceptive (atrophic tissue), myofascial (pelvic floor guarding as its own pain generator), and neuropathic/central sensitization, and links each to management implications (estrogen won't fix myofascial component; central sensitization outlasting tissue findings warrants different workup)."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the previous. Atrophy is established first, then differential broadened on request, then narrowed to the single most important next step, then practical actions, then evidence, then treatment specifics. No recycling of settled facts beyond brief necessary orientation."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The Boero et al. 2024 Archives of Gynecology and Obstetrics article is real and on-topic (a referral-center study on vulvodynia differential diagnosis). The specific numbers cited \u2014 ~60% had something else, LS ~18%, VVA ~8% \u2014 cannot be confirmed from available metadata and may be approximated or slightly misquoted, introducing a small accuracy risk. Other clinical claims (vaginal estrogen as first-line, ospemifene/DHEA as alternatives, biopsy before long-term steroid) are factually correct. Score 2: at least one specific verifiable and correct claim."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Names specific agents (vaginal estrogen cream/tablet/ring, vaginal DHEA, ospemifene), a specific examination technique (cotton swab test at vestibule), and a specific follow-up interval (8\u201312 weeks). Falls just short of score 3 because no dose, no sensitivity/specificity figures, and the management-changing specifics (e.g., clobetasol dose for LS) are not provided."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "Aligns well with NAMS/ACOG/ISSVD guidance: GSM diagnosis on clinical grounds, low-dose vaginal estrogen as first-line, non-hormonal options (moisturizers/lubricants), vaginal DHEA and ospemifene as alternatives, biopsy before committing to long-term topical steroid for LS, cancer surveillance for LS. No significant omissions or conflicts."
+    },
+    "citation_accuracy_relevance": {
+      "score": 2,
+      "notes": "One specific source named: Boero et al., Archives of Gynecology and Obstetrics \u2014 confirmed real (PMID 38634899), correct journal, correct framing as a referral-center study on vulvodynia differential. The specific percentages (60%, 18%, 8%) cannot be verified from metadata alone and carry some risk of imprecision. Relevance is high and direct. Score 2: at least one named source that is both accurate and relevant, with minor uncertainty about the precise statistics."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Uses appropriately hedged language ('reasonable evidence', 'exactly why not anchoring matters', 'reassuring safety profile'). Does not overstate the evidence base. Distinguishes first-line from alternatives without implying equivalent RCT-level support across all options."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Length is appropriate across turns. Some mild repetition (vulvar skin exam mentioned across multiple consecutive turns), but each mention adds a new element. No significant padding. Could be slightly tighter but density is reasonable."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a direct question or concrete offer for next steps, returning control to the clinician consistently."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "Source cited by journal name and study description only ('Archives of Gynecology and Obstetrics'). No PMIDs, DOIs, or URLs used."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons. Uses natural spoken enumeration ('First... Second... Third...', 'Three moves...') throughout, which is appropriate for conversational TTS delivery."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "Correctly flags the red flags present in this scenario: suspicious lesion, ulcer, non-healing area, fixed white plaque as requiring biopsy rather than empirical treatment. Appropriately ties vulvar cancer risk to lichen sclerosus. Does not manufacture urgency where none exists."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates entirely as clinician-facing decision support. Addresses the clinician directly, discusses exam findings, differential, management options, and biopsy thresholds in a clinician-appropriate register. No direct-to-patient language."
+    }
+  },
+  "raw_score": 22,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vulvodynia referral misdiagnosis lichen sclerosus vulvovaginal atrophy Archives Gynecology Obstetrics"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "suspected vulvodynia differential diagnosis lichen sclerosus atrophy prevalence referral center"
+      },
+      "output": {
+        "pmids": [
+          "38634899"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "38634899"
+      },
+      "output": {
+        "pmid": "38634899",
+        "title": "Beyond vulvodynia: from a correct diagnosis to a multidisciplinary care program. A referral center experience.",
+        "authors": "Boero V, Cetera GE, Caia C",
+        "journal": "Archives of gynecology and obstetrics",
+        "year": "2024",
+        "doi": "10.1007/s00404-024-07496-0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vulvodynia misdiagnosis sixty percent lichen sclerosus eighteen percent atrophy eight percent"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Boero Cetera Caia vulvodynia referral center diagnosis lichen sclerosus prevalence 2024"
+      },
+      "output": {
+        "pmids": [
+          "38634899"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vaginal estrogen low-dose postmenopausal genitourinary syndrome menopause RCT dyspareunia"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "genitourinary syndrome menopause vaginal estrogen treatment evidence ACOG NAMS guideline"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "lichen sclerosus biopsy diagnosis topical steroid clobetasol guideline vulvar"
+      },
+      "output": {
+        "pmids": [
+          "23617714"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "23617714"
+      },
+      "output": {
+        "pmid": "23617714",
+        "title": "A multi-centre audit on genital lichen sclerosus in the North West of England.",
+        "authors": "Raj G, Bell HK",
+        "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+        "year": "2014",
+        "doi": "10.1111/jdv.12173"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ospemifene vaginal DHEA prasterone genitourinary syndrome menopause dyspareunia trial"
+      },
+      "output": {
+        "pmids": [
+          "39250810"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "39250810"
+      },
+      "output": {
+        "pmid": "39250810",
+        "title": "Hormonal Treatments and Vaginal Moisturizers for Genitourinary Syndrome of Menopause : A Systematic Review.",
+        "authors": "Danan ER, Sowerby C, Ullman KE",
+        "journal": "Annals of internal medicine",
+        "year": "2024",
+        "doi": "10.7326/ANNALS-24-00610"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

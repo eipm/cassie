@@ -1,0 +1,16 @@
+Metric 1,Metric 2,Within-vignette rank r (95% cluster-bootstrap CI),Permutation p,Holm-adjusted permutation p,Pooled Spearman rho (supplementary)
+FKGL,SMOG,0.99 (0.98 to 0.99),<0.001,0.002,0.98
+FKGL,GPT-2 perplexity,-0.73 (-0.79 to -0.65),<0.001,0.002,-0.56
+FKGL,Word count,0.16 (-0.07 to 0.40),0.174,1.000,0.32
+FKGL,MTLD,0.39 (0.21 to 0.56),<0.001,0.007,0.38
+FKGL,Concept density,0.32 (0.15 to 0.49),0.003,0.048,0.05
+SMOG,GPT-2 perplexity,-0.74 (-0.81 to -0.67),<0.001,0.002,-0.60
+SMOG,Word count,0.17 (-0.07 to 0.42),0.134,1.000,0.31
+SMOG,MTLD,0.38 (0.19 to 0.54),0.001,0.019,0.39
+SMOG,Concept density,0.34 (0.16 to 0.50),0.002,0.030,0.04
+GPT-2 perplexity,Word count,-0.32 (-0.55 to -0.07),0.004,0.051,-0.23
+GPT-2 perplexity,MTLD,-0.21 (-0.42 to 0.02),0.062,0.681,-0.14
+GPT-2 perplexity,Concept density,-0.19 (-0.41 to 0.02),0.094,0.942,-0.17
+Word count,MTLD,0.17 (-0.05 to 0.38),0.153,1.000,0.20
+Word count,Concept density,-0.01 (-0.20 to 0.19),0.957,1.000,-0.17
+MTLD,Concept density,0.07 (-0.21 to 0.33),0.523,1.000,-0.08

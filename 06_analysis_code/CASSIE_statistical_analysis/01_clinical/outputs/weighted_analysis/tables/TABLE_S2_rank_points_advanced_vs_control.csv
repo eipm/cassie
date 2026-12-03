@@ -1,0 +1,7 @@
+"Comparison","Total point difference","Advanced higher, n/20","Raw p","Holm-adjusted p"
+"No Scaffold vs Advanced System Prompt","10.5","12/20","0.322","0.643"
+"No Scaffold vs Advanced System Prompt + MCP","22.5","14/20","0.048","0.274"
+"No Scaffold vs Advanced System Prompt + RAG","20.0","14/20","0.046","0.274"
+"Basic Prompt vs Advanced System Prompt","6.0","12/20","0.670","0.670"
+"Basic Prompt vs Advanced System Prompt + MCP","18.0","12/20","0.094","0.374"
+"Basic Prompt vs Advanced System Prompt + RAG","15.5","13/20","0.115","0.374"

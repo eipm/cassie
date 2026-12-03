@@ -1,0 +1,26 @@
+"condition","rank","frequency"
+"No Scaffold",1,1
+"No Scaffold",2,3
+"No Scaffold",3,5.5
+"No Scaffold",4,4.5
+"No Scaffold",5,6
+"Basic Prompt",1,2
+"Basic Prompt",2,5
+"Basic Prompt",3,2
+"Basic Prompt",4,6
+"Basic Prompt",5,5
+"Advanced System Prompt",1,4
+"Advanced System Prompt",2,5
+"Advanced System Prompt",3,2
+"Advanced System Prompt",4,4
+"Advanced System Prompt",5,5
+"Advanced System Prompt + MCP",1,8
+"Advanced System Prompt + MCP",2,2.5
+"Advanced System Prompt + MCP",3,4.5
+"Advanced System Prompt + MCP",4,2.5
+"Advanced System Prompt + MCP",5,2.5
+"Advanced System Prompt + RAG",1,5
+"Advanced System Prompt + RAG",2,4.5
+"Advanced System Prompt + RAG",3,6
+"Advanced System Prompt + RAG",4,3
+"Advanced System Prompt + RAG",5,1.5

@@ -1,0 +1,31 @@
+"weight_scheme","first","second","advanced_vs_control","mean_rank_point_difference","raw_p","rank_biserial","n_nonzero","holm_all10","holm_advanced_control6"
+"original_RJ","No Scaffold","Basic Prompt",FALSE,0.225,0.687721252441406,0.105263157894737,18,1,NA
+"original_RJ","No Scaffold","Advanced System Prompt",TRUE,0.525,0.321559906005859,0.257142857142857,20,1,0.643119812011719
+"original_RJ","No Scaffold","Advanced System Prompt + MCP",TRUE,1.125,0.0481224060058594,0.5,20,0.457344055175781,0.274406433105469
+"original_RJ","No Scaffold","Advanced System Prompt + RAG",TRUE,1,0.0457344055175781,0.515789473684211,19,0.457344055175781,0.274406433105469
+"original_RJ","Basic Prompt","Advanced System Prompt",TRUE,0.3,0.670143127441406,0.10952380952381,20,1,0.670143127441406
+"original_RJ","Basic Prompt","Advanced System Prompt + MCP",TRUE,0.9,0.0936050415039062,0.442105263157895,19,0.74884033203125,0.374420166015625
+"original_RJ","Basic Prompt","Advanced System Prompt + RAG",TRUE,0.775,0.114582061767578,0.41578947368421,19,0.802074432373047,0.374420166015625
+"original_RJ","Advanced System Prompt","Advanced System Prompt + MCP",FALSE,0.6,0.260513305664062,0.290476190476191,20,1,NA
+"original_RJ","Advanced System Prompt","Advanced System Prompt + RAG",FALSE,0.475,0.257244110107422,0.290476190476191,20,1,NA
+"original_RJ","Advanced System Prompt + MCP","Advanced System Prompt + RAG",FALSE,-0.125,0.696674346923828,-0.105263157894737,19,1,NA
+"average_normalized","No Scaffold","Basic Prompt",FALSE,0.275,0.553321838378906,0.16374269005848,18,1,NA
+"average_normalized","No Scaffold","Advanced System Prompt",TRUE,0.575,0.246110916137695,0.3,20,1,0.592243194580078
+"average_normalized","No Scaffold","Advanced System Prompt + MCP",TRUE,1,0.0858688354492188,0.438095238095238,20,0.772819519042969,0.429344177246094
+"average_normalized","No Scaffold","Advanced System Prompt + RAG",TRUE,1.025,0.0563125610351562,0.494736842105263,19,0.563125610351562,0.337875366210938
+"average_normalized","Basic Prompt","Advanced System Prompt",TRUE,0.3,0.67711067199707,0.10952380952381,20,1,0.67711067199707
+"average_normalized","Basic Prompt","Advanced System Prompt + MCP",TRUE,0.725,0.197414398193359,0.342105263157895,19,1,0.592243194580078
+"average_normalized","Basic Prompt","Advanced System Prompt + RAG",TRUE,0.75,0.129787445068359,0.4,19,1,0.519149780273438
+"average_normalized","Advanced System Prompt","Advanced System Prompt + MCP",FALSE,0.425,0.380533218383789,0.223809523809524,20,1,NA
+"average_normalized","Advanced System Prompt","Advanced System Prompt + RAG",FALSE,0.45,0.291713714599609,0.276190476190476,20,1,NA
+"average_normalized","Advanced System Prompt + MCP","Advanced System Prompt + RAG",FALSE,0.025,1,0,20,1,NA
+"average_raw","No Scaffold","Basic Prompt",FALSE,0.275,0.553321838378906,0.16374269005848,18,1,NA
+"average_raw","No Scaffold","Advanced System Prompt",TRUE,0.575,0.246110916137695,0.3,20,1,0.592243194580078
+"average_raw","No Scaffold","Advanced System Prompt + MCP",TRUE,1,0.0858688354492188,0.438095238095238,20,0.772819519042969,0.429344177246094
+"average_raw","No Scaffold","Advanced System Prompt + RAG",TRUE,1.025,0.0563125610351562,0.494736842105263,19,0.563125610351562,0.337875366210938
+"average_raw","Basic Prompt","Advanced System Prompt",TRUE,0.3,0.67711067199707,0.10952380952381,20,1,0.67711067199707
+"average_raw","Basic Prompt","Advanced System Prompt + MCP",TRUE,0.725,0.197414398193359,0.342105263157895,19,1,0.592243194580078
+"average_raw","Basic Prompt","Advanced System Prompt + RAG",TRUE,0.75,0.129787445068359,0.4,19,1,0.519149780273438
+"average_raw","Advanced System Prompt","Advanced System Prompt + MCP",FALSE,0.425,0.380533218383789,0.223809523809524,20,1,NA
+"average_raw","Advanced System Prompt","Advanced System Prompt + RAG",FALSE,0.45,0.291713714599609,0.276190476190476,20,1,NA
+"average_raw","Advanced System Prompt + MCP","Advanced System Prompt + RAG",FALSE,0.025,1,0,20,1,NA

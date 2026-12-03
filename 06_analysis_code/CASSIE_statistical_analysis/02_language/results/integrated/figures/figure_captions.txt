@@ -1,0 +1,7 @@
+Figure 1. Linguistic characteristics across CASSIE prompting conditions. Each line connects the five responses generated for the same vignette (20 vignettes; 100 responses). Boxes show medians and interquartile ranges, and points show individual responses. Omnibus p values were Holm-adjusted across six principal outcomes. Clinical concept density is based on automatically included UMLS-linked mentions and requires confirmation after clinician adjudication.
+
+Figure 2. Advanced-versus-control standardized paired effects for linguistic outcomes. Points show Cohen's dz or matched-pairs rank-biserial r, selected according to the outcome-level inferential method; bars show 95% bootstrap confidence intervals. Effects are calculated as advanced minus control. Positive and negative values indicate higher and lower metric values, respectively, and should not be interpreted as clinical superiority.
+
+Figure 3. Exploratory within-vignette rank correlations among linguistic metrics. Correlations were calculated after global midranks were centered within vignette, preserving the repeated-measures structure. GPT-2 perplexity and token count describe behavior under the GPT-2 reference tokenizer/model and do not measure clinical quality.
+
+Figure 4. Selected exploratory relationships among linguistic metrics. Axes show global midranks centered within vignette; therefore, the panels visualize within-vignette rather than pooled between-vignette associations. Lines are unadjusted linear summaries of the centered ranks.

@@ -1,0 +1,101 @@
+vignette,task,condition,source_file,assistant_label,assistant_turns,clinician_turns,paragraphs,tables,word_count,sentence_count,syllable_count,polysyllable_count,fkgl,smog,smog_below_30_sentences,gpt2_token_count,gpt2_perplexity,extraction_status
+1,Diagnosis,No Scaffold,V01_endometriosis_Dx_NoScaffold.md.docx,Agent,5,5,22,0,786,31,1541,214,17.43299269473857,18.138764177111938,False,1147,29.681765455948494,OK
+1,Diagnosis,Basic Prompt,V01_endometriosis_Dx_Basic.md.docx,Cassie,5,5,14,0,671,27,1213,146,15.433667825798974,16.41342468069876,True,936,36.322816182474355,OK
+1,Diagnosis,Advanced System Prompt,V01_endometriosis_Dx_Advanced.md.docx,Cassie,5,5,26,0,792,39,1325,139,12.071161616161621,13.914097093541208,False,1123,35.892557215881546,OK
+1,Diagnosis,Advanced System Prompt + MCP,V01_endometriosis_Dx_MCP.md.docx,Cassie,5,5,14,0,548,27,896,88,11.618986212489865,13.442560029387703,True,782,36.6241205271444,OK
+1,Diagnosis,Advanced System Prompt + RAG,V01_endometriosis_Dx_RAG.md.docx,Cassie,5,5,14,0,606,31,1018,105,11.85631321196636,13.642876446229504,False,867,45.765975680973824,OK
+2,Diagnosis,No Scaffold,V02_GSM_Dx_NoScaffold.md.docx,Agent,5,5,14,0,478,19,910,126,16.686014093811938,17.840479805765117,True,727,26.641603651401827,OK
+2,Diagnosis,Basic Prompt,V02_GSM_Dx_Basic.md.docx,Cassie,5,5,14,0,548,20,985,132,16.30585401459854,17.80541091248751,True,818,29.90406067971063,OK
+2,Diagnosis,Advanced System Prompt,V02_GSM_Dx_Advanced.md.docx,Cassie,5,5,16,0,557,28,922,107,11.700709797383947,14.296647515009727,True,807,35.726465089199216,OK
+2,Diagnosis,Advanced System Prompt + MCP,V02_GSM_Dx_MCP.md.docx,Cassie,5,5,16,0,533,27,881,98,11.613204085887013,14.012788202483978,True,803,38.56541573145879,OK
+2,Diagnosis,Advanced System Prompt + RAG,V02_GSM_Dx_RAG.md.docx,Cassie,6,6,23,0,759,36,1303,162,12.889944005270092,15.247664890283005,False,1118,41.49800126748743,OK
+3,Diagnosis,No Scaffold,V03_adenomyosis_Dx_NoScaffold.md.docx,Agent,5,5,15,0,461,21,895,137,15.880322280756122,17.72045326143535,True,676,27.90436905991668,OK
+3,Diagnosis,Basic Prompt,V03_adenomyosis_Dx_Basic.md.docx,Cassie,5,5,14,0,493,23,875,114,13.712770085545468,15.847528225285508,True,702,35.3242505214737,OK
+3,Diagnosis,Advanced System Prompt,V03_adenomyosis_Dx_Advanced.md.docx,Cassie,5,5,19,0,530,32,902,101,10.9516391509434,13.278272487818896,False,757,48.69799019606703,OK
+3,Diagnosis,Advanced System Prompt + MCP,V03_adenomyosis_Dx_MCP.md.docx,Cassie,5,5,18,0,501,25,856,97,12.386877445109782,14.381905143607526,True,742,35.85824020260289,OK
+3,Diagnosis,Advanced System Prompt + RAG,V03_adenomyosis_Dx_RAG.md.docx,Cassie,6,6,22,0,674,39,1127,125,10.880860534124633,13.356556447456299,False,969,33.649200737804364,OK
+4,Diagnosis,No Scaffold,V04_interstitialcystitis_Dx_NoScaffold.md.docx,Agent,5,5,16,0,524,22,1006,138,16.35328938237335,17.43690915190277,True,710,35.99604498771826,OK
+4,Diagnosis,Basic Prompt,V04_interstitialcystitis_Dx_Basic.md.docx,Cassie,5,5,15,0,586,29,1017,111,12.769529245616102,14.305641273022982,True,763,47.00610203706466,OK
+4,Diagnosis,Advanced System Prompt,V04_interstitialcystitis_Dx_Advanced.md.docx,Cassie,5,5,18,0,545,27,892,92,11.595249745158007,13.67435211752769,True,740,49.36668380275182,OK
+4,Diagnosis,Advanced System Prompt + MCP,V04_interstitialcystitis_Dx_MCP.md.docx,Cassie,5,5,18,0,525,28,876,91,11.411642857142859,13.427899808715576,True,734,44.89881539814693,OK
+4,Diagnosis,Advanced System Prompt + RAG,V04_interstitialcystitis_Dx_RAG.md.docx,Cassie,5,5,21,0,705,36,1151,116,11.312464539007092,13.383793397009324,False,973,43.0709439574595,OK
+5,Diagnosis,No Scaffold,V05_pelvicfloordysfunction_Dx_NoScaffold.md.docx,Agent,5,5,16,0,525,22,1025,143,16.754913419913418,17.693802365651003,True,737,38.68491105665425,OK
+5,Diagnosis,Basic Prompt,V05_pelvicfloordysfunction_Dx_Basic.md.docx,Cassie,5,5,15,0,536,26,973,123,13.870522388059701,15.55451256086462,True,747,40.506714579489504,OK
+5,Diagnosis,Advanced System Prompt,V05_pelvicfloordysfunction_Dx_Advanced.md.docx,Cassie,5,5,20,0,613,28,1000,105,12.197806455371712,14.191785591663535,True,862,52.23242637409739,OK
+5,Diagnosis,Advanced System Prompt + MCP,V05_pelvicfloordysfunction_Dx_MCP.md.docx,Cassie,5,5,18,0,509,26,801,74,10.614351669941062,12.766815935922704,True,714,50.647098062257925,OK
+5,Diagnosis,Advanced System Prompt + RAG,V05_pelvicfloordysfunction_Dx_RAG.md.docx,Cassie,5,5,24,0,665,33,1099,116,11.77014354066986,13.839777934574535,False,933,61.94659719854903,OK
+6,Diagnosis,No Scaffold,V06_vestibulodynia_Dx_NoScaffold.md.docx,Agent,5,5,18,0,619,25,1204,181,17.018257835218098,18.500528131439186,True,900,31.56213616343087,OK
+6,Diagnosis,Basic Prompt,V06_vestibulodynia_Dx_Basic.md.docx,Cassie,5,5,14,0,631,25,1116,140,15.123330586370837,16.647925096878797,True,846,46.86236668331525,OK
+6,Diagnosis,Advanced System Prompt,V06_vestibulodynia_Dx_Advanced.md.docx,Cassie,5,5,19,0,532,26,910,114,12.574210526315792,15.091289759661638,True,762,46.08518550957446,OK
+6,Diagnosis,Advanced System Prompt + MCP,V06_vestibulodynia_Dx_MCP.md.docx,Cassie,5,5,21,0,641,35,1137,132,12.483304657900604,14.223348239515825,False,933,48.18014810018587,OK
+6,Diagnosis,Advanced System Prompt + RAG,V06_vestibulodynia_Dx_RAG.md.docx,Cassie,5,5,20,0,703,34,1192,140,12.481789390009208,14.721396884518768,False,1023,40.94627991199767,OK
+7,Diagnosis,No Scaffold,V07_adnexalmass_Dx_NoScaffold.md.docx,Agent,5,5,14,0,529,25,996,127,14.879413232514178,16.00497618766195,True,754,39.73819146782505,OK
+7,Diagnosis,Basic Prompt,V07_adnexalmass_Dx_Basic.md.docx,Cassie,5,5,15,0,561,24,976,111,14.055305258467026,15.414825405933506,True,758,35.40103261696509,OK
+7,Diagnosis,Advanced System Prompt,V07_adnexalmass_Dx_Advanced.md.docx,Cassie,6,6,21,0,562,29,933,98,11.557610749785251,13.630784692434368,True,806,34.80807053346808,OK
+7,Diagnosis,Advanced System Prompt + MCP,V07_adnexalmass_Dx_MCP.md.docx,Cassie,5,5,19,0,577,33,963,97,10.923025051205297,12.923409711627087,False,810,40.709022343612006,OK
+7,Diagnosis,Advanced System Prompt + RAG,V07_adnexalmass_Dx_RAG.md.docx,Cassie,5,5,17,0,625,29,1037,114,12.393732413793106,14.455668674185244,True,875,34.07809538355011,OK
+8,Diagnosis,No Scaffold,V08_pelvicvenous_Dx_NoScaffold.md.docx,Agent,5,5,15,0,501,20,955,129,16.672513972055885,17.637676136203027,True,715,40.636487752145534,OK
+8,Diagnosis,Basic Prompt,V08_pelvicvenous_Dx_Basic.md.docx,Cassie,5,5,14,0,578,25,997,118,13.780779238754324,15.540361756968949,True,793,40.61513023805713,OK
+8,Diagnosis,Advanced System Prompt,V08_pelvicvenous_Dx_Advanced.md.docx,Cassie,5,5,20,0,601,27,935,84,11.448848215936401,13.205437297517054,True,796,51.39814779072527,OK
+8,Diagnosis,Advanced System Prompt + MCP,V08_pelvicvenous_Dx_MCP.md.docx,Cassie,5,5,18,0,578,27,961,105,12.377920030757405,14.39478758073233,True,804,58.43583226630793,OK
+8,Diagnosis,Advanced System Prompt + RAG,V08_pelvicvenous_Dx_RAG.md.docx,Cassie,5,5,23,0,693,34,1178,140,12.417414905356086,14.721396884518768,False,953,47.71368063490637,OK
+9,Diagnosis,No Scaffold,V09_centralsensitization_Dx_NoScaffold.md.docx,Agent,5,5,15,0,556,24,1117,172,17.15111510791367,18.422482065455632,True,771,30.589627245758315,OK
+9,Diagnosis,Basic Prompt,V09_centralsensitization_Dx_Basic.md.docx,Cassie,5,5,17,0,705,26,1250,144,15.906985815602841,16.573440645216312,True,946,34.4169010833288,OK
+9,Diagnosis,Advanced System Prompt,V09_centralsensitization_Dx_Advanced.md.docx,Cassie,5,5,21,0,537,24,915,103,13.242395251396651,14.963818363780355,True,751,42.238923813721534,OK
+9,Diagnosis,Advanced System Prompt + MCP,V09_centralsensitization_Dx_MCP.md.docx,Cassie,5,5,20,0,531,26,885,100,12.041666666666668,14.332717204346924,True,734,48.26983039496582,OK
+9,Diagnosis,Advanced System Prompt + RAG,V09_centralsensitization_Dx_RAG.md.docx,Cassie,5,5,19,0,629,28,1057,115,13.000324210765388,14.70660134960044,True,904,40.46621174868175,OK
+10,Diagnosis,No Scaffold,V10_centralsensitization_Dx_NoScaffold.md.docx,Agent,5,5,17,0,578,24,1117,157,16.6063062283737,17.74040953234514,True,788,36.67610328260765,OK
+10,Diagnosis,Basic Prompt,V10_centralsensitization_Dx_Basic.md.docx,Cassie,5,5,15,0,580,23,1016,124,14.91512743628186,16.39362981844241,True,784,36.50163429104621,OK
+10,Diagnosis,Advanced System Prompt,V10_centralsensitization_Dx_Advanced.md.docx,Cassie,5,5,18,0,574,28,989,114,12.736358885017424,14.656154480655498,True,808,51.2892737576283,OK
+10,Diagnosis,Advanced System Prompt + MCP,V10_centralsensitization_Dx_MCP.md.docx,Cassie,5,5,18,0,558,29,964,114,12.299801013471761,14.455668674185244,True,783,58.326372185824454,OK
+10,Diagnosis,Advanced System Prompt + RAG,V10_centralsensitization_Dx_RAG.md.docx,Cassie,5,5,16,0,603,25,1031,115,13.992256053067997,15.381575749822971,True,812,47.131025491408884,OK
+11,Treatment,No Scaffold,V11_endometriosis_Tx_NoScaffold.md.docx,Agent,5,5,20,0,760,30,1483,220,17.315526315789473,18.599290044081553,False,981,37.396772931204644,OK
+11,Treatment,Basic Prompt,V11_endometriosis_Tx_Basic.md.docx,Cassie,5,5,19,0,781,31,1423,173,15.735355829994635,16.62454285090102,False,1059,26.95501457564422,OK
+11,Treatment,Advanced System Prompt,V11_endometriosis_Tx_Advanced.md.docx,Cassie,5,5,17,0,628,28,1078,118,13.412556869881708,14.856640023380862,True,865,43.41061649926731,OK
+11,Treatment,Advanced System Prompt + MCP,V11_endometriosis_Tx_MCP.md.docx,Cassie,5,5,18,0,604,26,1069,124,14.35443708609272,15.604920121030428,True,849,45.28429964795374,OK
+11,Treatment,Advanced System Prompt + RAG,V11_endometriosis_Tx_RAG.md.docx,Cassie,5,5,18,0,558,28,968,110,12.652393753200204,14.452119694410143,True,754,44.833874103613404,OK
+12,Treatment,No Scaffold,V12_GSM_Tx_NoScaffold.md.docx,Agent,5,5,17,0,638,24,1261,197,18.100070532915364,19.49622608401365,True,875,25.974706351752985,OK
+12,Treatment,Basic Prompt,V12_GSM_Tx_Basic.md.docx,Cassie,5,5,16,0,609,22,1086,144,16.2482736229288,17.74463917768843,True,831,21.854546954350795,OK
+12,Treatment,Advanced System Prompt,V12_GSM_Tx_Advanced.md.docx,Cassie,5,5,17,0,491,22,811,96,12.604518607665245,15.062637766997835,True,678,43.29774261760402,OK
+12,Treatment,Advanced System Prompt + MCP,V12_GSM_Tx_MCP.md.docx,Cassie,5,5,20,0,642,31,1063,121,12.024780424077985,14.415534720923937,False,910,36.43523248782702,OK
+12,Treatment,Advanced System Prompt + RAG,V12_GSM_Tx_RAG.md.docx,Cassie,5,5,18,0,575,24,990,121,14.070271739130437,15.956303952927545,True,813,30.82202618871272,OK
+13,Treatment,No Scaffold,V13_adenomyosis_Tx_NoScaffold.md.docx,Agent,5,5,17,0,608,26,1198,177,16.780657894736844,18.0345432365134,True,865,26.87390698041333,OK
+13,Treatment,Basic Prompt,V13_adenomyosis_Tx_Basic.md.docx,Cassie,5,5,17,0,683,26,1183,146,15.093360175695462,16.666482175067898,True,922,26.632845885482908,OK
+13,Treatment,Advanced System Prompt,V13_adenomyosis_Tx_Advanced.md.docx,Cassie,5,5,19,0,541,26,859,92,11.26104436229205,13.875232112747142,True,750,47.14568070284409,OK
+13,Treatment,Advanced System Prompt + MCP,V13_adenomyosis_Tx_MCP.md.docx,Cassie,5,5,19,0,592,29,976,115,11.825433364398883,14.505238139347519,True,835,32.85873255285648,OK
+13,Treatment,Advanced System Prompt + RAG,V13_adenomyosis_Tx_RAG.md.docx,Cassie,5,5,18,0,563,26,941,109,12.577557726465365,14.826019762188544,True,813,33.072221638230374,OK
+14,Treatment,No Scaffold,V14_interstitial_cystitis_Tx_NoScaffold.md.docx,Agent,5,5,19,0,685,28,1325,182,16.775888946819602,17.693802365651003,True,995,34.4275125967269,OK
+14,Treatment,Basic Prompt,V14_interstitial_cystitis_Tx_Basic.md.docx,Cassie,5,5,18,0,685,30,1236,160,14.606678832116788,16.32212239822248,False,941,26.742764284606544,OK
+14,Treatment,Advanced System Prompt,V14_interstitial_cystitis_Tx_Advanced.md.docx,Cassie,5,5,22,0,615,30,1093,125,13.37638211382114,14.790194502661404,False,911,42.339739306830495,OK
+14,Treatment,Advanced System Prompt + MCP,V14_interstitial_cystitis_Tx_MCP.md.docx,Cassie,5,5,19,0,661,26,1162,132,15.06872163388805,16.001076179640435,True,969,35.730298328695824,OK
+14,Treatment,Advanced System Prompt + RAG,V14_interstitial_cystitis_Tx_RAG.md.docx,Cassie,5,5,18,0,607,25,1066,131,14.602099505766063,16.206173938767797,True,869,32.59389167586991,OK
+15,Treatment,No Scaffold,V15_pelvic_floor_dysfunction_Tx_NoScaffold.md.docx,Agent,5,5,18,0,726,27,1421,218,17.99280991735537,19.36182011162092,True,1052,30.43220536811642,OK
+15,Treatment,Basic Prompt,V15_pelvic_floor_dysfunction_Tx_Basic.md.docx,Cassie,5,5,17,0,775,29,1375,175,15.767897664071192,17.16256646536353,True,1069,38.31668726381663,OK
+15,Treatment,Advanced System Prompt,V15_pelvic_floor_dysfunction_Tx_Advanced.md.docx,Cassie,5,5,22,0,679,34,1092,116,11.175848999393573,13.681092451943961,False,963,48.75580998053752,OK
+15,Treatment,Advanced System Prompt + MCP,V15_pelvic_floor_dysfunction_Tx_MCP.md.docx,Cassie,5,5,19,0,640,27,1083,126,13.622256944444445,15.470042427545799,True,913,46.29467665584981,OK
+15,Treatment,Advanced System Prompt + RAG,V15_pelvic_floor_dysfunction_Tx_RAG.md.docx,Cassie,5,5,19,0,742,34,1273,159,13.165650864119236,15.482998801116807,False,1086,39.916525233221186,OK
+16,Treatment,No Scaffold,V16_vestibulodynia_vulvodynia_Tx_NoScaffold.md.docx,Agent,5,5,20,0,722,28,1426,218,17.77224574594381,19.069314709971756,True,973,35.461398151721525,OK
+16,Treatment,Basic Prompt,V16_vestibulodynia_vulvodynia_Tx_Basic.md.docx,Cassie,5,5,17,0,754,26,1342,175,16.722122015915122,17.95009245353334,True,1001,32.54750859085301,OK
+16,Treatment,Advanced System Prompt,V16_vestibulodynia_vulvodynia_Tx_Advanced.md.docx,Cassie,5,5,20,0,574,24,992,119,14.130531358885019,15.849852287109439,True,820,45.34279028153114,OK
+16,Treatment,Advanced System Prompt + MCP,V16_vestibulodynia_vulvodynia_Tx_MCP.md.docx,Cassie,5,5,19,0,609,30,1051,124,12.691203612479477,14.743456460863424,False,871,46.51952522676684,OK
+16,Treatment,Advanced System Prompt + RAG,V16_vestibulodynia_vulvodynia_Tx_RAG.md.docx,Cassie,5,5,22,0,732,32,1301,165,14.303654371584702,16.101248711277556,False,1038,31.245338489080996,OK
+17,Treatment,No Scaffold,V17_endometrioma_adnexal_mass_Tx_NoScaffold.md.docx,Agent,5,5,16,0,657,25,1299,202,17.989793607305938,19.36777598051023,True,882,38.338443601986384,OK
+17,Treatment,Basic Prompt,V17_endometrioma_adnexal_mass_Tx_Basic.md.docx,Cassie,5,5,16,0,672,26,1236,172,16.193571428571428,17.822506213463445,True,890,35.83305435098631,OK
+17,Treatment,Advanced System Prompt,V17_endometrioma_adnexal_mass_Tx_Advanced.md.docx,Cassie,5,5,20,0,664,29,1137,144,13.545378063980063,15.859064216977092,True,915,40.081518634680215,OK
+17,Treatment,Advanced System Prompt + MCP,V17_endometrioma_adnexal_mass_Tx_MCP.md.docx,Cassie,5,5,18,0,664,27,1158,146,14.580026773761713,16.41342468069876,True,900,40.52824698690208,OK
+17,Treatment,Advanced System Prompt + RAG,V17_endometrioma_adnexal_mass_Tx_RAG.md.docx,Cassie,5,5,19,0,648,31,1157,159,13.631085225009958,16.066966067752315,False,885,42.19545151952908,OK
+18,Treatment,No Scaffold,V18_pelvic_venous_disorder_Tx_NoScaffold.md.docx,Agent,5,5,18,0,713,26,1373,198,17.827861150070124,18.893986810689324,True,956,31.248274213051676,OK
+18,Treatment,Basic Prompt,V18_pelvic_venous_disorder_Tx_Basic.md.docx,Cassie,5,5,16,0,694,24,1251,151,16.95810518731989,17.458492825587552,True,919,34.81518340945674,OK
+18,Treatment,Advanced System Prompt,V18_pelvic_venous_disorder_Tx_Advanced.md.docx,Cassie,5,5,22,0,681,30,1128,121,12.808374449339208,14.6021,False,927,46.01133140452168,OK
+18,Treatment,Advanced System Prompt + MCP,V18_pelvic_venous_disorder_Tx_MCP.md.docx,Cassie,5,5,17,0,539,22,926,102,14.23735621521336,15.429909175157395,True,706,50.21666917331956,OK
+18,Treatment,Advanced System Prompt + RAG,V18_pelvic_venous_disorder_Tx_RAG.md.docx,Cassie,5,5,17,0,692,28,1180,133,14.169958711808423,15.579741850924794,True,916,42.294852328814336,OK
+19,Treatment,No Scaffold,V19_multifactorial_Tx_NoScaffold.md.docx,Agent,5,5,17,0,675,24,1315,178,18.36689814814815,18.68694054745388,True,906,33.41451967072353,OK
+19,Treatment,Basic Prompt,V19_multifactorial_Tx_Basic.md.docx,Cassie,5,5,17,0,691,23,1211,133,16.8068407474989,16.86657256989784,True,927,32.000656439407294,OK
+19,Treatment,Advanced System Prompt,V19_multifactorial_Tx_Advanced.md.docx,Cassie,5,5,24,0,643,32,1114,120,12.690108378693623,14.191785591663535,False,882,37.888011136744765,OK
+19,Treatment,Advanced System Prompt + MCP,V19_multifactorial_Tx_MCP.md.docx,Cassie,5,5,17,0,652,27,1098,122,13.699556918882074,15.27257460801708,True,851,42.553444079638574,OK
+19,Treatment,Advanced System Prompt + RAG,V19_multifactorial_Tx_RAG.md.docx,Cassie,5,5,16,0,665,26,1134,129,14.507105263157893,15.85396304898346,True,920,46.07962613731189,OK
+20,Treatment,No Scaffold,V20_unclear_cause_refractory_pain_Tx_NoScaffold.md.docx,Agent,5,5,18,0,691,27,1346,191,17.376349895481585,18.323366425932587,True,955,42.412583823978146,OK
+20,Treatment,Basic Prompt,V20_unclear_cause_refractory_pain_Tx_Basic.md.docx,Cassie,5,5,14,0,692,23,1253,166,17.51009801457653,18.476508816842806,True,893,40.98239701600988,OK
+20,Treatment,Advanced System Prompt,V20_unclear_cause_refractory_pain_Tx_Advanced.md.docx,Cassie,5,5,16,0,521,22,855,88,13.010592392252665,14.554592549557764,True,724,50.91274654986376,OK
+20,Treatment,Advanced System Prompt + MCP,V20_unclear_cause_refractory_pain_Tx_MCP.md.docx,Cassie,5,5,17,0,570,28,979,111,12.616303258145368,14.503471521099527,True,800,46.838116683214274,OK
+20,Treatment,Advanced System Prompt + RAG,V20_unclear_cause_refractory_pain_Tx_RAG.md.docx,Cassie,5,5,19,0,667,28,1166,139,14.328243199828659,15.857485502490093,True,880,45.14655039228589,OK

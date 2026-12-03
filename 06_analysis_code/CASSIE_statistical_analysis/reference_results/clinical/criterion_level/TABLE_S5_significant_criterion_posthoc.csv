@@ -1,0 +1,2 @@
+"Criterion","Comparison","Mean scores","Mean difference","Weighted-total contribution, points","Improved/tied/worsened","Raw p","Holm p within criterion","Holm p across 42 advanced-control tests"
+"Citation accuracy and relevance","Basic Prompt vs Advanced System Prompt + MCP","1.50 vs 2.15","0.65","2.07","11/9/0","<0.001","0.010","0.041"

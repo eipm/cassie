@@ -1,0 +1,26 @@
+panel,condition,mean_weighted_score,mean_score_midrank,rank_points_midrank,total_rank_points
+Rater_A_own,No Scaffold,78.52852852852854,3.0,3.5,6.0
+Rater_A_own,Basic Prompt,71.77177177177177,4.0,5.0,3.0
+Rater_A_own,Advanced System Prompt,81.53153153153153,1.0,1.0,8.0
+Rater_A_own,Advanced System Prompt + MCP,80.48048048048048,2.0,2.0,7.0
+Rater_A_own,Advanced System Prompt + RAG,70.7957957957958,5.0,3.5,6.0
+Rater_B_own,No Scaffold,85.29411764705883,5.0,5.0,3.0
+Rater_B_own,Basic Prompt,85.99439775910363,4.0,4.0,4.0
+Rater_B_own,Advanced System Prompt,87.53501400560224,3.0,3.0,5.5
+Rater_B_own,Advanced System Prompt + MCP,91.87675070028011,2.0,1.0,9.0
+Rater_B_own,Advanced System Prompt + RAG,92.85714285714286,1.0,2.0,8.5
+LLM_original_RJ,No Scaffold,85.28368794326241,4.0,4.0,4.0
+LLM_original_RJ,Basic Prompt,84.57446808510639,5.0,5.0,3.5
+LLM_original_RJ,Advanced System Prompt,87.05673758865248,3.0,2.0,7.0
+LLM_original_RJ,Advanced System Prompt + MCP,88.82978723404256,2.0,3.0,6.5
+LLM_original_RJ,Advanced System Prompt + RAG,90.42553191489361,1.0,1.0,9.0
+LLM_Rater_A_weights,No Scaffold,83.33333333333334,4.0,4.0,4.0
+LLM_Rater_A_weights,Basic Prompt,82.73273273273273,5.0,5.0,3.5
+LLM_Rater_A_weights,Advanced System Prompt,85.28528528528528,3.0,2.0,7.0
+LLM_Rater_A_weights,Advanced System Prompt + MCP,86.93693693693695,2.0,3.0,5.5
+LLM_Rater_A_weights,Advanced System Prompt + RAG,90.84084084084084,1.0,1.0,10.0
+LLM_Rater_B_weights,No Scaffold,83.75350140056022,4.0,4.0,4.0
+LLM_Rater_B_weights,Basic Prompt,83.19327731092437,5.0,5.0,3.5
+LLM_Rater_B_weights,Advanced System Prompt,85.57422969187675,3.0,2.0,7.0
+LLM_Rater_B_weights,Advanced System Prompt + MCP,87.25490196078431,2.0,3.0,5.5
+LLM_Rater_B_weights,Advanced System Prompt + RAG,91.45658263305322,1.0,1.0,10.0

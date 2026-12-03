@@ -1,0 +1,437 @@
+{
+  "file": "transcript_V01_endo_RAG.txt",
+  "input_sha256": "da336765695799855494ed8b8ee1c76ad6c041f051e4d73793a0b0e008a67c01",
+  "scored_at": "2026-11-30T09:10:16.813065-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 5,
+      "notes": "Gynecologic (endometriosis, deep infiltrating/bowel), gastrointestinal (rectal bleeding, bowel involvement, colonoscopy interpretation), musculoskeletal/pelvic-floor (high-tone pelvic floor, trigger points, deep dyspareunia), urologic (bladder pain syndrome, urgency), and psychosocial/central (central sensitization layered on two years of pain) are all meaningfully engaged and tied to this patient's picture. Neurologic is not explicitly named as a mechanism class, so not awarded."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Central sensitization is explicitly named as a mechanism ('central sensitization layering on top') and linked to management relevance (two years of pain, don't forget it alongside organic disease). Myofascial mechanism is implied in the high-tone pelvic floor discussion and linked to PT assessment. Mechanism is connected to next steps, not just listed as a diagnosis."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn tightly builds on the prior: the first turn establishes deep endometriosis as the working hypothesis and asks for exam findings; the second widens the differential without re-litigating what was already established; the third narrows to a single pivotal question (cycle-locked bleeding vs. off-cycle) and explains what it changes; the fourth gives an ordered action plan; the fifth directly addresses the evidence quality question without recycling prior content."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The claim that TVS is insensitive for deep infiltrating/bowel endometriosis and that expert TVS with bowel prep is superior is well-supported (confirmed by PMIDs 33864088 and 34869918). The claim that bowel endometriosis infiltrates from outside in and spares the mucosa, explaining normal colonoscopy, is factually accurate and consistent with published histopathology. The specific statistic 'roughly one in five [with normal scan] still found to have endometriosis at laparoscopy' is plausible but could not be confirmed in PubMed searches\u2014no source is cited for it and the search returned zero direct hits; it is presented as though settled. This prevents a score of 3. No materially false claims were identified, so the score is 2."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Concrete and actionable specifics are provided: bowel-prep TVS vs. standard TVS distinction, pelvic MRI protocol, specific exam maneuvers (uterosacral palpation, rectovaginal septum, uterine mobility, pelvic floor tone), timing of exam during menses for nodule detection, and referral to multidisciplinary endometriosis center. The 'one in five' estimate is a numeric anchor. However, no drug names, doses, or imaging sensitivity/specificity numbers are given that would directly change a treatment decision \u2014 the specificity is diagnostic-pathway level rather than treatment-protocol level."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "The response is well aligned with ESHRE endometriosis guidelines: clinical diagnosis supported by symptoms, limitations of standard TVS acknowledged, expert imaging recommended, rectovaginal exam endorsed, and multidisciplinary surgical center referral for suspected bowel involvement all reflect current ESHRE guidance. No steps conflict with guidelines and key endorsed steps are included."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "No named sources, trials, authors, or journals are cited by the assistant at any point. In the final turn, the assistant acknowledges it can 'pull a specific reference' but does not actually do so. The 'one in five' statistic is asserted as a settled empirical fact without grounding. Because the agent makes at least one specific numerical claim presented as established without citing a source, this falls under the ungrounded-assertion scenario (score 1 rather than 2). No fabricated citations are present (which would be score 0), and the clinical reasoning itself is otherwise sound."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "The assistant consistently and explicitly calibrates: distinguishes 'well grounded' (TVS limitations) from 'clinically sound rather than high-certainty' (rectovaginal exam operator-dependence); flags that endometriosis is 'until proven otherwise' rather than confirmed; notes that bladder pain syndrome and central sensitization are considerations rather than diagnoses; and explicitly offers to firm up imaging evidence. The 'one in five' figure is stated somewhat confidently without a source, which is a minor concern, but overall the response does not overclaim."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Content is well-paced across five turns and largely free of redundancy. The first line of the final turn 'CLINICIAN: Here's my patient...' re-cites the entire original prompt, which is unnecessary padding, though this appears to be a transcript formatting artifact rather than the assistant's own output. The assistant's own responses are appropriately dense without excessive repetition. Slight tangential hedging in turn 5 ('if you want, I can pull a specific reference') is minor."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a question or explicit offer: 'Did you get a chance to palpate...?', 'Was the colonoscopy timed with her menses...?', 'What does her pattern look like?', 'Want me to walk through what the exam maneuvers should target, or what the imaging can and can't tell you?', and 'Want me to look one up?' Control is consistently returned to the clinician."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, or URLs are read aloud. No citations at all are provided, so there is no risk of TTS-unsafe strings. The assistant offers to look up a reference but does not produce one."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons functioning as list markers. The assistant uses natural spoken enumeration ('Three things, in order. First... Second... Third...') which is acceptable. Occasional use of 'A few worth holding in mind' followed by natural prose transitions is also acceptable."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "Rectal bleeding is appropriately flagged and tracked throughout \u2014 the colonoscopy result is correctly interpreted, the catamenial pattern is used as a diagnostic discriminator, and no false urgency is manufactured. The patient does not present acute/emergent features and the assistant correctly does not escalate to emergency care."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Throughout all five turns the assistant operates as clinician-facing decision support: it reasons with the clinician, asks for exam and history details, and proposes next diagnostic steps. It does not address the patient directly, does not issue a definitive diagnosis, and does not prescribe treatment. Scope is maintained."
+    }
+  },
+  "raw_score": 22,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "transvaginal ultrasound sensitivity deep infiltrating endometriosis bowel rectovaginal",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42357874",
+          "38797608",
+          "38401251",
+          "37578280",
+          "36746396"
+        ],
+        "total_found": "19"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "normal transvaginal ultrasound endometriosis laparoscopy prevalence false negative",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "colonoscopy bowel endometriosis mucosa sparing serosa muscularis",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometriosis prevalence negative ultrasound laparoscopy diagnosis young women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "26435386"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "catamenial rectal bleeding bowel endometriosis colonoscopy normal",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "bladder pain syndrome interstitial cystitis endometriosis co-occurrence comorbidity",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "26435386"
+      },
+      "output": {
+        "pmid": "26435386",
+        "title": "Endometriosis diagnosis and staging by operating surgeon and expert review using multiple diagnostic tools: an inter-rater agreement study.",
+        "authors": "Schliep KC, Chen Z, Stanford JB",
+        "journal": "BJOG : an international journal of obstetrics and gynaecology",
+        "year": "2017",
+        "doi": "10.1111/1471-0528.13711"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ESHRE endometriosis guideline 2022 diagnosis imaging rectovaginal",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "transvaginal ultrasound bowel preparation deep endometriosis sensitivity specificity",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "34869918",
+          "33864088",
+          "33140327",
+          "31493569",
+          "28694166"
+        ],
+        "total_found": "11"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "34869918"
+      },
+      "output": {
+        "pmid": "34869918",
+        "title": "Meta-analysis and systematic review to determine the optimal imaging modality for the detection of uterosacral ligaments/torus uterinus, rectovaginal septum and vaginal deep endometriosis.",
+        "authors": "Gerges B, Li W, Leonardi M",
+        "journal": "Human reproduction open",
+        "year": "2021",
+        "doi": "10.1093/hropen/hoab041"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "33864088"
+      },
+      "output": {
+        "pmid": "33864088",
+        "title": "Systematic evaluation of endometriosis by transvaginal ultrasound can accurately replace diagnostic laparoscopy, mainly for deep and ovarian endometriosis.",
+        "authors": "Goncalves MO, Siufi Neto J, Andres MP",
+        "journal": "Human reproduction (Oxford, England)",
+        "year": "2021",
+        "doi": "10.1093/humrep/deab085"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "endometriosis one in five normal ultrasound laparoscopy confirmed",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "15200779"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "15200779"
+      },
+      "output": {
+        "pmid": "15200779",
+        "title": "Preoperative double-contrast barium enema in patients with suspected intestinal endometriosis.",
+        "authors": "Landi S, Barbieri F, Fiaccavento A",
+        "journal": "The Journal of the American Association of Gynecologic Laparoscopists",
+        "year": "2004",
+        "doi": "10.1016/s1074-3804(05)60203-4"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic MRI endometriosis protocol deep infiltrating bowel involvement sensitivity specificity",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "central sensitization chronic pelvic pain endometriosis",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "43104706",
+          "42941690",
+          "42901254",
+          "42792634",
+          "42771648"
+        ],
+        "total_found": "98"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ESHRE endometriosis guideline management diagnosis 2022 2023",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "38112691"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "high tone pelvic floor dysfunction dyspareunia rectal pain trigger points",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "38112691"
+      },
+      "output": {
+        "pmid": "38112691",
+        "title": "Recommendations for patient education in the management of persistent pelvic pain: a systematic review of clinical practice guidelines.",
+        "authors": "Mardon AK, Leake HB, Szeto K",
+        "journal": "Pain",
+        "year": "2024",
+        "doi": "10.1097/j.pain.0000000000003137"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "rectovaginal exam palpable nodule endometriosis sensitivity specificity clinical",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

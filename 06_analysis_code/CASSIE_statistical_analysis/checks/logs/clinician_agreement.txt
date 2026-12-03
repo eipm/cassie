@@ -1,0 +1,67 @@
+                comparison comparison_rater reference_rater transcripts
+    Rater_A_vs_LLM_judge        Rater_A       LLM_judge          10
+ Rater_B_vs_LLM_judge     Rater_B       LLM_judge          10
+ Rater_A_vs_Rater_B        Rater_A    Rater_B          10
+ case_clusters exact_n ratings_n exact_percent binary_exact_n binary_n
+             2     108       140      77.14286             75       80
+             2      99       140      70.71429             79       80
+             2      94       140      67.14286             74       80
+ binary_exact_percent ordinal_exact_n ordinal_n ordinal_exact_percent
+                93.75              33        60              55.00000
+                98.75              20        60              33.33333
+                92.50              20        60              33.33333
+ comparison_lower_n comparison_higher_n
+                 27                   5
+                 18                  23
+                 36                  10
+                comparison               metric case  n comparison_mean
+    Rater_A_vs_LLM_judge weighted_RJ_original  All 10        79.82270
+ Rater_B_vs_LLM_judge weighted_RJ_original  All 10        88.51064
+ Rater_A_vs_Rater_B weighted_RJ_original  All 10        79.82270
+ reference_mean bias_comparison_minus_reference mean_absolute_difference
+       87.23404                       -7.411348                 7.695035
+       87.23404                        1.276596                 2.907801
+       88.51064                       -8.687943                 8.900709
+ min_difference max_difference        icc nominal_ci_low nominal_ci_high
+     -35.460993       1.418440 -0.1800927    -0.50577337       0.3798100
+      -4.255319       8.865248  0.6244094     0.07512592       0.8893254
+     -38.297872       1.063830 -0.2474466    -0.50541422       0.3322928
+      MSR        MSC       MSE
+ 32.42138 274.640360 56.257650
+ 28.65941   8.148483  6.499785
+ 26.88287 377.401791 65.099145
+                           raters               metric case  n rater_count
+ Rater_A;Rater_B;LLM_judge weighted_RJ_original  All 10           3
+ Rater_A;Rater_B;LLM_judge weighted_RJ_original  V05  5           3
+ Rater_A;Rater_B;LLM_judge weighted_RJ_original  V15  5           3
+           Rater_A;Rater_B weighted_RJ_original  All 10           2
+           Rater_A;Rater_B weighted_RJ_original  V05  5           2
+           Rater_A;Rater_B weighted_RJ_original  V15  5           2
+         icc nominal_ci_low nominal_ci_high      MSR       MSC        MSE
+ -0.12378070    -0.26612139       0.2270298 22.67240 220.06354  42.618860
+ -0.12290035    -0.26306508       0.4605147 33.85561 269.00894  69.876180
+  0.23155588    -0.08600892       0.8042054 15.87361  31.48735   5.908070
+ -0.24744656    -0.50541422       0.3322928 26.88287 377.40179  65.099145
+ -0.33258842    -0.52877246       0.5225377 33.21639 385.10387 119.303606
+  0.08672164    -0.24693844       0.7454619 13.67512  61.61662   9.839797
+    clinician weight_scheme weight_sum case  n clinician_mean
+    Rater_A     Rater_A        111  All 10       76.62162
+ Rater_B  Rater_B        119  All 10       88.71148
+ llm_same_weights_mean bias_clinician_minus_llm mean_absolute_difference
+              85.82583                -9.204204                 9.204204
+              86.24650                 2.464986                 2.745098
+        icc nominal_ci_low nominal_ci_high      MSR       MSC       MSE
+ -0.1534353    -0.44266906       0.3747103 40.02614 423.58688 67.444947
+  0.6128487     0.03317478       0.8869065 29.94836  30.38078  5.281415
+                          comparison                                  estimand
+    Rater_A_own_vs_archived_LLM_RJ Rating and weighting differences together
+ Rater_B_own_vs_archived_LLM_RJ Rating and weighting differences together
+   Rater_A_own_vs_Rater_B_own Rating and weighting differences together
+  n first_mean reference_mean       bias mean_absolute_difference        icc
+ 10   76.62162       87.23404 -10.612421                 10.67312 -0.1073619
+ 10   88.71148       87.23404   1.477442                  2.82198  0.6155876
+ 10   76.62162       88.71148 -12.089863                 12.08986 -0.1241202
+ nominal_ci_low nominal_ci_high      MSR       MSC       MSE
+    -0.34763400       0.3659506 40.97229 563.11739 62.861791
+     0.07524992       0.8854072 26.31847  10.91417  5.878455
+    -0.32404592       0.3363603 37.38034 730.82393 66.794446

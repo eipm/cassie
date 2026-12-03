@@ -1,0 +1,27 @@
+ weight_scheme                                       direction       raw_p
+      original        Advanced System Prompt minus No Scaffold 0.156118393
+      original  Advanced System Prompt + MCP minus No Scaffold 0.013158798
+      original  Advanced System Prompt + RAG minus No Scaffold 0.005954742
+      original       Advanced System Prompt minus Basic Prompt 0.248996735
+      original Advanced System Prompt + MCP minus Basic Prompt 0.058631897
+      original Advanced System Prompt + RAG minus Basic Prompt 0.050144196
+    additional        Advanced System Prompt minus No Scaffold 0.226642609
+    additional  Advanced System Prompt + MCP minus No Scaffold 0.049488068
+    additional  Advanced System Prompt + RAG minus No Scaffold 0.007907867
+    additional       Advanced System Prompt minus Basic Prompt 0.491958618
+    additional Advanced System Prompt + MCP minus Basic Prompt 0.153347015
+    additional Advanced System Prompt + RAG minus Basic Prompt 0.055770874
+ holm_primary6 rank_biserial    rb_ci_low rb_ci_high
+    0.31223679     0.3666667 -0.123809524  0.7619048
+    0.06579399     0.6190476  0.195238095  0.9142857
+    0.03572845     0.6947368  0.290476190  0.9415205
+    0.31223679     0.3000000 -0.204761905  0.7333333
+    0.20057678     0.4947368  0.004774436  0.8476190
+    0.20057678     0.5105263  0.038166249  0.8666667
+    0.46004105     0.3142857 -0.180952381  0.7333333
+    0.24744034     0.5000000  0.038095238  0.8619048
+    0.04744720     0.6736842  0.257142857  0.9428571
+    0.49195862     0.1809524 -0.328571429  0.6571429
+    0.46004105     0.3789474 -0.137254902  0.7809524
+    0.24744034     0.5000000 -0.005847953  0.8431373
+Exhaustive 2^19 sign enumeration agrees

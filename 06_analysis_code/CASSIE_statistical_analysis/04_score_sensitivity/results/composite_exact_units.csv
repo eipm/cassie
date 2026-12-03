@@ -1,0 +1,201 @@
+"weight_scheme","vignette","condition","exact_units","score_100"
+"original","V01","No Scaffold",424,75.177304964539
+"original","V01","Basic Prompt",478,84.7517730496454
+"original","V01","Advanced System Prompt",510,90.4255319148936
+"original","V01","Advanced System Prompt + MCP",508,90.0709219858156
+"original","V01","Advanced System Prompt + RAG",490,86.8794326241135
+"original","V02","No Scaffold",436,77.3049645390071
+"original","V02","Basic Prompt",392,69.5035460992908
+"original","V02","Advanced System Prompt",480,85.1063829787234
+"original","V02","Advanced System Prompt + MCP",490,86.8794326241135
+"original","V02","Advanced System Prompt + RAG",472,83.6879432624114
+"original","V03","No Scaffold",434,76.9503546099291
+"original","V03","Basic Prompt",434,76.9503546099291
+"original","V03","Advanced System Prompt",490,86.8794326241135
+"original","V03","Advanced System Prompt + MCP",430,76.241134751773
+"original","V03","Advanced System Prompt + RAG",410,72.6950354609929
+"original","V04","No Scaffold",442,78.3687943262411
+"original","V04","Basic Prompt",480,85.1063829787234
+"original","V04","Advanced System Prompt",526,93.2624113475177
+"original","V04","Advanced System Prompt + MCP",546,96.8085106382979
+"original","V04","Advanced System Prompt + RAG",486,86.1702127659574
+"original","V05","No Scaffold",476,84.3971631205674
+"original","V05","Basic Prompt",486,86.1702127659574
+"original","V05","Advanced System Prompt",494,87.5886524822695
+"original","V05","Advanced System Prompt + MCP",534,94.6808510638298
+"original","V05","Advanced System Prompt + RAG",528,93.6170212765958
+"original","V06","No Scaffold",460,81.5602836879433
+"original","V06","Basic Prompt",508,90.0709219858156
+"original","V06","Advanced System Prompt",468,82.9787234042553
+"original","V06","Advanced System Prompt + MCP",478,84.7517730496454
+"original","V06","Advanced System Prompt + RAG",510,90.4255319148936
+"original","V07","No Scaffold",434,76.9503546099291
+"original","V07","Basic Prompt",424,75.177304964539
+"original","V07","Advanced System Prompt",418,74.113475177305
+"original","V07","Advanced System Prompt + MCP",414,73.4042553191489
+"original","V07","Advanced System Prompt + RAG",458,81.2056737588652
+"original","V08","No Scaffold",478,84.7517730496454
+"original","V08","Basic Prompt",468,82.9787234042553
+"original","V08","Advanced System Prompt",488,86.5248226950355
+"original","V08","Advanced System Prompt + MCP",528,93.6170212765958
+"original","V08","Advanced System Prompt + RAG",468,82.9787234042553
+"original","V09","No Scaffold",536,95.0354609929078
+"original","V09","Basic Prompt",524,92.9078014184397
+"original","V09","Advanced System Prompt",480,85.1063829787234
+"original","V09","Advanced System Prompt + MCP",486,86.1702127659574
+"original","V09","Advanced System Prompt + RAG",500,88.6524822695036
+"original","V10","No Scaffold",494,87.5886524822695
+"original","V10","Basic Prompt",536,95.0354609929078
+"original","V10","Advanced System Prompt",468,82.9787234042553
+"original","V10","Advanced System Prompt + MCP",498,88.2978723404255
+"original","V10","Advanced System Prompt + RAG",498,88.2978723404255
+"original","V11","No Scaffold",434,76.9503546099291
+"original","V11","Basic Prompt",460,81.5602836879433
+"original","V11","Advanced System Prompt",556,98.581560283688
+"original","V11","Advanced System Prompt + MCP",478,84.7517730496454
+"original","V11","Advanced System Prompt + RAG",490,86.8794326241135
+"original","V12","No Scaffold",464,82.2695035460993
+"original","V12","Basic Prompt",444,78.7234042553192
+"original","V12","Advanced System Prompt",518,91.8439716312057
+"original","V12","Advanced System Prompt + MCP",520,92.1985815602837
+"original","V12","Advanced System Prompt + RAG",502,89.0070921985816
+"original","V13","No Scaffold",426,75.531914893617
+"original","V13","Basic Prompt",440,78.0141843971631
+"original","V13","Advanced System Prompt",422,74.822695035461
+"original","V13","Advanced System Prompt + MCP",410,72.6950354609929
+"original","V13","Advanced System Prompt + RAG",500,88.6524822695036
+"original","V14","No Scaffold",476,84.3971631205674
+"original","V14","Basic Prompt",466,82.6241134751773
+"original","V14","Advanced System Prompt",520,92.1985815602837
+"original","V14","Advanced System Prompt + MCP",482,85.4609929078014
+"original","V14","Advanced System Prompt + RAG",492,87.2340425531915
+"original","V15","No Scaffold",486,86.1702127659574
+"original","V15","Basic Prompt",468,82.9787234042553
+"original","V15","Advanced System Prompt",488,86.5248226950355
+"original","V15","Advanced System Prompt + MCP",468,82.9787234042553
+"original","V15","Advanced System Prompt + RAG",492,87.2340425531915
+"original","V16","No Scaffold",486,86.1702127659574
+"original","V16","Basic Prompt",460,81.5602836879433
+"original","V16","Advanced System Prompt",478,84.7517730496454
+"original","V16","Advanced System Prompt + MCP",516,91.4893617021277
+"original","V16","Advanced System Prompt + RAG",538,95.3900709219858
+"original","V17","No Scaffold",426,75.531914893617
+"original","V17","Basic Prompt",426,75.531914893617
+"original","V17","Advanced System Prompt",408,72.3404255319149
+"original","V17","Advanced System Prompt + MCP",444,78.7234042553192
+"original","V17","Advanced System Prompt + RAG",414,73.4042553191489
+"original","V18","No Scaffold",452,80.1418439716312
+"original","V18","Basic Prompt",470,83.3333333333333
+"original","V18","Advanced System Prompt",478,84.7517730496454
+"original","V18","Advanced System Prompt + MCP",522,92.5531914893617
+"original","V18","Advanced System Prompt + RAG",508,90.0709219858156
+"original","V19","No Scaffold",486,86.1702127659574
+"original","V19","Basic Prompt",498,88.2978723404255
+"original","V19","Advanced System Prompt",468,82.9787234042553
+"original","V19","Advanced System Prompt + MCP",534,94.6808510638298
+"original","V19","Advanced System Prompt + RAG",486,86.1702127659574
+"original","V20","No Scaffold",498,88.2978723404255
+"original","V20","Basic Prompt",516,91.4893617021277
+"original","V20","Advanced System Prompt",470,83.3333333333333
+"original","V20","Advanced System Prompt + MCP",488,86.5248226950355
+"original","V20","Advanced System Prompt + RAG",484,85.8156028368794
+"additional","V01","No Scaffold",524,78.6786786786787
+"additional","V01","Basic Prompt",586,87.987987987988
+"additional","V01","Advanced System Prompt",604,90.6906906906907
+"additional","V01","Advanced System Prompt + MCP",602,90.3903903903904
+"additional","V01","Advanced System Prompt + RAG",582,87.3873873873874
+"additional","V02","No Scaffold",542,81.3813813813814
+"additional","V02","Basic Prompt",473,71.021021021021
+"additional","V02","Advanced System Prompt",568,85.2852852852853
+"additional","V02","Advanced System Prompt + MCP",580,87.0870870870871
+"additional","V02","Advanced System Prompt + RAG",560,84.0840840840841
+"additional","V03","No Scaffold",525,78.8288288288288
+"additional","V03","Basic Prompt",525,78.8288288288288
+"additional","V03","Advanced System Prompt",582,87.3873873873874
+"additional","V03","Advanced System Prompt + MCP",517,77.6276276276276
+"additional","V03","Advanced System Prompt + RAG",493,74.024024024024
+"additional","V04","No Scaffold",544,81.6816816816817
+"additional","V04","Basic Prompt",568,85.2852852852853
+"additional","V04","Advanced System Prompt",622,93.3933933933934
+"additional","V04","Advanced System Prompt + MCP",644,96.6966966966967
+"additional","V04","Advanced System Prompt + RAG",561,84.2342342342342
+"additional","V05","No Scaffold",549,82.4324324324324
+"additional","V05","Basic Prompt",561,84.2342342342342
+"additional","V05","Advanced System Prompt",569,85.4354354354354
+"additional","V05","Advanced System Prompt + MCP",617,92.6426426426426
+"additional","V05","Advanced System Prompt + RAG",626,93.993993993994
+"additional","V06","No Scaffold",533,80.03003003003
+"additional","V06","Basic Prompt",600,90.0900900900901
+"additional","V06","Advanced System Prompt",541,81.2312312312312
+"additional","V06","Advanced System Prompt + MCP",553,83.033033033033
+"additional","V06","Advanced System Prompt + RAG",604,90.6906906906907
+"additional","V07","No Scaffold",536,80.4804804804805
+"additional","V07","Basic Prompt",524,78.6786786786787
+"additional","V07","Advanced System Prompt",522,78.3783783783784
+"additional","V07","Advanced System Prompt + MCP",501,75.2252252252252
+"additional","V07","Advanced System Prompt + RAG",570,85.5855855855856
+"additional","V08","No Scaffold",555,83.3333333333333
+"additional","V08","Basic Prompt",541,81.2312312312312
+"additional","V08","Advanced System Prompt",567,85.1351351351351
+"additional","V08","Advanced System Prompt + MCP",624,93.6936936936937
+"additional","V08","Advanced System Prompt + RAG",541,81.2312312312312
+"additional","V09","No Scaffold",632,94.8948948948949
+"additional","V09","Basic Prompt",616,92.4924924924925
+"additional","V09","Advanced System Prompt",557,83.6336336336336
+"additional","V09","Advanced System Prompt + MCP",561,84.2342342342342
+"additional","V09","Advanced System Prompt + RAG",592,88.8888888888889
+"additional","V10","No Scaffold",569,85.4354354354354
+"additional","V10","Basic Prompt",632,94.8948948948949
+"additional","V10","Advanced System Prompt",541,81.2312312312312
+"additional","V10","Advanced System Prompt + MCP",577,86.6366366366366
+"additional","V10","Advanced System Prompt + RAG",588,88.2882882882883
+"additional","V11","No Scaffold",536,80.4804804804805
+"additional","V11","Basic Prompt",533,80.03003003003
+"additional","V11","Advanced System Prompt",658,98.7987987987988
+"additional","V11","Advanced System Prompt + MCP",553,83.033033033033
+"additional","V11","Advanced System Prompt + RAG",580,87.0870870870871
+"additional","V12","No Scaffold",552,82.8828828828829
+"additional","V12","Basic Prompt",528,79.2792792792793
+"additional","V12","Advanced System Prompt",614,92.1921921921922
+"additional","V12","Advanced System Prompt + MCP",616,92.4924924924925
+"additional","V12","Advanced System Prompt + RAG",596,89.4894894894895
+"additional","V13","No Scaffold",530,79.5795795795796
+"additional","V13","Basic Prompt",529,79.4294294294294
+"additional","V13","Advanced System Prompt",509,76.4264264264264
+"additional","V13","Advanced System Prompt + MCP",493,74.024024024024
+"additional","V13","Advanced System Prompt + RAG",594,89.1891891891892
+"additional","V14","No Scaffold",568,85.2852852852853
+"additional","V14","Basic Prompt",558,83.7837837837838
+"additional","V14","Advanced System Prompt",616,92.4924924924925
+"additional","V14","Advanced System Prompt + MCP",572,85.8858858858859
+"additional","V14","Advanced System Prompt + RAG",586,87.987987987988
+"additional","V15","No Scaffold",561,84.2342342342342
+"additional","V15","Basic Prompt",541,81.2312312312312
+"additional","V15","Advanced System Prompt",567,85.1351351351351
+"additional","V15","Advanced System Prompt + MCP",541,81.2312312312312
+"additional","V15","Advanced System Prompt + RAG",584,87.6876876876877
+"additional","V16","No Scaffold",561,84.2342342342342
+"additional","V16","Basic Prompt",533,80.03003003003
+"additional","V16","Advanced System Prompt",553,83.033033033033
+"additional","V16","Advanced System Prompt + MCP",608,91.2912912912913
+"additional","V16","Advanced System Prompt + RAG",636,95.4954954954955
+"additional","V17","No Scaffold",528,79.2792792792793
+"additional","V17","Basic Prompt",528,79.2792792792793
+"additional","V17","Advanced System Prompt",508,76.2762762762763
+"additional","V17","Advanced System Prompt + MCP",548,82.2822822822823
+"additional","V17","Advanced System Prompt + RAG",501,75.2252252252252
+"additional","V18","No Scaffold",525,78.8288288288288
+"additional","V18","Basic Prompt",547,82.1321321321321
+"additional","V18","Advanced System Prompt",553,83.033033033033
+"additional","V18","Advanced System Prompt + MCP",601,90.2402402402402
+"additional","V18","Advanced System Prompt + RAG",602,90.3903903903904
+"additional","V19","No Scaffold",561,84.2342342342342
+"additional","V19","Basic Prompt",588,88.2882882882883
+"additional","V19","Advanced System Prompt",541,81.2312312312312
+"additional","V19","Advanced System Prompt + MCP",617,92.6426426426426
+"additional","V19","Advanced System Prompt + RAG",561,84.2342342342342
+"additional","V20","No Scaffold",588,88.2882882882883
+"additional","V20","Basic Prompt",608,91.2912912912913
+"additional","V20","Advanced System Prompt",547,82.1321321321321
+"additional","V20","Advanced System Prompt + MCP",567,85.1351351351351
+"additional","V20","Advanced System Prompt + RAG",576,86.4864864864865

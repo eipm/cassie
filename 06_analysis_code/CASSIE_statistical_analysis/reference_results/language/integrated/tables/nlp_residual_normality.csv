@@ -1,0 +1,7 @@
+metric,residual_W,residual_p,selected_test
+fkgl,0.99500292148588,0.9752341440206305,Repeated-measures ANOVA
+smog,0.9937416654798992,0.9285010192976995,Repeated-measures ANOVA
+gpt2_perplexity,0.9647443436145946,0.008889012166655469,Friedman test
+word_count,0.9951635217431016,0.9791475441409063,Repeated-measures ANOVA
+mtld,0.9891399235821776,0.5956086764422777,Repeated-measures ANOVA
+clinical_concepts_per_100_words,0.9908198954236067,0.730658192143278,Repeated-measures ANOVA

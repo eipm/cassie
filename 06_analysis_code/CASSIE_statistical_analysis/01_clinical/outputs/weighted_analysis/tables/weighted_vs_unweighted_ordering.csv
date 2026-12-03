@@ -1,0 +1,6 @@
+"condition","unweighted_overall_mean","weighted_mean","unweighted_mean_order","weighted_mean_order","order_change"
+"No Scaffold",75.3,81.98581560283,5,5,0
+"Basic Prompt",76,83.13829787233,4,4,0
+"Advanced System Prompt",78.65,85.354609929075,3,3,0
+"Advanced System Prompt + MCP",79.65,86.648936170205,2,1,1
+"Advanced System Prompt + RAG",79.9,86.223404255325,1,2,-1

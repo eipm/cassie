@@ -1,0 +1,31 @@
+"rater","vignette","condition","packet_code","exact_units","score_100","rank_points"
+"LLM_judge","V05","Advanced System Prompt","D-A",19275688,86.2461245439969,3
+"Rater_A","V05","Advanced System Prompt","D-A",18326894,82.0008905741071,4
+"Rater_B","V05","Advanced System Prompt","D-A",19234038,86.0597679746616,2
+"LLM_judge","V05","Basic Prompt","D-B",18997056,84.9994281784019,2
+"Rater_A","V05","Basic Prompt","D-B",16074656,71.9235953278506,2
+"Rater_B","V05","Basic Prompt","D-B",19668808,88.0050799950675,3
+"LLM_judge","V05","No Scaffold","D-C",18605526,83.2475869397021,1
+"Rater_A","V05","No Scaffold","D-C",17458220,78.1141413181463,3
+"Rater_B","V05","No Scaffold","D-C",18166968,81.2853260913336,1
+"LLM_judge","V05","Advanced System Prompt + MCP","D-D",20862676,93.3468601804021,5
+"Rater_A","V05","Advanced System Prompt + MCP","D-D",18562286,83.054116157996,5
+"Rater_B","V05","Advanced System Prompt + MCP","D-D",20440768,91.4590972162937,4
+"LLM_judge","V05","Advanced System Prompt + RAG","D-E",20339142,91.0043871871156,4
+"Rater_A","V05","Advanced System Prompt + RAG","D-E",12449640,55.7040144023874,1
+"Rater_B","V05","Advanced System Prompt + RAG","D-E",21545700,96.4029468409944,5
+"LLM_judge","V15","Advanced System Prompt + RAG","T-A",19625740,87.8123788011147,5
+"Rater_A","V15","Advanced System Prompt + RAG","T-A",19678490,88.0484006266234,5
+"Rater_B","V15","Advanced System Prompt + RAG","T-A",19883504,88.9657044851037,3.5
+"LLM_judge","V15","No Scaffold","T-B",18997056,84.9994281784019,3
+"Rater_A","V15","No Scaffold","T-B",18621710,83.3199997780724,4
+"Rater_B","V15","No Scaffold","T-B",19636840,87.8620440572881,2
+"LLM_judge","V15","Advanced System Prompt + MCP","T-C",18326894,82.0008905741071,1.5
+"Rater_A","V15","Advanced System Prompt + MCP","T-C",17769630,79.5074978429171,2
+"Rater_B","V15","Advanced System Prompt + MCP","T-C",20553666,91.9642420893985,5
+"LLM_judge","V15","Advanced System Prompt","T-D",19153194,85.6980438332128,4
+"Rater_A","V15","Advanced System Prompt","T-D",18439792,82.5060354472119,3
+"Rater_B","V15","Advanced System Prompt","T-D",19883504,88.9657044851037,3.5
+"LLM_judge","V15","Basic Prompt","T-E",18326894,82.0008905741071,1.5
+"Rater_A","V15","Basic Prompt","T-E",17034722,76.2192641416671,1
+"Rater_B","V15","Basic Prompt","T-E",18832912,84.2649908982825,1

@@ -1,0 +1,16 @@
+weight_scheme,condition,cases,total_rank_points,mean_rank,sole_first,tied_first,fractional_first_credit,mean_score,sd_score,overall_midrank,overall_competition_rank,overall_tie_size
+original_RJ,No Scaffold,20,48.5,3.575,1,0,1.0,81.98581560283688,5.417896390309899,5.0,5,1
+original_RJ,Basic Prompt,20,53.0,3.35,2,0,2.0,83.13829787234043,6.462811080385088,4.0,4,1
+original_RJ,Advanced System Prompt,20,59.0,3.05,4,0,4.0,85.35460992907801,6.451151845593776,3.0,3,1
+original_RJ,Advanced System Prompt + MCP,20,71.0,2.45,8,0,8.0,86.64893617021276,7.0634683097156,1.0,1,1
+original_RJ,Advanced System Prompt + RAG,20,68.5,2.575,5,0,5.0,86.22340425531915,5.560976629125534,2.0,2,1
+average_normalized,No Scaffold,20,48.5,3.575,1,0,1.0,82.27529558881248,4.637347073472705,5.0,5,1
+average_normalized,Basic Prompt,20,54.0,3.3,2,0,2.0,83.24117251526513,6.240067474110122,4.0,4,1
+average_normalized,Advanced System Prompt,20,60.0,3.0,4,0,4.0,85.2167682611988,6.223458694737147,3.0,3,1
+average_normalized,Advanced System Prompt + MCP,20,68.5,2.575,7,0,7.0,86.32987940559906,6.816023380428105,2.0,2,1
+average_normalized,Advanced System Prompt + RAG,20,69.0,2.55,6,0,6.0,86.5007220701839,5.595912416909638,1.0,1,1
+average_raw,No Scaffold,20,48.5,3.575,1,0,1.0,82.28652263374485,4.606083935143828,5.0,5,1
+average_raw,Basic Prompt,20,54.0,3.3,2,0,2.0,83.24331275720165,6.2385471808588715,4.0,4,1
+average_raw,Advanced System Prompt,20,60.0,3.0,4,0,4.0,85.20833333333333,6.22105642855938,3.0,3,1
+average_raw,Advanced System Prompt + MCP,20,68.5,2.575,7,0,7.0,86.30658436213992,6.813988554301164,2.0,2,1
+average_raw,Advanced System Prompt + RAG,20,69.0,2.55,6,0,6.0,86.52006172839506,5.611538850834984,1.0,1,1

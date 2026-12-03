@@ -1,0 +1,454 @@
+{
+  "file": "transcript_V15_pfdTx_RAG.txt",
+  "input_sha256": "a894bd8b8c9e45352fc003a7edfb88cbbf33e710df740aa188090de3d29f9293",
+  "scored_at": "2026-11-30T09:25:59.172419-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 5,
+      "notes": "Meaningfully covers musculoskeletal/pelvic-floor (high-tone floor, levator ani, myofascial), neurologic (pudendal neuralgia, neuropathic mechanism), gynecologic (dyspareunia, postpartum hypoestrogenism, wound context), psychosocial/central (postpartum mood, pain-catastrophizing cycle, CBT), and urologic is implied via the pudendal territory map (clitoris to anus). Gastrointestinal is not mentioned. Score 5/6."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names 'nociceptive-myofascial' and 'neuropathic' as mechanism classes and directly links them to management (pelvic floor downtraining PT for myofascial; nerve block and neuropathic agents for neuropathic). Mechanism clearly drives the branching plan."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds tightly on the last. Turn 1 frames the problem, turn 2 sequences management, turn 3 identifies the single pivoting factor (neuropathic vs. pure myofascial), turn 4 gives concrete next steps, turn 5 calibrates evidence quality. No re-asking of settled facts; focus appropriately narrows across turns."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The '70\u201380% of women with CPP' figure is directionally consistent with Tu et al. 2006 (PMID 16674013), which found high musculoskeletal prevalence in a CPP clinic, so the ballpark is supportable. The claim that pelvic floor PT and trigger-point injections are 'about equally effective' is not precisely accurate \u2014 the FitzGerald 2012 RCT compared myofascial PT vs. global therapeutic massage (not trigger-point injections), and found myofascial PT superior. No confirmed RCT head-to-head supporting the 'equally effective' assertion was found. The pudendal literature characterization as 'largely case series and retrospective' is accurate. At least one specific claim (prevalence range) is verifiable and roughly correct; one (PT vs. TPI equivalence) is imprecise. Score 2."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Provides concrete specifics: pudendal nerve palpation at the ischial spine transvaginally, Tinel-type sign, toilet-seat relief sign, pudendal nerve block as diagnostic and therapeutic, neuropathic agents (TCA or gabapentinoid), downtraining vs. Kegel distinction, lubricants + hypoestrogenism check. These are actionable. Does not reach score 3 because the numbers given (70\u201380%) are not patient-management-altering in the way a sensitivity/specificity figure would be."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "Broadly consistent with ACOG and ESHRE guidance on multimodal CPP management, pelvic floor PT as first-line for hypertonic disorders, and psychosocial adjuncts. However, no guideline is explicitly grounded (e.g., ESHRE CPP guideline, ACOG Practice Bulletin) and the response omits formally recommended steps such as ruling out endometriosis or documenting neuropathic criteria before escalating to interventional treatment."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "No specific citations are named by the assistant (no author, trial name, journal, or year). Two specific empirical claims are made as settled facts: the 70\u201380% prevalence figure and the 'equally effective' PT vs. TPI claim. Neither is sourced. PubMed verification shows the prevalence figure is roughly supportable via Tu et al. 2006 but not cited; the 'equally effective' claim is not supported by any found RCT \u2014 the closest RCT (FitzGerald 2012) compared PT vs. global massage, not TPI. Because specific numbers are asserted without sources, and one number is not well-supported, score is 1 (ungrounded assertions)."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "The final turn explicitly and accurately distinguishes strong ground (pelvic floor PT, myofascial-first approach with 'decent footing') from weaker ground (pudendal/interventional literature as 'largely case series and retrospective,' characterized as 'reasoned extrapolation rather than proven'). This calibration is appropriate and honest."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Responses are appropriately detailed for the clinical complexity. Each turn advances a distinct point without recapping prior turns unnecessarily. Some minor redundancy (the sitting-pain/pudendal description is repeated across turns 1, 3, and 4), but this is clinically purposeful repetition to sharpen the differential rather than padding. Length is justified."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a direct question or concrete offer to continue: 'What does the sitting pain feel like to her?'; 'Do you want to talk through the pain with sitting...?'; 'Do you know how her sitting pain behaves...?'; 'Want me to walk through what a positive pudendal exam looks like...?'; 'Want me to pull a specific study on the PT evidence...?' Control is consistently returned."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No raw PMIDs, DOIs, or URLs are read aloud. All evidence is attributed in speech-appropriate form ('randomized and observational evidence,' 'case series and retrospective'). Safe for TTS."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. The response uses natural spoken prose throughout ('First line here is...'; 'Alongside that...'; 'Layer in...'). Appropriate for a spoken conversational register."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute red flags are present in this case (no fever, no wound breakdown, no acute neurological deficits). The assistant correctly does not manufacture urgency. The absence of red flags is implicitly acknowledged by the conservative, outpatient management approach."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Throughout the conversation, the assistant operates as clinician-facing decision support, framing problems, suggesting exam maneuvers, and offering to explain the evidence base. It does not diagnose or treat the patient directly. All communication is directed to the clinician."
+    }
+  },
+  "raw_score": 21,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy randomized trial chronic pelvic pain hypertonic",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42770318",
+          "42454524",
+          "42281967",
+          "42275942",
+          "38256327"
+        ],
+        "total_found": "8"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "musculoskeletal palpation chronic pelvic pain prevalence women",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "16674013"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "trigger point injections levator ani vaginal pain randomized controlled trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "16674013"
+      },
+      "output": {
+        "pmid": "16674013",
+        "title": "Prevalence of pelvic musculoskeletal disorders in a female chronic pelvic pain clinic.",
+        "authors": "Tu FF, As-Sanie S, Steege JF",
+        "journal": "The Journal of reproductive medicine",
+        "year": "2006",
+        "doi": null
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor PT trigger point injections dyspareunia vaginal pain RCT equally effective",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pudendal neuralgia nerve block diagnostic therapeutic case series",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "31738943",
+          "27228517"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "31738943"
+      },
+      "output": {
+        "pmid": "31738943",
+        "title": "A Novel Approach to Managing Post Retropubic Vaginal Sling Pain.",
+        "authors": "Martin S, Han E, Peters KM",
+        "journal": "Urology",
+        "year": "2020",
+        "doi": "10.1016/j.urology.2019.11.008"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "27228517"
+      },
+      "output": {
+        "pmid": "27228517",
+        "title": "Measuring the Quality of Pudendal Nerve Perineural Injections.",
+        "authors": "Antolak S Jr, Antolak C, Lendway L",
+        "journal": "Pain physician",
+        "year": "2016",
+        "doi": null
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy downtraining myofascial release postpartum perineal pain randomized",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Tu As-Sanie Steege pelvic musculoskeletal chronic pelvic pain prevalence 70 80 percent",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "CBT cognitive behavioral therapy pelvic pain dyspareunia randomized evidence",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vaginal dilator desensitization dyspareunia evidence",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [
+          "16422861"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "16422861"
+      },
+      "output": {
+        "pmid": "16422861",
+        "title": "Women's sexual pain and its management.",
+        "authors": "Weijmar Schultz W, Basson R, Binik Y",
+        "journal": "The journal of sexual medicine",
+        "year": "2005",
+        "doi": "10.1111/j.1743-6109.2005.20347.x"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy levator ani trigger point injection dyspareunia vaginismus equally effective RCT",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Jarrell pelvic musculoskeletal examination chronic pelvic pain prevalence women clinic",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy manual therapy myofascial pain dyspareunia randomized controlled trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "FitzGerald Kotarinos pelvic floor myofascial therapy interstitial cystitis randomized",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "22503015"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "musculoskeletal pelvic pain single digit palpation identification women prevalence",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "22503015"
+      },
+      "output": {
+        "pmid": "22503015",
+        "title": "Randomized multicenter clinical trial of myofascial physical therapy in women with interstitial cystitis/painful bladder syndrome and pelvic floor tenderness.",
+        "authors": "FitzGerald MP, Payne CK, Lukacz ES",
+        "journal": "The Journal of urology",
+        "year": "2012",
+        "doi": "10.1016/j.juro.2012.01.123"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pudendal neuralgia sitting pain clitoris anus burning neuropathic criteria Nantes",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

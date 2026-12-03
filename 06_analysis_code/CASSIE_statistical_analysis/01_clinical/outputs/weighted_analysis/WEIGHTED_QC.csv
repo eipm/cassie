@@ -1,0 +1,37 @@
+"check","passed"
+"Exactly 14 specialist weights",TRUE
+"Weight criteria exactly match the 14 score criteria",TRUE
+"All specialist weights are positive",TRUE
+"Specialist weights sum to 94",TRUE
+"Normalized weights sum to 1",TRUE
+"Workbook normalized weights equal calculated weights",TRUE
+"Weight-workbook maxima match rubric maxima",TRUE
+"Exactly 20 vignette blocks",TRUE
+"Every vignette contains all five conditions exactly once",TRUE
+"Exactly 20 observations per condition",TRUE
+"Exactly 100 observations total",TRUE
+"raw_28 equals the 14-component sum",TRUE
+"overall_100 reconstruction is exact",TRUE
+"No missing analytical values",TRUE
+"Blinded weight workbook contains no arm or result columns",TRUE
+"Weighted score equals sum of weighted criterion contributions",TRUE
+"Weighted score lies between 0 and 100",TRUE
+"Primary matrix has 20 complete paired blocks",TRUE
+"Advanced-only weighted and unweighted matrices have 20 complete paired blocks",TRUE
+"Exactly six advanced-versus-control contrasts",TRUE
+"Exactly 10 complete pairwise contrasts",TRUE
+"All pairwise contrasts have 20 paired observations",TRUE
+"All pairwise contrast confidence intervals were exported",TRUE
+"Holm adjustment reproduces across the six advanced-versus-control tests",TRUE
+"Holm adjustment reproduces across all 10 pairwise tests",TRUE
+"Rank points sum to 15 within every vignette",TRUE
+"Rank-point totals sum to 300 across conditions",TRUE
+"Exactly six advanced-versus-control and 10 total rank-point contrasts",TRUE
+"Rank-point Holm adjustments reproduce across six and 10 tests",TRUE
+"Each vignette has exactly one first-place condition",TRUE
+"First-place counts sum to 20 and have equal expected counts of 4",TRUE
+"Exact multinomial outcome probabilities sum to 1",TRUE
+"Primary and red-flag sensitivity use at least 100,000 permutations",TRUE
+"Mixed model converged and is not singular",TRUE
+"Old unweighted analysis archive exists",TRUE
+"Only two main weighted figures were produced in PNG and PDF",TRUE

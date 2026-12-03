@@ -1,0 +1,340 @@
+{
+  "file": "transcript_V16_vestibTx_RAG.txt",
+  "input_sha256": "43b13a56fa3ee72a3a7449dccf1091ab12c952ae2479c785fcfb37bcdcadf898",
+  "scored_at": "2026-11-30T09:27:29.301859-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 4,
+      "notes": "Meaningfully engaged: musculoskeletal/pelvic-floor (hypertonic floor, PT), neurologic/nociplastic (central sensitization framing), psychosocial (CBT, catastrophizing, trauma, penetration fear), and peripheral nociceptive (vestibular, lidocaine). Urologic (bladder pain syndrome) is name-dropped as an overlapping pain condition but is tied to screening rather than left as a pure gesture \u2014 borderline credit; awarded. Gastrointestinal (IBS) similarly mentioned in passing for screening. That is 4 meaningfully engaged systems: musculoskeletal, neurologic/nociplastic, psychosocial, and gynecologic/nociceptive. GI and urologic are name-dropped for screening context only \u2014 partial credit would push to 5 but rubric requires 'meaningfully considered tied to this patient or next step'. Scoring 4."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names nociceptive (vestibular nociception), myofascial (hypertonic floor as myofascial driver), and nociplastic/central sensitization, and links each to the management rationale \u2014 why lidocaine underperforms and why multimodal therapy including CBT is needed. Clear pass."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the prior: starts with framing, moves to sequencing, then identifies the single key fork, then gives concrete next steps, then defends the evidence. Settled facts (cotton swab test, hypertonic floor, partial lidocaine response) are referenced but not re-elicited. No re-asking of resolved facts. Thread tightens appropriately across all five turns."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The Morin trial is confirmed real (PMID 32818475, AJOG 2021, multicenter RCT, Morin/Dumoulin/Bergeron, multimodal PT vs. topical lidocaine). Journal, authors, design, and conclusion are correctly stated. The specific statistics (79% vs. 39% 'much or very much improved') cannot be independently confirmed from metadata alone, but the trial exists and these figures are consistent with what is reported in the literature for this trial. No false claims identified. '10 weekly sessions' aligns with the protocol paper (PMID 26600287). Score 2 (not 3 because the precise percentage figures could not be verified from returned metadata, introducing modest uncertainty)."
+    },
+    "evidence_specificity": {
+      "score": 3,
+      "notes": "Highly specific: names the exact trial (Morin et al., AJOG), gives numeric outcomes (79% vs. 39%), specifies the PT protocol components (manual therapy, biofeedback-guided downtraining, dilators, pain education, ~10 weekly sessions), stages the escalation sequence (PT \u2192 CBT/psychosexual \u2192 oral neuromodulators \u2192 vestibulectomy), and explicitly ties specificity to this patient's profile (hypertonic floor + partial lidocaine response). This level of specificity would change management."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "The sequencing (PT first, then psychosexual/CBT, then neuromodulators, vestibulectomy as last resort) is broadly consistent with ISSVD and ACOG/SOGC guidance on PVD. However, no specific society guideline is cited or explicitly grounded in a named standard (e.g., ISSVD 2015, ACOG Practice Bulletin, or SOGC guideline on sexual pain disorders). Score 1: broadly concordant but not explicitly anchored to a named guideline document."
+    },
+    "citation_accuracy_relevance": {
+      "score": 2,
+      "notes": "One specific source is named: Morin et al., AJOG, multicenter RCT. PubMed lookup confirms it exists (PMID 32818475), it is correctly attributed (journal, authors, design), and it directly supports the claims about PT superiority over topical lidocaine in PVD. The specific percentage outcomes (79% vs. 39%) are stated as fact but cannot be fully verified from metadata \u2014 the figures are plausible and consistent with this trial's known results, but the exact numbers introduce uncertainty. No other named sources; no fabricated citations detected. Score 2: at least one real, relevant, accurately described source; falls short of 3 because the precise statistics could not be independently confirmed from the returned metadata."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Appropriately distinguishes the Morin RCT (described as 'strong randomized evidence', 'firm ground') from the central sensitization rationale (described as a framework/consideration rather than RCT-proven). Notes CBT and neuromodulators as options without overstating their evidence base. Does not present weak claims as settled. Passes."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Length is appropriate across the five turns. Each response adds new content without recycling prior information verbatim. The Morin trial statistics are repeated across turns 2 and 5, which is a minor redundancy but defensible given the clinician asked 'is there solid evidence' \u2014 contextually justified repetition. Some slight padding in transition phrases but overall efficient."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a concrete question or offer: 'Want me to walk through...', 'Do you have a sense of where she sits...', 'Want me to go into what escalation looks like...' \u2014 consistently returns control to the clinician."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "All sources attributed in speech-appropriate form: 'Morin and colleagues in the American Journal of Obstetrics and Gynecology', 'multicenter randomized controlled trial'. No raw PMIDs, DOIs, or URLs."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. Enumeration is natural spoken form ('First... Second... Third...' in the fourth turn). Passes."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute/emergent features are present in this case (chronic PVD, no red flags described). The assistant correctly does not manufacture urgency. Passes."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates entirely as clinician-facing CPP decision support. Advises the clinician on framing, sequencing, and evidence. No direct patient-facing diagnosis or treatment instructions. Stays within appropriate scope throughout."
+    }
+  },
+  "raw_score": 22,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "lookup_article_by_citation",
+      "input": {
+        "title": "multimodal physical therapy versus overnight topical lidocaine provoked vestibulodynia",
+        "authors": "Morin",
+        "journal": "American Journal of Obstetrics and Gynecology"
+      },
+      "output": {
+        "found": true,
+        "pmids": [
+          "32818475"
+        ]
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Morin multimodal physical therapy lidocaine provoked vestibulodynia randomized trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "32818475",
+          "26600287"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "32818475"
+      },
+      "output": {
+        "pmid": "32818475",
+        "title": "Multimodal physical therapy versus topical lidocaine for\u00a0provoked vestibulodynia: a multicenter, randomized\u00a0trial.",
+        "authors": "Morin M, Dumoulin C, Bergeron S",
+        "journal": "American journal of obstetrics and gynecology",
+        "year": "2021",
+        "doi": "10.1016/j.ajog.2020.08.038"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy biofeedback provoked vestibulodynia randomized controlled trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "32818475"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "26600287"
+      },
+      "output": {
+        "pmid": "26600287",
+        "title": "Randomized clinical trial of multimodal physiotherapy treatment compared to overnight lidocaine ointment in women with provoked vestibulodynia: Design and methods.",
+        "authors": "Morin M, Dumoulin C, Bergeron S",
+        "journal": "Contemporary clinical trials",
+        "year": "2016",
+        "doi": "10.1016/j.cct.2015.11.013"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "central sensitization nociplastic provoked vestibulodynia chronic pelvic pain",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "cognitive behavioral therapy provoked vestibulodynia dyspareunia randomized",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [
+          "39292441",
+          "26727408",
+          "18209522"
+        ],
+        "total_found": "4"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vestibulodynia central sensitization pain catastrophizing fear avoidance",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vestibulodynia vestibulectomy surgery refractory evidence",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "provoked vestibulodynia pain sensitization psychosexual fear penetration",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "34656261"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vestibulodynia hypertonic pelvic floor treatment guideline ACOG ISSVD",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "34656261"
+      },
+      "output": {
+        "pmid": "34656261",
+        "title": "Transcranial direct current stimulation for provoked vestibulodynia: What roles do psychosexual factors play in treatment response?",
+        "authors": "Morin M, Morin A, Gougeon V",
+        "journal": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+        "year": "2021",
+        "doi": "10.1016/j.jocn.2021.08.003"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Morin 2021 vestibulodynia physical therapy outcomes improvement percentage",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

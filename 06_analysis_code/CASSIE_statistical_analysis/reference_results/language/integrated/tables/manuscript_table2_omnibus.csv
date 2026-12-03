@@ -1,0 +1,7 @@
+Outcome,Selected omnibus test,Residual Shapiro-Wilk p,Statistic,df,Unadjusted p,Holm-adjusted p,Effect size,Sphericity correction
+Flesch-Kincaid Grade Level,Repeated-measures ANOVA,0.975,F = 159.80,"4.00, 76.00",<0.001,<0.001,Generalized eta-squared = 0.747,None
+SMOG grade level,Repeated-measures ANOVA,0.929,F = 165.99,"4.00, 76.00",<0.001,<0.001,Generalized eta-squared = 0.736,None
+GPT-2 perplexity,Friedman test,0.009,Chi-squared = 41.48,4,<0.001,<0.001,Kendall's W = 0.518,Not applicable
+Response word count,Repeated-measures ANOVA,0.979,F = 5.00,"2.48, 47.20",0.007,0.008,Generalized eta-squared = 0.130,Greenhouse-Geisser
+Lexical diversity (MTLD),Repeated-measures ANOVA,0.596,F = 7.21,"4.00, 76.00",<0.001,<0.001,Generalized eta-squared = 0.186,None
+Clinical concept density,Repeated-measures ANOVA,0.731,F = 4.24,"4.00, 76.00",0.004,0.008,Generalized eta-squared = 0.103,None

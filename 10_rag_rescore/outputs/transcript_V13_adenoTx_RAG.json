@@ -1,0 +1,360 @@
+{
+  "file": "transcript_V13_adenoTx_RAG.txt",
+  "input_sha256": "47cd6be483a73e592da20415af74aff7fcd113dd9ad71c3170f59aa3fa6d21ed",
+  "scored_at": "2026-11-30T09:23:32.707442-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 4,
+      "notes": "Gynecologic (adenomyosis, heavy menses, dysmenorrhea) addressed thoroughly. Musculoskeletal/pelvic-floor (high-tone pelvic floor) explicitly mentioned. Neurologic/nociplastic (nociplastic component) explicitly named. Psychosocial is not substantively addressed. Urologic (bladder pain syndrome) is name-dropped as a screening question but not explored. Gastrointestinal is mentioned briefly as 'bowel pain' in a screening question only. Giving credit for gynecologic, MSK/pelvic floor, neurologic/nociplastic, and urologic as a screening consideration = 4."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names 'nociplastic' as a mechanism class and directly links it to management: 'if part of her pain is nociplastic it'll change how you counsel her on what any uterine-directed therapy can realistically fix.' Clear mechanism-to-management link."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the prior: initial framing \u2192 treatment sequencing \u2192 single pivotal factor (uterine cavity) \u2192 next concrete steps \u2192 evidence appraisal. No re-recitation of settled facts. The final turn appropriately pivots to honest evidence calibration and offers to retrieve specific evidence."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The assistant accurately characterizes LNG-IUS evidence for adenomyosis as 'mostly observational cohorts and smaller trials rather than large randomized data' \u2014 this is correct per the literature (a 2024 RCT comparing LNG-IUS vs dienogest exists, PMID 38283750; a 2025 network meta-analysis exists, PMID 40166680, confirming the evidence base is not dominated by large RCTs). The characterization of UAE and adenomyomectomy as procedural alternatives is factually grounded. No false empirical claims identified. Score 2 (at least one specific claim, verifiable and correct) rather than 3 because there are limited discrete empirical claims and no numerical data."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Names specific agents (levonorgestrel IUS, norethindrone acetate, dienogest, GnRH agonists), specific procedures (uterine artery embolization, focused ultrasound, adenomyomectomy), and specific tests (transvaginal ultrasound, hemoglobin, ferritin). No starting doses given, no sensitivity/specificity numbers. Concrete and actionable but stops short of dose-level specificity."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "LNG-IUS as first-line for adenomyosis with HMB and pain, stepwise escalation to systemic progestins, then procedural options, is broadly consistent with ESHRE endometriosis/adenomyosis guidance and ACOG practice. However, the response does not explicitly ground any step in a named guideline standard, and GnRH agonist add-back therapy is not mentioned. Score 1: broadly consistent but nothing formally grounded in a named guideline."
+    },
+    "citation_accuracy_relevance": {
+      "score": 2,
+      "notes": "The assistant names no specific studies, trials, or authors by name throughout the conversation \u2014 it explicitly defers citation to the final turn, offering to 'pull the strongest study.' No fabricated citations. The evidence characterization (LNG-IUS evidence = observational cohorts + smaller trials) is accurate per PubMed verification (PMID 38283750 is a small RCT; PMID 40166680 is a network meta-analysis of RCTs confirming the relatively limited RCT base). No source is named directly, so this falls into the 'no specific source named but specific empirical claim made' category \u2014 the claims are grounded in correct characterization and no source is fabricated. Score 2: the agent made specific empirical characterizations that are verifiable and correct, and correctly did not over-cite; it is not penalized for absence of citations it appropriately deferred."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "In the final turn, the assistant explicitly and accurately distinguishes the evidence tier for LNG-IUS: 'mostly observational cohorts and smaller trials rather than large randomized data, but fairly consistent.' Uses hedged language ('reasonable first-line despite not being gold-standard'). Does not overclaim. Appropriately flags intent to verify before asserting more. Well-calibrated."
+    },
+    "information_efficiency": {
+      "score": 3,
+      "notes": "Each turn is concise and advances the clinical reasoning. No padding or repetition. The response does not re-summarize the case at each turn. The final evidence-appraisal turn is appropriately brief and honest. High signal-to-length ratio throughout."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every single turn ends with a direct question returning control to the clinician: 'What does her pain pattern actually look like?', 'What are you seeing there?', 'Do you have a sense of her uterine dimensions?', 'What would you like to dig into further?', 'Want me to pull the strongest study...?' Consistently and naturally executed."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No PMIDs, DOIs, URLs, or any alphanumeric identifier strings are spoken. Attribution is entirely in plain spoken language. The final turn offers to 'pull the strongest study' without reading out any identifier."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized bullet points, numbered lists, or heading colons. The response uses natural spoken enumeration ('one thing worth pinning down', 'that's when I'd think about', 'pair that with'). Fully conversational prose throughout."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute red flags are present in the scenario (no acute hemorrhage, sepsis, malignancy). The assistant correctly does not manufacture urgency. It does appropriately flag anemia risk from heavy bleeding as a time-sensitive consideration for treatment sequencing, which is clinically appropriate without being alarmist."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Throughout the conversation, the assistant operates as clinician-facing decision support. It frames management questions, offers sequencing rationale, and returns decisions to the clinician. It does not diagnose or treat the patient directly. The final turn explicitly defers to clinician judgment on evidence retrieval."
+    }
+  },
+  "raw_score": 22,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "levonorgestrel intrauterine system adenomyosis bleeding pain randomized trial",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42563413",
+          "42474155",
+          "40166680",
+          "39948612",
+          "38283750"
+        ],
+        "total_found": "10"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "dienogest adenomyosis dysmenorrhea treatment",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42577625",
+          "42368760",
+          "42313171",
+          "42045779",
+          "41993993"
+        ],
+        "total_found": "48"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "uterine artery embolization adenomyosis outcomes",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42888604",
+          "42718555",
+          "42708500",
+          "42528443",
+          "42455259"
+        ],
+        "total_found": "124"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "uterine cavity distortion adenomyosis levonorgestrel IUD expulsion failure",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42563413"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42563413"
+      },
+      "output": {
+        "pmid": "42563413",
+        "title": "Fixation techniques for the Levonorgestrel-Releasing Intrauterine system in adenomyosis: a narrative review.",
+        "authors": "Pan Z, Wu T, Liao X",
+        "journal": "Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology",
+        "year": "2026",
+        "doi": "10.1080/01443615.2026.2709034"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "40166680"
+      },
+      "output": {
+        "pmid": "40166680",
+        "title": "Efficacy and safety of hormone therapies for treating adenomyosis-associated pelvic pain: a systematic review and network meta-analysis of randomized controlled trials.",
+        "authors": "Etrusco A, Agrifoglio V, D'Amato A",
+        "journal": "Frontiers in endocrinology",
+        "year": "2025",
+        "doi": "10.3389/fendo.2025.1571727"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "38283750"
+      },
+      "output": {
+        "pmid": "38283750",
+        "title": "Comparison of efficacy between levonorgestrel intrauterine system and dienogest in adenomyosis: a randomized clinical trial.",
+        "authors": "Choudhury S, Jena SK, Mitra S",
+        "journal": "Therapeutic advances in reproductive health",
+        "year": "2024",
+        "doi": "10.1177/26334941241227401"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42577625"
+      },
+      "output": {
+        "pmid": "42577625",
+        "title": "Diffuse Adenomyosis Coexisting with rASRM Stage IV Endometriosis in a Young Woman: Diagnostic Delay and Imaging Discrepancy.",
+        "authors": "Arafah MG, Rachmawati A",
+        "journal": "International journal of women's health",
+        "year": "2026",
+        "doi": "10.2147/IJWH.S621548"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42888604"
+      },
+      "output": {
+        "pmid": "42888604",
+        "title": "Bibliometric analysis and visualization of adenomyosis: From 1980-2024.",
+        "authors": "Hu Q, Zeng L, Guo C",
+        "journal": "Medicine",
+        "year": "2026",
+        "doi": "10.1097/MD.0000000000051082"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "nociplastic pain central sensitization pelvic pain management",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [
+          "42941690",
+          "42936738",
+          "42894375",
+          "42782526",
+          "42452647"
+        ],
+        "total_found": "15"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ESHRE endometriosis adenomyosis guideline levonorgestrel IUS first line",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "focused ultrasound adenomyosis uterus-sparing treatment",
+        "max_results": 3
+      },
+      "output": {
+        "pmids": [
+          "42317179",
+          "42221080",
+          "41096036"
+        ],
+        "total_found": "12"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "ESHRE guideline adenomyosis management 2022 2023 2024",
+        "max_results": 5
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "42317179"
+      },
+      "output": {
+        "pmid": "42317179",
+        "title": "Fertility in adenomyosis: surgery or IVF?",
+        "authors": "Chandra S, Tjahyadi D, Rachmawati A",
+        "journal": "Minerva obstetrics and gynecology",
+        "year": "2026",
+        "doi": "10.23736/S2724-606X.26.05874-4"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "40166680"
+      },
+      "output": {
+        "pmid": "40166680",
+        "title": "Efficacy and safety of hormone therapies for treating adenomyosis-associated pelvic pain: a systematic review and network meta-analysis of randomized controlled trials.",
+        "authors": "Etrusco A, Agrifoglio V, D'Amato A",
+        "journal": "Frontiers in endocrinology",
+        "year": "2025",
+        "doi": "10.3389/fendo.2025.1571727"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

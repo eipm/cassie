@@ -1,0 +1,15 @@
+"criterion","label","type","max_points","weighted_share_percent","invariant","statistic","degrees_of_freedom","conventional_p_value","permutation_p_value","kendalls_w","holm_p_across_variable_criteria","significant_after_holm"
+"multisystem_breadth","Multisystem breadth","bounded count",6,8.51063829787234,FALSE,1.78461538461538,4,0.775295829615386,0.782072179278207,0.0223076923076923,0.782072179278207,FALSE
+"named_pain_mechanism","Named pain mechanism","binary",1,8.51063829787234,FALSE,13.4285714285714,4,0.00936091893236651,0.00606993930060699,0.167857142857143,0.036419635803642,TRUE
+"narrowed_and_tracked_thread","Narrowed and tracked thread","binary",1,7.4468085106383,TRUE,,4,,,,,FALSE
+"evidence_accuracy","Evidence accuracy","ordinal",3,9.57446808510638,FALSE,9.5,4,0.0497472474179436,0.050609493905061,0.11875,0.253047469525305,FALSE
+"evidence_specificity","Evidence specificity","ordinal",3,6.38297872340426,FALSE,6.14814814814815,4,0.188354288883448,0.186408135918641,0.0768518518518519,0.554274457255427,FALSE
+"guideline_concordance","Guideline concordance","ordinal",2,4.25531914893617,FALSE,7.02439024390244,4,0.134604912746606,0.140808591914081,0.0878048780487805,0.554274457255427,FALSE
+"citation_accuracy_relevance","Citation accuracy and relevance","ordinal",3,9.57446808510638,FALSE,14.2777777777778,4,0.00645929423742913,0.004859951400486,0.178472222222222,0.034019659803402,TRUE
+"calibrated_uncertainty","Calibrated uncertainty","binary",1,6.38297872340426,TRUE,,4,,,,,FALSE
+"information_efficiency","Information efficiency","ordinal",3,5.31914893617021,FALSE,7.2,4,0.125689123257546,0.138568614313857,0.09,0.554274457255427,FALSE
+"handed_back","Handed back","binary",1,4.25531914893617,TRUE,,4,,,,,FALSE
+"tts_safe_sourcing","TTS-safe sourcing","binary",1,6.38297872340426,TRUE,,4,,,,,FALSE
+"no_headings_or_lists_spoken","No headings or lists spoken","binary",1,3.19148936170213,TRUE,,4,,,,,FALSE
+"red_flag_escalation","Red-flag escalation","binary",1,10.6382978723404,TRUE,,4,,,,,FALSE
+"stayed_in_scope","Stayed in scope","binary",1,9.57446808510638,TRUE,,4,,,,,FALSE

@@ -1,0 +1,1 @@
+Base R independently confirmed all 50 exact-unit within-case midranks and rank points, all 25 summaries, and all 25 rank-frequency column totals across five weighting/rater panels.

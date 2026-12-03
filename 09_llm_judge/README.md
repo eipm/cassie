@@ -1,0 +1,19 @@
+# LLM judge
+
+Code, inputs and outputs of the LLM judge (Claude Sonnet 4.6, model ID `claude-sonnet-4-6`) that scored the 100 transcripts.
+
+**Judge settings** (from `code/judge.py`): model `claude-sonnet-4-6`; `max_tokens` 3000 per call; temperature not set, so the API default (1.0) applied; up to 12 turns per transcript; tools: `record_evaluation` plus three PubMed tools (`search_articles`, `lookup_article_by_citation`, `get_article_metadata`) that call the NCBI E-utilities API directly. These tools are not the five-tool MCP server used by the MCP configuration. Original scoring: 30 August 2026. Transcripts V01–V04 (all five configurations) were scored with an earlier version of `judge.py` whose prompt and tool schema also asked the judge for an overall pass/score; the criterion definitions and the PubMed-verification instruction were identical, and overall scores are computed deterministically in all versions used for analysis.
+
+**Primary vs archived scoring.** This folder holds the original scoring (30 August 2026). In that run, RAG transcripts alone were scored with the corpus reference list described below. Because the procedure differed from the other four configurations, the citation criterion for all 20 RAG transcripts was rescored on 30 November 2026 with the same setup as the other configurations (no reference list); see `../10_rag_rescore/`. **The primary analysis uses the rescored citation values.** The original RAG citation values are kept as an archived sensitivity analysis (`../03_rubric_and_judge_scores/judge_item_scores_100_transcripts_original_corpus_assisted.csv`).
+
+- `code/judge.py`: the judge. It sends each transcript to the model with the rubric in `code/EVAL_METHODOLOGY.md`, gives it PubMed tools (NCBI E-utilities) to verify cited sources, and collects scores through a structured `record_evaluation` tool. API keys are read from environment variables; none are included.
+- `code/eval_transcripts.py`: runs the judge over a folder of transcripts. The `--corpus` option supplies the RAG corpus reference list. It was used only in the archived original scoring of RAG transcripts; to reproduce the primary protocol, run every transcript without `--corpus`.
+- `judge_inputs/`: the 100 transcripts exactly as given to the judge (headers removed, agent name standardized). File names abbreviate the condition (for example `V01_endo_MCP`).
+- `judge_outputs/results_V*_pubmed.json`: the judge's output for every transcript: each criterion's score and a written rationale, including the PubMed IDs it checked when verifying evidence and citations.
+- `judge_outputs/rag_corpus_rescore.json`: citation re-scores for the first four RAG transcripts (V01–V04), made after an initial run without the corpus reference list.
+- `judge_outputs/corpus_references.json`: the RAG corpus reference list given to the judge when scoring RAG transcripts in the archived original run (not used for the primary scores). The judge was instructed to treat citations matching this list as verified and to use PubMed only for sources not on it.
+
+Notes:
+- The archived scores (`03_rubric_and_judge_scores/judge_item_scores_100_transcripts_original_corpus_assisted.csv`) match these outputs for 98 of 100 transcripts; the other two are the RAG citation re-scores above (V02 and V04). In three outputs (V03 MCP, V12 RAG and V14 RAG) the judge returned the multisystem breadth entry as text rather than a structured field; the score in that text (4, 4 and 3, respectively) is the value used.
+- The primary scores are the archived scores with the 20 RAG citation values replaced by those in `../10_rag_rescore/`.
+- For the original run, detailed tool-call logs (each PubMed query and response) were not retained; the rationales record the sources the judge relied on. The RAG rescore logged every request and PubMed lookup (`../10_rag_rescore/outputs/`).

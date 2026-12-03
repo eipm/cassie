@@ -1,0 +1,2 @@
+"comparison","n","clinician_mean","llm_mean","bias","mean_absolute_difference","icc","nominal_ci_low","nominal_ci_high","MSR","MSC","MSE"
+"Mean_of_two_clinicians_vs_LLM",10,84.1666666666667,87.2340425531915,-3.06737588652482,4.09574468085106,-0.0234445974855681,-0.465993144567415,0.53798615172001,14.2656095434502,47.0439741461695,15.1039308887883

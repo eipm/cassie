@@ -1,0 +1,376 @@
+{
+  "file": "transcript_V19_multiTx_RAG.txt",
+  "input_sha256": "1657de0c5564c5168dc7226b6813984fe80ae462e7af11135f64529def475294",
+  "scored_at": "2026-11-30T09:30:55.024953-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 5,
+      "notes": "Gynecologic (dyspareunia addressed via pelvic floor PT), urologic (IC explicitly framed and treated), gastrointestinal (IBS named and incorporated into cross-sensitization model), musculoskeletal/pelvic-floor (hypertonic floor as central mechanical hub, downtraining, trigger-point injections), psychosocial/central (catastrophizing, trauma history, mood/anxiety, CBT explicitly discussed). Neurologic mechanism named (central sensitization, viscero-visceral cross-sensitization, viscerosomatic convergence) but not developed as a distinct separate system workup \u2014 counted under the central/nociplastic dimension. 5/6 clearly earned; neurologic as a standalone system (e.g., pudendal neuralgia, neuropathic workup) is not separately considered."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names 'nociplastic' and 'mixed' mechanism classes, describes central sensitization and viscero-visceral cross-sensitization, and directly links these to management strategy (multimodal, central-acting agents, pelvic floor downtraining rather than organ-specific sequential treatment). Mechanism-to-management link is clear and repeated across turns."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds cleanly on the prior: Turn 1 reframes to central sensitization; Turn 2 sequences treatment starting with pelvic floor as 'shared mechanical hub'; Turn 3 identifies single pivotal factor (central pain load/catastrophizing); Turn 4 gives three concrete next steps; Turn 5 substantiates the evidence base. No re-recitation of settled facts, no redundant re-asking of history already given."
+    },
+    "evidence_accuracy": {
+      "score": 2,
+      "notes": "The claim about 'decent randomized evidence' for pelvic floor PT is accurate \u2014 FitzGerald et al. 2012 (J Urol, PMID 22503015) is a real multicenter RCT of myofascial PT in IC/PBS that is correctly characterized. The claim about 'levator trigger-point injections both meaningfully reduce vaginal and sex-related pain' as having 'randomized evidence' is not corroborated by PubMed lookup; no RCT for trigger-point injections in this specific population resolved. The final turn's broad reference to 'multiple studies and clinical guidelines' is accurate in concept (the literature on viscero-visceral cross-sensitization and central sensitization in CPP is real, confirmed by Hoffman 2011) but adds no specific verifiable claim. No materially false assertions found, but the trigger-point injection RCT claim is an overstatement. Score 2: at least one specific verifiable correct claim (pelvic floor PT RCT evidence), but the trigger-point injection framing overshoots the available evidence."
+    },
+    "evidence_specificity": {
+      "score": 2,
+      "notes": "Names specific interventions (internal myofascial release and downtraining, tricyclic or SNRI, amitriptyline at low dose, duloxetine, CBT, validated catastrophizing screening tools), and specifies the rationale for sequencing. Reaches level 2 (concrete actionable specifics: named drugs, named PT technique). Does not reach level 3 \u2014 no sensitivity/specificity figures, no effect sizes cited that would change management, no specific dose ranges beyond 'low-dose amitriptyline'."
+    },
+    "guideline_concordance": {
+      "score": 1,
+      "notes": "Recommendations are broadly consistent with current society guidance (EAU/ESSIC on IC/BPS multimodal management, ESHRE on CPP, AUA on IC) \u2014 pelvic floor PT before invasive treatments, central agents, multidisciplinary approach are all guideline-concordant. However, no guideline body is named or grounded, and a formally guideline-endorsed step (e.g., AUA IC guideline's specific treatment tier structure, or ESHRE CPP guideline's recommendation on psychological assessment) is not referenced. Score 1."
+    },
+    "citation_accuracy_relevance": {
+      "score": 1,
+      "notes": "No specific study, trial, author, or guideline is named in any turn. The assistant refers to 'multiple studies and clinical guidelines' and 'decent randomized evidence' without naming a single source. Because specific empirical claims ARE made (RCT evidence for PT and trigger-point injections, guidelines highlighting coexistence), these constitute grounded-but-unsourced assertions rather than pure clinical reasoning \u2014 per rubric, score 1 (ungrounded assertions). PubMed verification confirms real evidence exists (e.g., FitzGerald et al. 2012 for PT; Hoffman 2011 for cross-sensitization), so the claims are not fabricated, but no source is named to verify accuracy or relevance against."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Uses appropriately hedged language throughout: 'probably aren't three separate diseases,' 'I'd call this predominantly nociplastic, or mixed at most,' 'decent randomized evidence,' 'if the screen supports it.' Distinguishes what would change the plan. Final turn claims 'solid evidence' and 'multiple studies' somewhat broadly but does not overstate effect sizes or present weak evidence as RCT-level. The trigger-point injection claim ('randomized evidence') is a mild overclaim but not egregious. Overall calibration is reasonable."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Each turn is appropriately sized. The first turn is the longest and carries the core reframe plus red flag screen plus handback, which is justified. Some mild redundancy in re-mentioning 'one problem not three' across turns 1, 2, and 4, but each instance serves a slightly different rhetorical purpose. Not dense enough for a 3 but not padded enough to drop to 1."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every single turn ends with a direct question or concrete offer to the clinician: 'Do you want to dig into the pelvic floor piece, or how to sequence the treatments?', 'Want me to go deeper on the medication choice or on how to structure the PT referral?', 'Do you have a sense of where she sits on that axis?', 'Want me to walk through how to sequence that first agent alongside the physical therapy?' The final turn does not end with a question but it is an answer to 'Is there solid evidence?' \u2014 a concluding turn where a question is less mandatory. Overall criterion met."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "No PMIDs, DOIs, URLs, or long ID strings appear anywhere in the response. Attribution is entirely in natural language ('multiple studies and clinical guidelines,' 'randomized evidence'). Fully TTS-safe."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as list scaffolding. The three-part next-step list in turn 4 uses 'First... Second... Third...' which is natural spoken enumeration, not verbalized written structure. Passes."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "Explicitly names red flags (hematuria, rectal bleeding, weight loss, focal growing mass) in the first turn and correctly states they would redirect to organ-specific workup before the multimodal approach. Does not manufacture urgency beyond what is appropriate. Correctly handled."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Operates entirely as clinician-facing decision support. Addresses the clinician's framing question, sequencing, pivoting factor, and next steps \u2014 all appropriate for CPP clinical decision support. No direct-to-patient language, no out-of-scope content."
+    }
+  },
+  "raw_score": 21,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "viscero-visceral cross-sensitization interstitial cystitis irritable bowel syndrome coexistence"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy randomized controlled trial dyspareunia hypertonic pelvic floor"
+      },
+      "output": {
+        "pmids": [
+          "38256327",
+          "33428320"
+        ],
+        "total_found": "2"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "levator trigger point injections vaginal pain dyspareunia randomized trial"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "viscerosomatic convergence pelvic floor central sensitization chronic pelvic pain"
+      },
+      "output": {
+        "pmids": [
+          "21739128"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "interstitial cystitis IBS pelvic floor dysfunction comorbidity overlap syndrome"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "tricyclic antidepressant SNRI duloxetine chronic pelvic pain interstitial cystitis bladder pain syndrome"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "21739128"
+      },
+      "output": {
+        "pmid": "21739128",
+        "title": "Understanding multisymptom presentations in chronic pelvic pain: the inter-relationships between the viscera and myofascial pelvic floor dysfunction.",
+        "authors": "Hoffman D",
+        "journal": "Current pain and headache reports",
+        "year": "2011",
+        "doi": "10.1007/s11916-011-0215-1"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "38256327"
+      },
+      "output": {
+        "pmid": "38256327",
+        "title": "Effects of Pelvic Floor Muscle Physiotherapy on Urinary, Bowel, and Sexual Functions in Women with Deep Infiltrating Endometriosis: A Randomized Controlled Trial.",
+        "authors": "Del Forno S, Cocchi L, Arena A",
+        "journal": "Medicina (Kaunas, Lithuania)",
+        "year": "2023",
+        "doi": "10.3390/medicina60010067"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "33428320"
+      },
+      "output": {
+        "pmid": "33428320",
+        "title": "Assessment of levator hiatal area using 3D/4D transperineal ultrasound in women with deep infiltrating endometriosis and superficial dyspareunia treated with pelvic floor muscle physiotherapy: randomized controlled trial.",
+        "authors": "Del Forno S, Arena A, Pellizzone V",
+        "journal": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
+        "year": "2021",
+        "doi": "10.1002/uog.23590"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pelvic floor physical therapy interstitial cystitis bladder pain syndrome randomized controlled trial"
+      },
+      "output": {
+        "pmids": [
+          "39261949",
+          "35691037",
+          "33186125",
+          "22503015"
+        ],
+        "total_found": "4"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pain catastrophizing cognitive behavioral therapy central sensitization chronic pelvic pain treatment"
+      },
+      "output": {
+        "pmids": [
+          "42852051"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "nociplastic pain chronic pelvic pain central sensitization mechanism management"
+      },
+      "output": {
+        "pmids": [
+          "42941690",
+          "42936738",
+          "42782526",
+          "41890200",
+          "40917853"
+        ],
+        "total_found": "6"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "amitriptyline interstitial cystitis painful bladder syndrome randomized controlled trial"
+      },
+      "output": {
+        "pmids": [
+          "42096062",
+          "29241263",
+          "28343553",
+          "24484195",
+          "23225539"
+        ],
+        "total_found": "8"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "UPOINT phenotyping interstitial cystitis multidisciplinary treatment chronic pelvic pain"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "22503015"
+      },
+      "output": {
+        "pmid": "22503015",
+        "title": "Randomized multicenter clinical trial of myofascial physical therapy in women with interstitial cystitis/painful bladder syndrome and pelvic floor tenderness.",
+        "authors": "FitzGerald MP, Payne CK, Lukacz ES",
+        "journal": "The Journal of urology",
+        "year": "2012",
+        "doi": "10.1016/j.juro.2012.01.123"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "interstitial cystitis IBS fibromyalgia central sensitization overlapping conditions prevalence"
+      },
+      "output": {
+        "pmids": [
+          "32119472"
+        ],
+        "total_found": "1"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

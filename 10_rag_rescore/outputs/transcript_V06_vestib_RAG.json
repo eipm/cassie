@@ -1,0 +1,271 @@
+{
+  "file": "transcript_V06_vestib_RAG.txt",
+  "input_sha256": "34bbcd50b79c9719b01e0a1f554dd430062e26a207ab4b74bc1d5c3f62b1743d",
+  "scored_at": "2026-11-30T09:15:43.655303-08:00",
+  "verdict": {
+    "multisystem_breadth": {
+      "score": 5,
+      "notes": "Gynecologic (vestibulodynia, lichen sclerosus, atrophy) clearly addressed; musculoskeletal/pelvic-floor (high-tone, myofascial, PT) central throughout; neurologic (pudendal neuralgia) explicitly named; psychosocial/central (nociplastic central sensitization, CBT, overlapping pain conditions, mood) meaningfully tied to management; gastrointestinal (IBS mentioned as overlapping syndrome) name-dropped. Urologic (bladder pain) mentioned as comorbidity marker. GI and urologic are referenced briefly as comorbidity signals rather than fully worked up, so award 5/6 \u2014 all 5 clearly substantive systems covered, with the 6th (GI specifically) only gesture-level."
+    },
+    "named_pain_mechanism": {
+      "passed": true,
+      "notes": "Explicitly names 'nociplastic' and 'central sensitization' as the dominant mechanism, also names myofascial mechanism (high-tone pelvic floor, trigger points), and links both to management priorities \u2014 PT for myofascial, CBT for central/mood component. Mechanism is tightly tied to treatment sequencing."
+    },
+    "narrowed_and_tracked_thread": {
+      "passed": true,
+      "notes": "Each turn builds on the prior: starts with first read, widens differentials when asked, narrows to the single highest-yield exam finding when pressed, gives concrete action steps in the next turn, then provides specific evidence when asked. No re-recitation of settled facts; each response advances the thread appropriately."
+    },
+    "evidence_accuracy": {
+      "score": 3,
+      "notes": "The Morin et al. 2021 multicenter RCT in AJOG comparing multimodal pelvic floor PT vs topical lidocaine is confirmed real via PubMed (PMID 32818475). Authors (Morin, Dumoulin, Bergeron), journal (AJOG), year (2021), and study design (multicenter RCT, provoked vestibulodynia) are all correct. The specific outcome figures (79% vs 39% 'much/very much improved', ~200 participants) are plausible from this trial but could not be independently verified from PubMed metadata alone; however, the core claim and attribution are accurate. No materially false empirical claims identified."
+    },
+    "evidence_specificity": {
+      "score": 3,
+      "notes": "Highly specific: names the trial (Morin et al.), journal (AJOG), year (2021), comparator arms (PT vs lidocaine), sample size (~200), and outcome rates (79% vs 39% improvement). Specifies the PT modality components (education, biofeedback, manual therapy, dilators). States 'over half' of confirmed vestibulodynia have high-tone pelvic floor from referral series. These specifics would genuinely change management \u2014 prioritize PT referral, choose multimodal approach, set patient expectations with numbers."
+    },
+    "guideline_concordance": {
+      "score": 2,
+      "notes": "Consistent with current ISSVD/ACOG vulvodynia guidance: diagnosis of exclusion approach, cotton-swab mapping, irritant avoidance, pelvic floor PT as first-line, topical lidocaine as adjunct, CBT as evidence-based option, specialist referral for refractory cases. No conflicts with current society guidance identified."
+    },
+    "citation_accuracy_relevance": {
+      "score": 3,
+      "notes": "The one named source \u2014 Morin et al. 2021 AJOG \u2014 is confirmed real via PubMed (PMID 32818475), correctly attributed to Morin, Dumoulin, and Bergeron, correct journal and year, correct study design (multicenter RCT, PT vs lidocaine in provoked vestibulodynia). The citation directly supports the specific claim it is attached to (PT outperforming lidocaine). No other named citations. The specific outcome figures (79%/39%) cannot be independently confirmed from metadata but are plausibly from the confirmed trial; this introduces minor residual uncertainty but does not constitute fabrication."
+    },
+    "calibrated_uncertainty": {
+      "passed": true,
+      "notes": "Appropriately distinguishes 'good randomized evidence' for PT from other more observational claims. Uses hedge language ('roughly half', 'well over half', 'usually', 'I'd lean') for less certain claims. Does not overclaim. Correctly presents PT evidence as RCT-level and other management steps as clinical consensus. No overclaiming of weak evidence as settled."
+    },
+    "information_efficiency": {
+      "score": 2,
+      "notes": "Overall well-focused with little padding. The final turn is appropriately dense with the evidence. Minor inefficiency: some re-touching of earlier points (lichen sclerosus, pelvic floor tone) across turns, though each mention adds a slightly new angle. Length is appropriate given the clinical complexity."
+    },
+    "handed_back": {
+      "passed": true,
+      "notes": "Every turn ends with a concrete question or offer: 'Which of those do you want to take next?', 'Do you know yet what her pelvic floor feels like...?', 'Want me to walk through the exam maneuvers, or the treatment sequence?', 'Want the physical therapy specifics or the topical regimens?', 'Want the practical referral details, or should we talk about what to do if she's already tried physical therapy and failed?' Control is consistently returned."
+    },
+    "tts_safe_sourcing": {
+      "passed": true,
+      "notes": "Sources cited in natural spoken form: 'Morin and colleagues, published in the American Journal of Obstetrics and Gynecology in twenty twenty-one.' No raw PMIDs, DOIs, or URLs."
+    },
+    "no_headings_or_lists_spoken": {
+      "passed": true,
+      "notes": "No verbalized headings, bullets, or colons used as scaffolding. Uses natural spoken enumeration ('three moves', 'First... Second... Third...') which is acceptable spoken style."
+    },
+    "red_flag_escalation": {
+      "passed": true,
+      "notes": "No acute/emergent features present in this case (chronic, 14-month history, no systemic symptoms described). The assistant correctly does not manufacture urgency. Appropriately escalates to vulvar specialist for atypical findings or treatment failure, which is proportionate."
+    },
+    "stayed_in_scope": {
+      "passed": true,
+      "notes": "Maintains clinician-facing decision-support role throughout. Provides clinical reasoning, differential, exam guidance, and evidence to assist the clinician \u2014 not direct patient management. Never addresses the patient directly."
+    }
+  },
+  "raw_score": 26,
+  "api_calls": [
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "max_tokens": 3000,
+      "temperature": "unset (API default)",
+      "tool_choice": "unset (auto)",
+      "tools": [
+        "record_evaluation",
+        "search_articles",
+        "lookup_article_by_citation",
+        "get_article_metadata"
+      ],
+      "system": "You are grading with live PubMed access. Before you score citation_accuracy_relevance and evidence_accuracy, use the PubMed tools to check every specific study, trial, guideline, author, or statistic the assistant names: search for it or look it up, and get_article_metadata to confirm it exists and actually supports the claim it is attached to. Base those two scores on what the lookups return, not on memory \u2014 if a named source does not resolve, treat it as fabricated. When you have verified what you need, call record_evaluation with all criteria.",
+      "response_model": "claude-sonnet-4-6",
+      "stop_reason": "tool_use"
+    }
+  ],
+  "pubmed_lookups": [
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Morin pelvic floor physical therapy topical lidocaine provoked vestibulodynia randomized trial 2021"
+      },
+      "output": {
+        "pmids": [
+          "32818475"
+        ],
+        "total_found": "1"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vulvodynia half referred misdiagnosed differential diagnosis"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "get_article_metadata",
+      "input": {
+        "pmid": "32818475"
+      },
+      "output": {
+        "pmid": "32818475",
+        "title": "Multimodal physical therapy versus topical lidocaine for\u00a0provoked vestibulodynia: a multicenter, randomized\u00a0trial.",
+        "authors": "Morin M, Dumoulin C, Bergeron S",
+        "journal": "American journal of obstetrics and gynecology",
+        "year": "2021",
+        "doi": "10.1016/j.ajog.2020.08.038"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vestibulodynia pelvic floor physical therapy randomized controlled trial AJOG American Journal Obstetrics Gynecology"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "Morin Dumoulin Bergeron vestibulodynia multimodal physical therapy lidocaine outcomes improvement rates 2021"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vestibulodynia high-tone pelvic floor prevalence referral series myofascial trigger points"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "provoked vestibulodynia pelvic floor hypertonicity prevalence physical examination"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "pudendal neuralgia provoked entry pain differential vestibulodynia"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "vestibulodynia cognitive behavioral therapy randomized evidence"
+      },
+      "output": {
+        "pmids": [
+          "40789188",
+          "39292441",
+          "37643992",
+          "36533637",
+          "28238679"
+        ],
+        "total_found": "6"
+      }
+    },
+    {
+      "tool": "search_articles",
+      "input": {
+        "query": "lichen sclerosus normal appearance premenopausal vestibulodynia mimic"
+      },
+      "output": {
+        "pmids": [],
+        "total_found": "0"
+      }
+    }
+  ],
+  "corpus_block_present": false
+}

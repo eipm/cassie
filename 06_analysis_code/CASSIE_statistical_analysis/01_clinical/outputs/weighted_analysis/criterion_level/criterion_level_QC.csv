@@ -1,0 +1,9 @@
+"check","passed"
+"Fourteen criteria represented",TRUE
+"Seven criteria variable and seven invariant",TRUE
+"All variable omnibus tests use 20 paired blocks",TRUE
+"Ten model pairs per criterion",TRUE
+"Six advanced-versus-control pairs per criterion",TRUE
+"All variable pairwise tests use 20 paired observations",TRUE
+"All multiplicity-adjusted p-values lie in [0,1]",TRUE
+"Weighting is a positive criterion-wise scaling",TRUE

@@ -1,0 +1,61 @@
+metric,outcome,comparison,effect_name,effect,effect_conf_low,effect_conf_high
+fkgl,Flesch-Kincaid Grade Level,Basic Prompt minus No Scaffold,Cohen's dz,-1.9605264126822877,-3.2466033663489204,-1.4049558917866547
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt minus No Scaffold,Cohen's dz,-5.339521847986425,-7.8389578739123635,-4.260963818997082
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt + MCP minus No Scaffold,Cohen's dz,-4.147098338089625,-6.956113920623583,-2.985864265517116
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt + RAG minus No Scaffold,Cohen's dz,-4.385333919690191,-6.868982338509669,-3.422830817705406
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt minus Basic Prompt,Cohen's dz,-2.7692729982652806,-3.8258054029587814,-2.230391537262646
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt + MCP minus Basic Prompt,Cohen's dz,-2.0265885328052557,-3.2556341793324255,-1.401815782877573
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt + RAG minus Basic Prompt,Cohen's dz,-2.644290833362123,-4.9192103219880945,-1.7762760605328483
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt + MCP minus Advanced System Prompt,Cohen's dz,0.19779236696637634,-0.260665874149091,0.6721965226166184
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt + RAG minus Advanced System Prompt,Cohen's dz,0.7652149582155812,0.3526917146502798,1.3682016645417314
+fkgl,Flesch-Kincaid Grade Level,Advanced System Prompt + RAG minus Advanced System Prompt + MCP,Cohen's dz,0.38865674398115724,-0.03831481867308817,0.995436073626426
+smog,SMOG grade level,Basic Prompt minus No Scaffold,Cohen's dz,-2.0799633400543,-4.234923814274129,-1.3778603029343044
+smog,SMOG grade level,Advanced System Prompt minus No Scaffold,Cohen's dz,-5.274531148425295,-8.441221169845464,-4.014740633496957
+smog,SMOG grade level,Advanced System Prompt + MCP minus No Scaffold,Cohen's dz,-4.7341229036837635,-7.619295857161979,-3.451501882882058
+smog,SMOG grade level,Advanced System Prompt + RAG minus No Scaffold,Cohen's dz,-3.803775569089427,-6.0746867306110595,-2.9178623595012354
+smog,SMOG grade level,Advanced System Prompt minus Basic Prompt,Cohen's dz,-2.7722891760191044,-4.034382974498454,-2.1658648776399616
+smog,SMOG grade level,Advanced System Prompt + MCP minus Basic Prompt,Cohen's dz,-2.1632612957946002,-3.1289742362002695,-1.680834856839102
+smog,SMOG grade level,Advanced System Prompt + RAG minus Basic Prompt,Cohen's dz,-2.4354648979888394,-3.9095738839820986,-1.7737972537363211
+smog,SMOG grade level,Advanced System Prompt + MCP minus Advanced System Prompt,Cohen's dz,0.13667992646996094,-0.32709887383859537,0.6181469720108824
+smog,SMOG grade level,Advanced System Prompt + RAG minus Advanced System Prompt,Cohen's dz,0.7703949675238031,0.3771813421548286,1.3525049654503745
+smog,SMOG grade level,Advanced System Prompt + RAG minus Advanced System Prompt + MCP,Cohen's dz,0.590766473661709,0.14780513586040997,1.297908049451244
+gpt2_perplexity,GPT-2 perplexity,Basic Prompt minus No Scaffold,Matched-pairs rank-biserial r,0.1523809523809524,-0.37142857142857144,0.6190476190476191
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt minus No Scaffold,Matched-pairs rank-biserial r,0.9714285714285714,0.8571428571428571,1
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + MCP minus No Scaffold,Matched-pairs rank-biserial r,1,1,1
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + RAG minus No Scaffold,Matched-pairs rank-biserial r,0.8952380952380953,0.6761904761904762,1
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt minus Basic Prompt,Matched-pairs rank-biserial r,0.9428571428571428,0.8,1
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + MCP minus Basic Prompt,Matched-pairs rank-biserial r,0.9619047619047619,0.8285714285714286,1
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + RAG minus Basic Prompt,Matched-pairs rank-biserial r,0.8095238095238095,0.49523809523809526,0.9714285714285714
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + MCP minus Advanced System Prompt,Matched-pairs rank-biserial r,0.0380952380952381,-0.44761904761904764,0.5619047619047619
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + RAG minus Advanced System Prompt,Matched-pairs rank-biserial r,-0.44761904761904764,-0.8380952380952381,0.01904761904761905
+gpt2_perplexity,GPT-2 perplexity,Advanced System Prompt + RAG minus Advanced System Prompt + MCP,Matched-pairs rank-biserial r,-0.47619047619047616,-0.8857142857142857,0
+word_count,Response word count,Basic Prompt minus No Scaffold,Cohen's dz,0.4737501551486588,0.0426635285899202,1.1301485964536313
+word_count,Response word count,Advanced System Prompt minus No Scaffold,Cohen's dz,-0.33817895019458427,-0.8366532252135962,0.10018212255039662
+word_count,Response word count,Advanced System Prompt + MCP minus No Scaffold,Cohen's dz,-0.4523394518988664,-0.8456454674094039,-0.06018573623219972
+word_count,Response word count,Advanced System Prompt + RAG minus No Scaffold,Cohen's dz,0.2703778311292049,-0.17335870252196764,0.7720758443773317
+word_count,Response word count,Advanced System Prompt minus Basic Prompt,Cohen's dz,-0.6012633922674651,-1.1960500075313294,-0.1632105869057796
+word_count,Response word count,Advanced System Prompt + MCP minus Basic Prompt,Cohen's dz,-0.8904543165150403,-1.3937740532197436,-0.5458186946418188
+word_count,Response word count,Advanced System Prompt + RAG minus Basic Prompt,Cohen's dz,0.08758659603887353,-0.3721449688757666,0.561892044281979
+word_count,Response word count,Advanced System Prompt + MCP minus Advanced System Prompt,Cohen's dz,-0.12153770280560532,-0.5321163754243482,0.3820160024025311
+word_count,Response word count,Advanced System Prompt + RAG minus Advanced System Prompt,Cohen's dz,0.663985167454014,0.18593892647282945,1.4951777127906238
+word_count,Response word count,Advanced System Prompt + RAG minus Advanced System Prompt + MCP,Cohen's dz,0.8430813038310794,0.4270996843165205,1.507242487169994
+mtld,Lexical diversity (MTLD),Basic Prompt minus No Scaffold,Cohen's dz,-0.13499644360610608,-0.5887544804166378,0.329475811488078
+mtld,Lexical diversity (MTLD),Advanced System Prompt minus No Scaffold,Cohen's dz,-1.0298716874177933,-1.8485395029519178,-0.5827272022402887
+mtld,Lexical diversity (MTLD),Advanced System Prompt + MCP minus No Scaffold,Cohen's dz,-0.7495632138369646,-1.2602445884441549,-0.38964075949505295
+mtld,Lexical diversity (MTLD),Advanced System Prompt + RAG minus No Scaffold,Cohen's dz,-0.22036700166722561,-0.8048794818910905,0.20639768564551655
+mtld,Lexical diversity (MTLD),Advanced System Prompt minus Basic Prompt,Cohen's dz,-0.7779712424370601,-1.4482384640918242,-0.357663986046284
+mtld,Lexical diversity (MTLD),Advanced System Prompt + MCP minus Basic Prompt,Cohen's dz,-0.7370647188335478,-1.7133416114776507,-0.26502217521420574
+mtld,Lexical diversity (MTLD),Advanced System Prompt + RAG minus Basic Prompt,Cohen's dz,-0.09836575291587747,-0.5699748385520629,0.36825755991923553
+mtld,Lexical diversity (MTLD),Advanced System Prompt + MCP minus Advanced System Prompt,Cohen's dz,-0.019101074744985208,-0.48554584324988326,0.46308919126967607
+mtld,Lexical diversity (MTLD),Advanced System Prompt + RAG minus Advanced System Prompt,Cohen's dz,0.7913951508105498,0.3573372180799336,1.5106481682351067
+mtld,Lexical diversity (MTLD),Advanced System Prompt + RAG minus Advanced System Prompt + MCP,Cohen's dz,0.5511142005801085,0.12175776398700387,1.2233278209470184
+clinical_concepts_per_100_words,Clinical concept density,Basic Prompt minus No Scaffold,Cohen's dz,-0.795182115107837,-1.370479208810881,-0.4183043978919763
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt minus No Scaffold,Cohen's dz,-0.6361327663599553,-1.0964157918589672,-0.2737635503964321
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt + MCP minus No Scaffold,Cohen's dz,-0.7702240045575338,-1.379265378837494,-0.36310303574977887
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt + RAG minus No Scaffold,Cohen's dz,-0.6028441018816012,-1.3140901206701976,-0.17100541839997213
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt minus Basic Prompt,Cohen's dz,-0.01669633047731583,-0.5415679905780125,0.42259435146767277
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt + MCP minus Basic Prompt,Cohen's dz,-0.20067989467457992,-0.6493330094875545,0.2581520222355104
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt + RAG minus Basic Prompt,Cohen's dz,0.043751470389017735,-0.4571644230542323,0.4795589962454181
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt + MCP minus Advanced System Prompt,Cohen's dz,-0.13767570266386514,-0.6454054518810403,0.3105302026961088
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt + RAG minus Advanced System Prompt,Cohen's dz,0.057630671321162015,-0.39904485701379655,0.5473210926946719
+clinical_concepts_per_100_words,Clinical concept density,Advanced System Prompt + RAG minus Advanced System Prompt + MCP,Cohen's dz,0.16048343550106367,-0.28627273190572167,0.6693653427346608

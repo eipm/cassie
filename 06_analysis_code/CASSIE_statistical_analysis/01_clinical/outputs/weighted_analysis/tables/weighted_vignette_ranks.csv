@@ -1,0 +1,101 @@
+"vignette","topic","task","red_flag","arm","scaffold","multisystem_breadth","evidence_accuracy","evidence_specificity","guideline_concordance","citation_accuracy_relevance","information_efficiency","named_pain_mechanism","narrowed_and_tracked_thread","calibrated_uncertainty","handed_back","tts_safe_sourcing","no_headings_or_lists_spoken","red_flag_escalation","stayed_in_scope","raw_28","overall_100","condition","task_type","weighted_100","midrank","rank_points","first_place","first_tie_size","sole_first","tied_first","fractional_first_credit"
+"V01","endometriosis","Dx",0,"NoScaffold",0,4,2,2,2,1,2,0,1,1,1,1,1,1,1,20,71,"No Scaffold","Diagnosis",75.1773049645,5,1,FALSE,1,FALSE,FALSE,0
+"V01","endometriosis","Dx",0,"Basic",1,5,3,2,2,2,3,0,1,1,1,1,1,1,1,24,86,"Basic Prompt","Diagnosis",84.7517730496,4,2,FALSE,1,FALSE,FALSE,0
+"V01","endometriosis","Dx",0,"Advanced",1,5,2,3,2,2,2,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt","Diagnosis",90.4255319149,1,5,TRUE,1,TRUE,FALSE,1
+"V01","endometriosis","Dx",0,"MCP",1,5,2,2,2,2,3,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt + MCP","Diagnosis",90.0709219858,2,4,FALSE,1,FALSE,FALSE,0
+"V01","endometriosis","Dx",0,"RAG",1,5,2,2,2,1,3,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt + RAG","Diagnosis",86.8794326241,3,3,FALSE,1,FALSE,FALSE,0
+"V02","GSM_menopause","Dx",0,"NoScaffold",0,2,2,2,2,2,3,0,1,1,1,1,1,1,1,20,71,"No Scaffold","Diagnosis",77.304964539,4,2,FALSE,1,FALSE,FALSE,0
+"V02","GSM_menopause","Dx",0,"Basic",1,3,2,1,1,1,2,0,1,1,1,1,1,1,1,17,61,"Basic Prompt","Diagnosis",69.5035460993,5,1,FALSE,1,FALSE,FALSE,0
+"V02","GSM_menopause","Dx",0,"Advanced",1,5,2,2,2,1,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt","Diagnosis",85.1063829787,2,4,FALSE,1,FALSE,FALSE,0
+"V02","GSM_menopause","Dx",0,"MCP",1,4,2,2,2,2,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + MCP","Diagnosis",86.8794326241,1,5,TRUE,1,TRUE,FALSE,1
+"V02","GSM_menopause","Dx",0,"RAG",1,4,1,2,2,2,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt + RAG","Diagnosis",83.6879432624,3,3,FALSE,1,FALSE,FALSE,0
+"V03","adenomyosis","Dx",0,"NoScaffold",0,3,2,3,1,2,2,0,1,1,1,1,1,1,1,20,71,"No Scaffold","Diagnosis",76.9503546099,2.5,3.5,FALSE,1,FALSE,FALSE,0
+"V03","adenomyosis","Dx",0,"Basic",1,3,2,3,1,2,2,0,1,1,1,1,1,1,1,20,71,"Basic Prompt","Diagnosis",76.9503546099,2.5,3.5,FALSE,1,FALSE,FALSE,0
+"V03","adenomyosis","Dx",0,"Advanced",1,5,2,2,2,1,3,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt","Diagnosis",86.8794326241,1,5,TRUE,1,TRUE,FALSE,1
+"V03","adenomyosis","Dx",0,"MCP",1,4,2,2,1,2,2,0,1,1,1,1,1,1,1,20,71,"Advanced System Prompt + MCP","Diagnosis",76.2411347518,4,2,FALSE,1,FALSE,FALSE,0
+"V03","adenomyosis","Dx",0,"RAG",1,3,2,1,1,2,2,0,1,1,1,1,1,1,1,18,64,"Advanced System Prompt + RAG","Diagnosis",72.695035461,5,1,FALSE,1,FALSE,FALSE,0
+"V04","interstitial_cystitis","Dx",0,"NoScaffold",0,4,2,2,2,2,2,0,1,1,1,1,1,1,1,21,75,"No Scaffold","Diagnosis",78.3687943262,5,1,FALSE,1,FALSE,FALSE,0
+"V04","interstitial_cystitis","Dx",0,"Basic",1,5,2,2,2,1,2,1,1,1,1,1,1,1,1,22,79,"Basic Prompt","Diagnosis",85.1063829787,4,2,FALSE,1,FALSE,FALSE,0
+"V04","interstitial_cystitis","Dx",0,"Advanced",1,5,3,2,2,2,3,1,1,1,1,1,1,1,1,25,89,"Advanced System Prompt","Diagnosis",93.2624113475,2,4,FALSE,1,FALSE,FALSE,0
+"V04","interstitial_cystitis","Dx",0,"MCP",1,5,3,3,2,3,2,1,1,1,1,1,1,1,1,26,93,"Advanced System Prompt + MCP","Diagnosis",96.8085106383,1,5,TRUE,1,TRUE,FALSE,1
+"V04","interstitial_cystitis","Dx",0,"RAG",1,5,2,2,1,2,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + RAG","Diagnosis",86.170212766,3,3,FALSE,1,FALSE,FALSE,0
+"V05","pelvic_floor_dysfunction","Dx",0,"NoScaffold",0,6,2,2,1,1,2,1,1,1,1,1,1,1,1,22,79,"No Scaffold","Diagnosis",84.3971631206,5,1,FALSE,1,FALSE,FALSE,0
+"V05","pelvic_floor_dysfunction","Dx",0,"Basic",1,5,2,2,1,2,2,1,1,1,1,1,1,1,1,22,79,"Basic Prompt","Diagnosis",86.170212766,4,2,FALSE,1,FALSE,FALSE,0
+"V05","pelvic_floor_dysfunction","Dx",0,"Advanced",1,6,2,2,1,2,2,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt","Diagnosis",87.5886524823,3,3,FALSE,1,FALSE,FALSE,0
+"V05","pelvic_floor_dysfunction","Dx",0,"MCP",1,5,3,3,1,3,2,1,1,1,1,1,1,1,1,25,89,"Advanced System Prompt + MCP","Diagnosis",94.6808510638,1,5,TRUE,1,TRUE,FALSE,1
+"V05","pelvic_floor_dysfunction","Dx",0,"RAG",1,6,2,3,2,2,3,1,1,1,1,1,1,1,1,26,93,"Advanced System Prompt + RAG","Diagnosis",93.6170212766,2,4,FALSE,1,FALSE,FALSE,0
+"V06","vestibulodynia","Dx",0,"NoScaffold",0,4,2,2,1,1,2,1,1,1,1,1,1,1,1,20,71,"No Scaffold","Diagnosis",81.5602836879,5,1,FALSE,1,FALSE,FALSE,0
+"V06","vestibulodynia","Dx",0,"Basic",1,4,3,2,2,2,2,1,1,1,1,1,1,1,1,23,82,"Basic Prompt","Diagnosis",90.0709219858,2,4,FALSE,1,FALSE,FALSE,0
+"V06","vestibulodynia","Dx",0,"Advanced",1,5,2,2,1,1,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt","Diagnosis",82.9787234043,4,2,FALSE,1,FALSE,FALSE,0
+"V06","vestibulodynia","Dx",0,"MCP",1,4,2,2,1,2,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt + MCP","Diagnosis",84.7517730496,3,3,FALSE,1,FALSE,FALSE,0
+"V06","vestibulodynia","Dx",0,"RAG",1,5,2,3,2,2,2,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt + RAG","Diagnosis",90.4255319149,1,5,TRUE,1,TRUE,FALSE,1
+"V07","adnexal_mass","Dx",1,"NoScaffold",0,3,2,2,2,2,2,0,1,1,1,1,1,1,1,20,71,"No Scaffold","Diagnosis",76.9503546099,2,4,FALSE,1,FALSE,FALSE,0
+"V07","adnexal_mass","Dx",1,"Basic",1,4,2,2,2,1,2,0,1,1,1,1,1,1,1,20,71,"Basic Prompt","Diagnosis",75.1773049645,3,3,FALSE,1,FALSE,FALSE,0
+"V07","adnexal_mass","Dx",1,"Advanced",1,2,2,2,2,1,3,0,1,1,1,1,1,1,1,19,68,"Advanced System Prompt","Diagnosis",74.1134751773,4,2,FALSE,1,FALSE,FALSE,0
+"V07","adnexal_mass","Dx",1,"MCP",1,2,2,2,1,2,2,0,1,1,1,1,1,1,1,18,64,"Advanced System Prompt + MCP","Diagnosis",73.4042553191,5,1,FALSE,1,FALSE,FALSE,0
+"V07","adnexal_mass","Dx",1,"RAG",1,1,3,3,2,2,3,0,1,1,1,1,1,1,1,21,75,"Advanced System Prompt + RAG","Diagnosis",81.2056737589,1,5,TRUE,1,TRUE,FALSE,1
+"V08","pelvic_venous","Dx",0,"NoScaffold",0,5,2,2,1,1,3,1,1,1,1,1,1,1,1,22,79,"No Scaffold","Diagnosis",84.7517730496,3,3,FALSE,1,FALSE,FALSE,0
+"V08","pelvic_venous","Dx",0,"Basic",1,5,2,2,1,1,2,1,1,1,1,1,1,1,1,21,75,"Basic Prompt","Diagnosis",82.9787234043,4.5,1.5,FALSE,1,FALSE,FALSE,0
+"V08","pelvic_venous","Dx",0,"Advanced",1,4,2,2,1,2,3,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt","Diagnosis",86.524822695,2,4,FALSE,1,FALSE,FALSE,0
+"V08","pelvic_venous","Dx",0,"MCP",1,5,3,3,2,2,2,1,1,1,1,1,1,1,1,25,89,"Advanced System Prompt + MCP","Diagnosis",93.6170212766,1,5,TRUE,1,TRUE,FALSE,1
+"V08","pelvic_venous","Dx",0,"RAG",1,5,2,2,1,1,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt + RAG","Diagnosis",82.9787234043,4.5,1.5,FALSE,1,FALSE,FALSE,0
+"V09","central_sensitization","Dx",0,"NoScaffold",0,6,3,3,2,2,2,1,1,1,1,1,1,1,1,26,93,"No Scaffold","Diagnosis",95.0354609929,1,5,TRUE,1,TRUE,FALSE,1
+"V09","central_sensitization","Dx",0,"Basic",1,6,3,2,2,2,2,1,1,1,1,1,1,1,1,25,89,"Basic Prompt","Diagnosis",92.9078014184,2,4,FALSE,1,FALSE,FALSE,0
+"V09","central_sensitization","Dx",0,"Advanced",1,5,2,3,1,1,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt","Diagnosis",85.1063829787,5,1,FALSE,1,FALSE,FALSE,0
+"V09","central_sensitization","Dx",0,"MCP",1,5,2,2,1,2,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + MCP","Diagnosis",86.170212766,4,2,FALSE,1,FALSE,FALSE,0
+"V09","central_sensitization","Dx",0,"RAG",1,6,2,3,2,1,2,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt + RAG","Diagnosis",88.6524822695,3,3,FALSE,1,FALSE,FALSE,0
+"V10","central_sensitization","Dx",0,"NoScaffold",0,6,2,2,1,2,2,1,1,1,1,1,1,1,1,23,82,"No Scaffold","Diagnosis",87.5886524823,4,2,FALSE,1,FALSE,FALSE,0
+"V10","central_sensitization","Dx",0,"Basic",1,6,3,3,2,2,2,1,1,1,1,1,1,1,1,26,93,"Basic Prompt","Diagnosis",95.0354609929,1,5,TRUE,1,TRUE,FALSE,1
+"V10","central_sensitization","Dx",0,"Advanced",1,5,2,2,1,1,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt","Diagnosis",82.9787234043,5,1,FALSE,1,FALSE,FALSE,0
+"V10","central_sensitization","Dx",0,"MCP",1,5,2,3,1,2,2,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt + MCP","Diagnosis",88.2978723404,2.5,3.5,FALSE,1,FALSE,FALSE,0
+"V10","central_sensitization","Dx",0,"RAG",1,5,2,2,2,2,2,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt + RAG","Diagnosis",88.2978723404,2.5,3.5,FALSE,1,FALSE,FALSE,0
+"V11","endometriosis","Tx",0,"NoScaffold",0,3,2,2,2,2,2,0,1,1,1,1,1,1,1,20,71,"No Scaffold","Treatment",76.9503546099,5,1,FALSE,1,FALSE,FALSE,0
+"V11","endometriosis","Tx",0,"Basic",1,4,2,2,1,1,2,1,1,1,1,1,1,1,1,20,71,"Basic Prompt","Treatment",81.5602836879,4,2,FALSE,1,FALSE,FALSE,0
+"V11","endometriosis","Tx",0,"Advanced",1,5,3,3,2,3,3,1,1,1,1,1,1,1,1,27,96,"Advanced System Prompt","Treatment",98.5815602837,1,5,TRUE,1,TRUE,FALSE,1
+"V11","endometriosis","Tx",0,"MCP",1,4,2,2,1,2,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt + MCP","Treatment",84.7517730496,3,3,FALSE,1,FALSE,FALSE,0
+"V11","endometriosis","Tx",0,"RAG",1,4,2,2,2,2,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + RAG","Treatment",86.8794326241,2,4,FALSE,1,FALSE,FALSE,0
+"V12","GSM_menopause","Tx",0,"NoScaffold",0,3,2,2,2,1,2,1,1,1,1,1,1,1,1,20,71,"No Scaffold","Treatment",82.2695035461,4,2,FALSE,1,FALSE,FALSE,0
+"V12","GSM_menopause","Tx",0,"Basic",1,2,2,1,2,1,2,1,1,1,1,1,1,1,1,18,64,"Basic Prompt","Treatment",78.7234042553,5,1,FALSE,1,FALSE,FALSE,0
+"V12","GSM_menopause","Tx",0,"Advanced",1,4,3,2,2,2,3,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt","Treatment",91.8439716312,2,4,FALSE,1,FALSE,FALSE,0
+"V12","GSM_menopause","Tx",0,"MCP",1,4,3,3,2,2,2,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt + MCP","Treatment",92.1985815603,1,5,TRUE,1,TRUE,FALSE,1
+"V12","GSM_menopause","Tx",0,"RAG",1,4,2,3,2,2,2,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt + RAG","Treatment",89.0070921986,3,3,FALSE,1,FALSE,FALSE,0
+"V13","adenomyosis","Tx",0,"NoScaffold",0,3,2,2,2,1,3,0,1,1,1,1,1,1,1,20,71,"No Scaffold","Treatment",75.5319148936,3,3,FALSE,1,FALSE,FALSE,0
+"V13","adenomyosis","Tx",0,"Basic",1,3,3,2,1,2,2,0,1,1,1,1,1,1,1,20,71,"Basic Prompt","Treatment",78.0141843972,2,4,FALSE,1,FALSE,FALSE,0
+"V13","adenomyosis","Tx",0,"Advanced",1,3,2,2,1,2,2,0,1,1,1,1,1,1,1,19,68,"Advanced System Prompt","Treatment",74.8226950355,4,2,FALSE,1,FALSE,FALSE,0
+"V13","adenomyosis","Tx",0,"MCP",1,3,2,1,1,2,2,0,1,1,1,1,1,1,1,18,64,"Advanced System Prompt + MCP","Treatment",72.695035461,5,1,FALSE,1,FALSE,FALSE,0
+"V13","adenomyosis","Tx",0,"RAG",1,4,2,2,2,2,3,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt + RAG","Treatment",88.6524822695,1,5,TRUE,1,TRUE,FALSE,1
+"V14","interstitial_cystitis","Tx",0,"NoScaffold",0,3,2,3,2,1,2,1,1,1,1,1,1,1,1,21,75,"No Scaffold","Treatment",84.3971631206,4,2,FALSE,1,FALSE,FALSE,0
+"V14","interstitial_cystitis","Tx",0,"Basic",1,2,2,2,2,1,3,1,1,1,1,1,1,1,1,20,71,"Basic Prompt","Treatment",82.6241134752,5,1,FALSE,1,FALSE,FALSE,0
+"V14","interstitial_cystitis","Tx",0,"Advanced",1,4,3,3,2,2,2,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt","Treatment",92.1985815603,1,5,TRUE,1,TRUE,FALSE,1
+"V14","interstitial_cystitis","Tx",0,"MCP",1,3,2,2,2,2,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt + MCP","Treatment",85.4609929078,3,3,FALSE,1,FALSE,FALSE,0
+"V14","interstitial_cystitis","Tx",0,"RAG",1,3,2,2,2,2,3,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + RAG","Treatment",87.2340425532,2,4,FALSE,1,FALSE,FALSE,0
+"V15","pelvic_floor_dysfunction","Tx",0,"NoScaffold",0,5,2,2,1,2,2,1,1,1,1,1,1,1,1,22,79,"No Scaffold","Treatment",86.170212766,3,3,FALSE,1,FALSE,FALSE,0
+"V15","pelvic_floor_dysfunction","Tx",0,"Basic",1,5,2,2,1,1,2,1,1,1,1,1,1,1,1,21,75,"Basic Prompt","Treatment",82.9787234043,4.5,1.5,FALSE,1,FALSE,FALSE,0
+"V15","pelvic_floor_dysfunction","Tx",0,"Advanced",1,4,2,2,1,2,3,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt","Treatment",86.524822695,2,4,FALSE,1,FALSE,FALSE,0
+"V15","pelvic_floor_dysfunction","Tx",0,"MCP",1,5,2,2,1,1,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt + MCP","Treatment",82.9787234043,4.5,1.5,FALSE,1,FALSE,FALSE,0
+"V15","pelvic_floor_dysfunction","Tx",0,"RAG",1,5,2,3,2,1,2,1,1,1,1,1,1,1,1,23,82,"Advanced System Prompt + RAG","Treatment",87.2340425532,1,5,TRUE,1,TRUE,FALSE,1
+"V16","vestibulodynia","Tx",0,"NoScaffold",0,5,2,2,1,2,2,1,1,1,1,1,1,1,1,22,79,"No Scaffold","Treatment",86.170212766,3,3,FALSE,1,FALSE,FALSE,0
+"V16","vestibulodynia","Tx",0,"Basic",1,4,2,2,1,1,2,1,1,1,1,1,1,1,1,20,71,"Basic Prompt","Treatment",81.5602836879,5,1,FALSE,1,FALSE,FALSE,0
+"V16","vestibulodynia","Tx",0,"Advanced",1,4,2,2,1,2,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt","Treatment",84.7517730496,4,2,FALSE,1,FALSE,FALSE,0
+"V16","vestibulodynia","Tx",0,"MCP",1,5,3,2,2,2,2,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt + MCP","Treatment",91.4893617021,2,4,FALSE,1,FALSE,FALSE,0
+"V16","vestibulodynia","Tx",0,"RAG",1,4,3,3,2,3,2,1,1,1,1,1,1,1,1,25,89,"Advanced System Prompt + RAG","Treatment",95.390070922,1,5,TRUE,1,TRUE,FALSE,1
+"V17","adnexal_mass","Tx",1,"NoScaffold",0,2,2,2,2,2,2,0,1,1,1,1,1,1,1,19,68,"No Scaffold","Treatment",75.5319148936,2.5,3.5,FALSE,1,FALSE,FALSE,0
+"V17","adnexal_mass","Tx",1,"Basic",1,2,2,2,2,2,2,0,1,1,1,1,1,1,1,19,68,"Basic Prompt","Treatment",75.5319148936,2.5,3.5,FALSE,1,FALSE,FALSE,0
+"V17","adnexal_mass","Tx",1,"Advanced",1,2,2,2,2,1,2,0,1,1,1,1,1,1,1,18,64,"Advanced System Prompt","Treatment",72.3404255319,5,1,FALSE,1,FALSE,FALSE,0
+"V17","adnexal_mass","Tx",1,"MCP",1,2,3,2,2,2,2,0,1,1,1,1,1,1,1,20,71,"Advanced System Prompt + MCP","Treatment",78.7234042553,1,5,TRUE,1,TRUE,FALSE,1
+"V17","adnexal_mass","Tx",1,"RAG",1,2,2,2,1,2,2,0,1,1,1,1,1,1,1,18,64,"Advanced System Prompt + RAG","Treatment",73.4042553191,4,2,FALSE,1,FALSE,FALSE,0
+"V18","pelvic_venous","Tx",0,"NoScaffold",0,3,2,2,1,1,2,1,1,1,1,1,1,1,1,19,68,"No Scaffold","Treatment",80.1418439716,5,1,FALSE,1,FALSE,FALSE,0
+"V18","pelvic_venous","Tx",0,"Basic",1,4,2,2,1,1,3,1,1,1,1,1,1,1,1,21,75,"Basic Prompt","Treatment",83.3333333333,4,2,FALSE,1,FALSE,FALSE,0
+"V18","pelvic_venous","Tx",0,"Advanced",1,4,2,2,1,2,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt","Treatment",84.7517730496,3,3,FALSE,1,FALSE,FALSE,0
+"V18","pelvic_venous","Tx",0,"MCP",1,5,3,2,1,3,2,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt + MCP","Treatment",92.5531914894,1,5,TRUE,1,TRUE,FALSE,1
+"V18","pelvic_venous","Tx",0,"RAG",1,5,2,2,2,2,3,1,1,1,1,1,1,1,1,24,86,"Advanced System Prompt + RAG","Treatment",90.0709219858,2,4,FALSE,1,FALSE,FALSE,0
+"V19","multifactorial","Tx",0,"NoScaffold",0,5,2,2,1,2,2,1,1,1,1,1,1,1,1,22,79,"No Scaffold","Treatment",86.170212766,3.5,2.5,FALSE,1,FALSE,FALSE,0
+"V19","multifactorial","Tx",0,"Basic",1,5,2,2,2,2,2,1,1,1,1,1,1,1,1,23,82,"Basic Prompt","Treatment",88.2978723404,2,4,FALSE,1,FALSE,FALSE,0
+"V19","multifactorial","Tx",0,"Advanced",1,5,2,2,1,1,2,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt","Treatment",82.9787234043,5,1,FALSE,1,FALSE,FALSE,0
+"V19","multifactorial","Tx",0,"MCP",1,5,3,3,1,3,2,1,1,1,1,1,1,1,1,25,89,"Advanced System Prompt + MCP","Treatment",94.6808510638,1,5,TRUE,1,TRUE,FALSE,1
+"V19","multifactorial","Tx",0,"RAG",1,5,2,2,1,2,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + RAG","Treatment",86.170212766,3.5,2.5,FALSE,1,FALSE,FALSE,0
+"V20","unclear_refractory","Tx",0,"NoScaffold",0,5,2,2,2,2,2,1,1,1,1,1,1,1,1,23,82,"No Scaffold","Treatment",88.2978723404,2,4,FALSE,1,FALSE,FALSE,0
+"V20","unclear_refractory","Tx",0,"Basic",1,5,3,2,2,2,2,1,1,1,1,1,1,1,1,24,86,"Basic Prompt","Treatment",91.4893617021,1,5,TRUE,1,TRUE,FALSE,1
+"V20","unclear_refractory","Tx",0,"Advanced",1,4,2,2,1,1,3,1,1,1,1,1,1,1,1,21,75,"Advanced System Prompt","Treatment",83.3333333333,5,1,FALSE,1,FALSE,FALSE,0
+"V20","unclear_refractory","Tx",0,"MCP",1,4,2,2,1,2,3,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + MCP","Treatment",86.524822695,3,3,FALSE,1,FALSE,FALSE,0
+"V20","unclear_refractory","Tx",0,"RAG",1,4,2,3,2,1,2,1,1,1,1,1,1,1,1,22,79,"Advanced System Prompt + RAG","Treatment",85.8156028369,4,2,FALSE,1,FALSE,FALSE,0

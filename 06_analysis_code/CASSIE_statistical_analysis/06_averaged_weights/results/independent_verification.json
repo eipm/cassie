@@ -1,0 +1,8 @@
+{
+  "full_study_composites_checked_against_exact_clinician_average_identities": 300,
+  "Friedman_statistics_checked_via_independent_centered_rank_formula": 6,
+  "new_primary_exploratory_Wilcoxon_p_values_checked_by_exhaustive_sign_assignments": 6,
+  "matched_ICCs_independently_checked": 9,
+  "full_study_within_case_rank_sets_checked": 60,
+  "all_checks_passed": true
+}
