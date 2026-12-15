@@ -23,5 +23,5 @@ venv/
 # Website build output (scripts/build_site.py)
 build/
 
-# Manuscript drafts (unpublished; under review)
+# Manuscript drafts (kept out of the public repository)
 draft/

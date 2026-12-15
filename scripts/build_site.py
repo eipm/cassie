@@ -161,12 +161,26 @@ def load_citation():
         return '%s %s' % (a['family-names'], ''.join(x[0] for x in parts))
     status = {'submitted': 'under review', 'in-press': 'in press'}.get(p.get('status'), p.get('status', ''))
     return {'authors': ', '.join(short(a) for a in p['authors']), 'title': ' '.join(p['title'].split()),
-            'journal': p['journal'], 'year': p.get('year', ''), 'status': status, 'people': cff['authors']}
+            'journal': p['journal'], 'year': p.get('year', ''), 'status': status, 'people': cff['authors'],
+            'volume': p.get('volume', ''), 'issue': p.get('issue', ''), 'start': p.get('start', ''),
+            'doi': p.get('doi', ''), 'data_doi': cff.get('doi', '')}
 
 
 def cite_html(c):
-    return '%s. %s. <em>%s</em>. %s%s.' % (esc(c['authors']), esc(c['title']), esc(c['journal']), esc(c['year']),
-                                           (' (%s)' % esc(c['status'])) if c['status'] else '')
+    loc = ''
+    if c['volume']:
+        loc = ';%s' % esc(c['volume']) + ('(%s)' % esc(c['issue']) if c['issue'] else '') + \
+              (':%s' % esc(c['start']) if c['start'] else '')
+    doi = (' <a href="https://doi.org/%s">https://doi.org/%s</a>' % (esc(c['doi']), esc(c['doi']))) if c['doi'] else ''
+    return '%s. %s. <em>%s</em>. %s%s%s.%s' % (esc(c['authors']), esc(c['title']), esc(c['journal']), esc(c['year']),
+                                              loc, (' (%s)' % esc(c['status'])) if c['status'] else '', doi)
+
+
+def paper_badge(c):
+    """Short label for the home page: the journal and where the paper stands."""
+    if c['volume']:
+        return 'J. Pers. Med. · %s, %s(%s), %s' % (c['year'], c['volume'], c['issue'], c['start'])
+    return 'J. Pers. Med. · %s' % (c['status'] or c['year'])
 
 
 def load():
@@ -403,7 +417,7 @@ def page_home(D, stats):
                  {'label': 'See the results', 'url': 'results/'},
                  {'label': 'Get the data', 'url': 'data/'}],
         stats=[[str(n_v), 'synthetic vignettes'], ['5', 'configurations'], [str(n_t), 'transcripts'], ['14', 'rubric criteria']],
-        paper='J. Pers. Med. · under review',
+        paper=paper_badge(D['citation']),
     )
     write(me, fm + body)
 
@@ -939,7 +953,9 @@ def page_about(D):
         a['given-names'], a['family-names'], ' '.join(a.get('affiliation', '').split()),
         (' · [ORCID](%s)' % a['orcid']) if a.get('orcid') else '') for a in c['people'])
     text = front_matter(title='About') + '# About\n\n## Citation\n\nIf you use these materials, please cite the paper:\n\n> ' + cite_html(c) + (
-        '\n\nA DOI for this repository will be added on publication. The citation is also in '
+        ('\n\nTo cite the materials themselves, use the Zenodo DOI [%s](https://doi.org/%s), which always resolves to '
+         'the latest version.' % (c['data_doi'], c['data_doi']) if c['data_doi'] else '') +
+        ' The citation is also in '
         '[`CITATION.cff`](%s/blob/main/CITATION.cff), which GitHub offers as "Cite this repository".\n\n'
         '## Authors\n\n%s\n\n## Funding\n\n%s\n\n' % (GH, people, sections.get('Funding', ''))) + '''## License
 

@@ -19,14 +19,22 @@ message: >-
   If you use these materials, please cite the article given in
   preferred-citation.
 type: dataset
-version: 1.0.0
-date-released: '2026-12-03'
+version: 1.0.1
+date-released: '2026-12-15'
+doi: 10.5281/zenodo.24799970
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24799970
+    description: Concept DOI for all versions of these materials (resolves to the latest)
+  - type: doi
+    value: 10.3390/jpm16120634
+    description: The article these materials accompany
 authors:
   - given-names: Victoria
     family-names: De Barros
     affiliation: Weill Cornell Medicine, New York, NY
     orcid: 'https://orcid.org/0009-0006-1735-2426'
-  - given-names: Vansh
+  - given-names: Vansh D.
     family-names: Barot
     affiliation: NHS Tayside, Dundee, Scotland, UK
     orcid: 'https://orcid.org/0009-0004-1731-3836'
@@ -49,16 +57,16 @@ authors:
     affiliation: >-
       Department of Obstetrics and Gynecology, NewYork-Presbyterian/Weill
       Cornell Medicine, New York, NY
+  - given-names: Bobak
+    family-names: Mosadegh
+    affiliation: Department of Radiology, Weill Cornell Medicine, New York, NY
+    orcid: 'https://orcid.org/0000-0003-0607-2825'
   - given-names: Alexandros
     family-names: Sigaras
     affiliation: >-
       Department of Systems and Computational Biomedicine; Englander Institute
       for Precision Medicine; AI-XR Lab; Weill Cornell Medicine, New York, NY
     orcid: 'https://orcid.org/0000-0002-7607-559X'
-  - given-names: Bobak
-    family-names: Mosadegh
-    affiliation: Department of Radiology, Weill Cornell Medicine, New York, NY
-    orcid: 'https://orcid.org/0000-0003-0607-2825'
   - given-names: Rohan
     family-names: Jotwani
     affiliation: >-
@@ -94,7 +102,7 @@ preferred-citation:
     - given-names: Victoria
       family-names: De Barros
       orcid: 'https://orcid.org/0009-0006-1735-2426'
-    - given-names: Vansh
+    - given-names: Vansh D.
       family-names: Barot
       orcid: 'https://orcid.org/0009-0004-1731-3836'
     - given-names: Yihan
@@ -106,15 +114,22 @@ preferred-citation:
       family-names: White
     - given-names: Eung-Mi
       family-names: Lee
-    - given-names: Alexandros
-      family-names: Sigaras
-      orcid: 'https://orcid.org/0000-0002-7607-559X'
     - given-names: Bobak
       family-names: Mosadegh
       orcid: 'https://orcid.org/0000-0003-0607-2825'
+    - given-names: Alexandros
+      family-names: Sigaras
+      orcid: 'https://orcid.org/0000-0002-7607-559X'
     - given-names: Rohan
       family-names: Jotwani
       orcid: 'https://orcid.org/0000-0001-7605-1312'
   journal: Journal of Personalized Medicine
   year: 2026
-  status: submitted
+  month: 12
+  volume: 16
+  issue: 12
+  start: 634
+  doi: 10.3390/jpm16120634
+  url: 'https://www.mdpi.com/2075-4426/16/12/634'
+  publisher:
+    name: MDPI

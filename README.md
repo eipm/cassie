@@ -5,9 +5,9 @@
 
 # CASSIE: specialist-authored scaffolding for chronic pelvic pain decision support — study materials
 
-[![Website](https://img.shields.io/badge/website-eipm.github.io%2Fcassie-B31B1B?style=flat)](https://eipm.github.io/cassie/) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Code: MIT](https://img.shields.io/badge/code-MIT-yellow.svg)](LICENSE-CODE)
+[![Paper](https://img.shields.io/badge/paper-10.3390%2Fjpm16120634-B31B1B?style=flat)](https://doi.org/10.3390/jpm16120634) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24799970-blue.svg)](https://doi.org/10.5281/zenodo.24799970) [![Website](https://img.shields.io/badge/website-eipm.github.io%2Fcassie-B31B1B?style=flat)](https://eipm.github.io/cassie/) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Code: MIT](https://img.shields.io/badge/code-MIT-yellow.svg)](LICENSE-CODE)
 
-Data and materials for the manuscript "Specializing Large Language Models for Low-Evidence Clinical Domains: A Comparative Evaluation of AI Agent CASSIE in Chronic Pelvic Pain" (J. Pers. Med., under review).
+Data and materials for the manuscript "Specializing Large Language Models for Low-Evidence Clinical Domains: A Comparative Evaluation of AI Agent CASSIE in Chronic Pelvic Pain", published in the *Journal of Personalized Medicine* (2026, 16(12), 634; [doi:10.3390/jpm16120634](https://doi.org/10.3390/jpm16120634)).
 
 CASSIE (Conversational Agent for Supportive Solutions and Information about Endometriosis) is a voice-based, clinician-facing decision-support agent built on ElevenLabs with Claude Opus 4.8 as the reasoning model. Twenty synthetic chronic pelvic pain vignettes (10 diagnostic, 10 treatment) were each run once under five configurations, giving 100 conversations. Each transcript was scored by an LLM judge (Claude Sonnet 4.6, model ID `claude-sonnet-4-6`) on a 14-criterion rubric. A subset of 10 transcripts was also scored independently by two clinicians.
 
@@ -81,9 +81,9 @@ The study folders are never modified by the build; the site is generated into `b
 
 If you use these materials, please cite the paper:
 
-> De Barros V, Barot V, Wang Y, Rubin JE, White RS, Lee EM, Sigaras A, Mosadegh B, Jotwani R. Specializing Large Language Models for Low-Evidence Clinical Domains: A Comparative Evaluation of AI Agent CASSIE in Chronic Pelvic Pain. *Journal of Personalized Medicine*. 2026 (under review).
+> De Barros V, Barot VD, Wang Y, Rubin JE, White RS, Lee EM, Mosadegh B, Sigaras A, Jotwani R. Specializing Large Language Models for Low-Evidence Clinical Domains: A Comparative Evaluation of AI Agent CASSIE in Chronic Pelvic Pain. *Journal of Personalized Medicine*. 2026;16(12):634. https://doi.org/10.3390/jpm16120634
 
-Citation metadata is in [`CITATION.cff`](CITATION.cff).
+To cite the materials themselves, use the Zenodo concept DOI [10.5281/zenodo.24799970](https://doi.org/10.5281/zenodo.24799970), which always resolves to the latest version. Citation metadata is in [`CITATION.cff`](CITATION.cff).
 
 ## Funding
 
