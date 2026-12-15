@@ -104,7 +104,7 @@ Rohan Jotwani, MD, MBA (roj9068@med.cornell.edu), Department of Anesthesiology, 
   <a href="https://weill.cornell.edu/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/wcm_logo_white.png">
-      <img src="images/wcm_logo_red.png" alt="Weill Cornell Medicine" width="320">
+      <img src="images/wcm_logo_color.png" alt="Weill Cornell Medicine" width="320">
     </picture>
   </a>
 </p>
